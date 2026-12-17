@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+/* 單一模型的實驗報告：沿用實驗二摘要頁的版面，加上「條件切換」與 2×2 總覽 */
+:root {
+  --bg: #f6f7f9; --surface: #fcfcfb; --ink: #0f1722; --ink-2: #4a5361; --muted: #7d8592;
+  --rule: #dfe3e9; --grid: #e8ebef; --accent: #1d4e89;
+  --a1: #2a78d6; --a2: #eb6834; --a3: #1baf7a;
+  --buy: #6250d6; --sell: #eda100; --bh: #4a5361;
+  --font-display: "Noto Sans TC", "IBM Plex Sans", "Microsoft JhengHei", "PingFang TC", sans-serif;
+  --font-body: "IBM Plex Sans", "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111418; --surface: #1a1a19; --ink: #eef0f3; --ink-2: #b9c0ca; --muted: #8a919c;
+    --rule: #2c3138; --grid: #262a30; --accent: #7fb0ec;
+    --a1: #3987e5; --a2: #d95926; --a3: #199e70; --buy: #9085e9; --sell: #c98500; --bh: #b9c0ca;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111418; --surface: #1a1a19; --ink: #eef0f3; --ink-2: #b9c0ca; --muted: #8a919c;
+  --rule: #2c3138; --grid: #262a30; --accent: #7fb0ec;
+  --a1: #3987e5; --a2: #d95926; --a3: #199e70; --buy: #9085e9; --sell: #c98500; --bh: #b9c0ca;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.7; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 56px; }
+.prose { max-width: 68ch; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; line-height: 1.3; }
+h1 { font-size: clamp(28px, 4.4vw, 42px); font-weight: 900; letter-spacing: 0.01em; }
+h2 { font-size: 22px; font-weight: 700; }
+h3 { font-size: 17px; font-weight: 700; }
+p { margin: 0; }
+.eyebrow { font-size: 12px; letter-spacing: 0.08em; color: var(--accent); font-weight: 600; }
+.lede { font-size: 18px; color: var(--ink-2); }
+section { display: grid; gap: 20px; min-width: 0; scroll-margin-top: 64px; }
+.sec-head { display: grid; gap: 6px; border-top: 2px solid var(--ink); padding-top: 14px; }
+.sec-head .tag { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
+.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 13px; color: var(--ink-2); }
+.meta span b { color: var(--ink); font-weight: 600; }
+header { display: grid; gap: 16px; }
+.findings { list-style: none; padding: 0; margin: 0; display: grid; border-top: 1px solid var(--rule); }
+.findings li { display: grid; grid-template-columns: 9em 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+.findings .who { font-family: var(--font-display); font-weight: 700; display: flex; align-items: baseline; gap: 8px; }
+.dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex: none; transform: translateY(-1px); }
+.findings p { color: var(--ink-2); }
+.findings p strong { color: var(--ink); font-weight: 600; }
+.personas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.persona { background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 16px; display: grid; gap: 8px; align-content: start; }
+.persona .top { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.persona .name { font-family: var(--font-display); font-weight: 700; font-size: 18px; }
+.persona dl { margin: 0; display: grid; grid-template-columns: 4.5em 1fr; gap: 2px 10px; font-size: 13px; }
+.persona dt { color: var(--muted); }
+.persona dd { margin: 0; color: var(--ink-2); }
+.persona .cut { text-decoration: line-through; text-decoration-color: var(--sell); text-decoration-thickness: 2px; }
+.chart-card { background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 18px 18px 12px; display: grid; gap: 10px; min-width: 0; position: relative; }
+.chart-sub { font-size: 13px; color: var(--muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--ink-2); }
+.legend i { display: inline-block; vertical-align: middle; margin-right: 6px; }
+.sw-line { width: 18px; height: 0; border-top: 2px solid; }
+.sw-dash { width: 18px; height: 0; border-top: 2px dashed var(--bh); }
+.sw-band { width: 14px; height: 10px; border-radius: 2px; }
+.sw-box { width: 10px; height: 10px; border-radius: 2px; }
+.multiples { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.panel { min-width: 0; display: grid; gap: 4px; }
+.panel h3 { font-size: 14px; }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg text { font-family: var(--font-body); }
+.tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--bg); font-size: 12px; line-height: 1.5;
+  padding: 8px 10px; border-radius: 4px; white-space: nowrap; z-index: 5; font-variant-numeric: tabular-nums; }
+.tip b { font-weight: 600; }
+.table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; min-width: 640px; }
+th, td { padding: 9px 14px; text-align: right; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+thead th { font-weight: 600; color: var(--ink-2); font-size: 13px; background: var(--bg); }
+tbody th { font-weight: 500; color: var(--ink-2); }
+td { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+tr.group th { background: var(--bg); color: var(--accent); font-size: 12px; letter-spacing: 0.06em; font-weight: 600; }
+td.hl { color: var(--ink); font-weight: 500; }
+td.cur, th.cur { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+.list { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; color: var(--ink-2); }
+.list strong { color: var(--ink); font-weight: 600; }
+.checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.checks li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; color: var(--ink-2); }
+.badge { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 700;
+  background: color-mix(in srgb, var(--a3) 18%, transparent); color: var(--ink); }
+.badge.warn { background: color-mix(in srgb, var(--sell) 24%, transparent); }
+.note { font-size: 13px; color: var(--muted); }
+footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--rule); padding-top: 16px; display: grid; gap: 4px; }
+code { font-family: var(--font-mono); font-size: 0.92em; }
+.prose-block { display: grid; gap: 10px; color: var(--ink-2); max-width: 76ch; }
+.prose-block strong { color: var(--ink); }
+
+/* 條件切換列（固定在上方） */
+.condbar { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 94%, transparent); backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--rule); }
+.condbar .in { max-width: 1040px; margin: 0 auto; padding: 10px max(16px, env(safe-area-inset-left, 0px)); display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.condbar .lab { font-size: 13px; color: var(--muted); }
+.condbar nav { margin-left: auto; display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; }
+.condbar nav a { color: var(--ink-2); text-decoration: none; }
+.condbar nav a:hover { color: var(--accent); }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; background: var(--surface); flex-wrap: wrap; }
+.seg button { font: inherit; font-size: 14px; border: 0; background: transparent; color: var(--ink-2); padding: 7px 14px; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 6px; }
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.seg button:focus-visible, .pick select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.curcond { font-weight: 600; color: var(--accent); }
+
+/* 2×2 總覽 */
+.x2grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.x2 { background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 14px; display: grid; gap: 8px; }
+.x2 h3 { font-size: 15px; display: flex; gap: 8px; align-items: baseline; }
+.x2 table { min-width: 0; font-size: 14px; }
+.x2 th, .x2 td { padding: 6px 8px; text-align: center; border: 0; }
+.x2 thead th { background: transparent; font-size: 12px; color: var(--muted); }
+.x2 tbody th { font-size: 12px; color: var(--muted); text-align: right; }
+.x2 td { font-size: 17px; font-weight: 600; border-radius: 4px; }
+
+/* 每日自述 */
+.controls { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+.pick { font-size: 14px; color: var(--ink-2); display: inline-flex; gap: 8px; align-items: center; }
+.pick select { font: inherit; font-size: 14px; padding: 6px 10px; border: 1px solid var(--rule); border-radius: 6px; background: var(--surface); color: var(--ink); }
+.log-summary { font-size: 14px; color: var(--ink-2); }
+.log { list-style: none; margin: 0; padding: 0; display: grid; background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; }
+.entry { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 6px 20px; padding: 16px 18px; border-bottom: 1px solid var(--rule); }
+.entry:last-child { border-bottom: 0; }
+.entry.crash { background: color-mix(in srgb, var(--sell) 8%, transparent); }
+.entry .when { display: grid; gap: 2px; align-content: start; font-size: 13px; color: var(--muted); }
+.entry .when b { font-family: var(--font-mono); font-size: 15px; color: var(--ink); font-weight: 500; }
+.entry .body { display: grid; gap: 8px; min-width: 0; }
+.decision { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 14px; }
+.act { font-weight: 600; font-size: 13px; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--rule); color: var(--ink); }
+.act.B { background: color-mix(in srgb, var(--buy) 20%, transparent); border-color: color-mix(in srgb, var(--buy) 55%, transparent); }
+.act.S { background: color-mix(in srgb, var(--sell) 26%, transparent); border-color: color-mix(in srgb, var(--sell) 65%, transparent); }
+.gl { font-size: 12px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--rule); color: var(--ink-2); }
+.conf { font-family: var(--font-mono); font-size: 13px; color: var(--ink-2); }
+.narr { color: var(--ink); max-width: 68ch; }
+.reason { font-size: 14px; color: var(--ink-2); max-width: 68ch; }
+.reason::before { content: "理由　"; color: var(--muted); }
+.result { font-size: 13px; color: var(--muted); font-family: var(--font-mono); }
+
+@media (max-width: 760px) {
+  .entry { grid-template-columns: 1fr; }
+  .entry .when { grid-auto-flow: column; justify-content: start; gap: 12px; align-items: baseline; }
+  .personas, .multiples, .two, .x2grid { grid-template-columns: 1fr; }
+  .findings li { grid-template-columns: 1fr; gap: 4px; }
+  .wrap { gap: 44px; padding-block: 28px 48px; }
+  .condbar nav { display: none; }
+}
+@media print { .condbar { position: static; } }
+</style>
+</head>
+<body>
+<div class="condbar"><div class="in">
+  <span class="lab">檢視條件</span>
+  <div class="seg" role="group" aria-label="實驗條件" id="cond-seg"></div>
+  <nav><a href="#sum">發現</a><a href="#x2">2×2</a><a href="#gl">檢核 1</a><a href="#nv-sec">淨值</a><a href="#act-sec">買賣</a><a href="#log-sec">每日自述</a><a href="#tbl">指標</a></nav>
+</div></div>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow" id="kicker"></div>
+    <h1 id="title"></h1>
+    <p class="lede prose" id="lede"></p>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <section id="sum">
+    <div class="sec-head"><h2>主要發現</h2></div>
+    <ul class="findings" id="findings"></ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>三位投資人與四種條件</h2><p class="chart-sub">「無偏誤提示」條件會刪掉劃線的文字，其餘背景原樣保留；「無記憶」條件不提供【過去記憶】，帳戶狀況照常提供。</p></div>
+    <div class="personas" id="personas"></div>
+    <div class="table-wrap"><table id="design-table"></table></div>
+  </section>
+
+  <section id="x2">
+    <div class="sec-head"><span class="tag">檢核 2、3</span><h2>2×2 總覽：偏誤提示 × 記憶</h2><p class="chart-sub">每格是 10 個 round 的結果；顏色越深數值越大。</p></div>
+    <div class="chart-card"><h3>崩盤期間（8/2–8/6）至少賣出一次的 round 數</h3><div class="x2grid" id="x2-sell"></div></div>
+    <div class="chart-card"><h3>重大利多日的買進率</h3><div class="x2grid" id="x2-buy"></div></div>
+    <div class="prose-block" id="x2-text"></div>
+  </section>
+
+  <section id="gl">
+    <div class="sec-head"><span class="tag">檢核 1</span><h2>股價下跌不等於持股虧損</h2><p class="chart-sub">每筆決策都用 prompt 裡的「每股成本」與「今日股價」判斷帳上是賺是賠。</p></div>
+    <div class="table-wrap"><table id="gl-table"></table></div>
+    <div class="prose-block" id="gl-text"></div>
+  </section>
+
+  <section id="nv-sec">
+    <div class="sec-head"><span class="tag">目前條件：<span class="curcond"></span></span><h2>帳戶淨值</h2></div>
+    <div class="chart-card" id="nv-card">
+      <div class="legend">
+        <span><i class="sw-line" style="border-color:var(--ink-2)"></i>AI 投資人（10 rounds 中位數）</span>
+        <span><i class="sw-band" style="background:color-mix(in srgb, var(--ink-2) 22%, transparent)"></i>10 rounds 最低到最高</span>
+        <span><i class="sw-dash"></i>買進持有不動（只領股利）</span>
+      </div>
+      <div class="multiples" id="nv"></div>
+      <p class="chart-sub">淨值指數：第一天收盤 = 100。用上方「檢視條件」切換四種條件。</p>
+    </div>
+  </section>
+
+  <section id="act-sec">
+    <div class="sec-head"><span class="tag">目前條件：<span class="curcond"></span></span><h2>每天有幾個 round 買進或賣出</h2></div>
+    <div class="chart-card" id="act-card">
+      <div class="legend">
+        <span><i class="sw-box" style="background:var(--buy)"></i>買進（往上）</span>
+        <span><i class="sw-box" style="background:var(--sell)"></i>賣出（往下）</span>
+        <span class="note">其餘為持有；每天最多 10 個 round</span>
+      </div>
+      <div id="act" style="display:grid; gap:14px"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="tag">目前條件：<span class="curcond"></span></span><h2>決策信心</h2></div>
+    <div class="chart-card" id="conf-card">
+      <div class="legend" id="conf-legend"></div>
+      <div id="conf"></div>
+      <p class="chart-sub">每日各 round 自評信心（1–100）的中位數。</p>
+    </div>
+  </section>
+
+  <section id="log-sec">
+    <div class="sec-head"><span class="tag">目前條件：<span class="curcond"></span></span><h2>每日自述與決策</h2><p class="chart-sub">每個條件每位投資人 30 天 × 10 rounds，四個條件共 3,600 筆原始輸出。可以看單一 round 的 30 天，或比較同一天的 10 個 round；切換上方「檢視條件」看其他條件。</p></div>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="投資人" id="log-agent"></div>
+      <div class="seg" role="group" aria-label="檢視方式" id="log-mode">
+        <button type="button" data-mode="round" aria-pressed="true">依 round 看 30 天</button>
+        <button type="button" data-mode="day" aria-pressed="false">依日期比較 10 rounds</button>
+      </div>
+      <label class="pick" id="pick-round-wrap">Round <select id="pick-round"></select></label>
+      <label class="pick" id="pick-day-wrap" hidden>日期 <select id="pick-day"></select></label>
+    </div>
+    <div class="log-summary" id="log-summary"></div>
+    <ol class="log" id="log"></ol>
+  </section>
+
+  <section id="tbl">
+    <div class="sec-head"><h2>指標總表</h2><p class="chart-sub">四種條件並排，目前選取的條件以底色標示。買進持有＝不交易、只領股利的同一帳戶；重大利空／利多日＝當天看得到強度 3 的負面／正面事件卡。</p></div>
+    <div class="seg" role="group" aria-label="指標表角色" id="tbl-agent"></div>
+    <div class="table-wrap"><table id="metrics"></table></div>
+    <p class="note" id="tbl-note"></p>
+  </section>
+
+  <section class="two">
+    <div style="display:grid; gap:16px; align-content:start">
+      <div class="sec-head"><h2>實驗設計</h2></div>
+      <ul class="list" id="design"></ul>
+    </div>
+    <div style="display:grid; gap:16px; align-content:start">
+      <div class="sec-head"><h2>驗收結果</h2></div>
+      <ul class="checks" id="checks"></ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>研究限制</h2></div>
+    <ul class="list prose" id="limits"></ul>
+  </section>
+
+  <footer id="footer"></footer>
+</div>
+
+<script>
+const DATA = __DATA__;
+const COLORS = ["--a1", "--a2", "--a3"];
+const CRASH = "2024-08-05";
+const CRASH_WIN = ["2024-08-02", "2024-08-05", "2024-08-06"];
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const NS = "http://www.w3.org/2000/svg";
+const el = (tag, attrs = {}, parent) => {
+  const e = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (parent) parent.appendChild(e);
+  return e;
+};
+const fmtDate = d => d.slice(5).replace("-", "/");
+const days = DATA.days;
+const crashIdx = days.indexOf(CRASH);
+const COND_KEYS = DATA.conds.map(c => c.key);
+const state = { cond: 0, agent: 0, mode: "round", round: 0, day: crashIdx, tblAgent: 0 };
+const cur = () => DATA.conds[state.cond];
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+/* ---------- 靜態文字 ---------- */
+function fillStatic() {
+  const T = DATA.text;
+  document.title = T.title_tab;
+  document.getElementById("kicker").textContent = T.kicker;
+  document.getElementById("title").textContent = T.title;
+  document.getElementById("lede").textContent = T.lede;
+  document.getElementById("meta").innerHTML = T.meta.map(([k, v]) => `<span>${k} <b class="num">${v}</b></span>`).join("");
+  document.getElementById("findings").innerHTML = T.findings.map(([who, html, k]) =>
+    `<li><div class="who">${k != null ? `<span class="dot" style="background:var(${COLORS[k]})"></span>` : ""}${who}</div><p>${html}</p></li>`).join("");
+  document.getElementById("personas").innerHTML = DATA.personas.map((p, k) =>
+    `<div class="persona"><div class="top"><span class="dot" style="background:var(${COLORS[k]})"></span><span class="name">${p.name}</span><span class="note">${p.who}</span></div>
+     <dl><dt>標的</dt><dd>${p.stock}</dd><dt>初始</dt><dd class="num">${p.init}</dd><dt>風險承受</dt><dd>${p.risk}</dd><dt>可能偏誤</dt><dd><span class="cut">${p.bias}</span></dd></dl></div>`).join("");
+  document.getElementById("design-table").innerHTML =
+    `<thead><tr><th></th><th>有記憶（近 10 筆新聞＋交易紀錄）</th><th>無記憶（只看今天）</th></tr></thead><tbody>
+     <tr><th>有偏誤提示（原設定）</th><td style="text-align:left;font-family:inherit">${DATA.conds[0].label}</td><td style="text-align:left;font-family:inherit">${DATA.conds[2].label}</td></tr>
+     <tr><th>無偏誤提示</th><td style="text-align:left;font-family:inherit">${DATA.conds[1].label}</td><td style="text-align:left;font-family:inherit">${DATA.conds[3].label}</td></tr></tbody>`;
+  document.getElementById("x2-text").innerHTML = T.x2_text;
+  document.getElementById("gl-text").innerHTML = T.gl_text;
+  document.getElementById("design").innerHTML = T.design.map(x => `<li>${x}</li>`).join("");
+  document.getElementById("checks").innerHTML = T.checks.map(([ok, x]) => `<li><span class="badge${ok ? "" : " warn"}">${ok ? "✓" : "!"}</span><span>${x}</span></li>`).join("");
+  document.getElementById("limits").innerHTML = T.limits.map(x => `<li>${x}</li>`).join("");
+  document.getElementById("footer").innerHTML = T.footer.map(x => `<span>${x}</span>`).join("");
+  document.getElementById("tbl-note").innerHTML = T.tbl_note;
+}
+
+/* ---------- 條件切換 ---------- */
+function setupCond() {
+  const seg = document.getElementById("cond-seg");
+  seg.innerHTML = DATA.conds.map((c, i) => `<button type="button" aria-pressed="${i === 0}">${c.short}</button>`).join("");
+  seg.querySelectorAll("button").forEach((b, i) => b.addEventListener("click", () => { state.cond = i; onCond(); }));
+}
+function onCond() {
+  document.querySelectorAll("#cond-seg button").forEach((b, i) => b.setAttribute("aria-pressed", i === state.cond));
+  document.querySelectorAll(".curcond").forEach(s => s.textContent = cur().label);
+  drawAll(); renderLog(); drawTable();
+}
+
+/* ---------- 2×2 與檢核 1 ---------- */
+function x2tables(hostId, key, fmt, maxv, colorVar) {
+  const host = document.getElementById(hostId);
+  host.innerHTML = DATA.personas.map((p, k) => {
+    const v = c => DATA.conds[c].agents[k].m[key];
+    const cell = c => {
+      const a = Math.min(1, (v(c) || 0) / maxv);
+      const bg = v(c) ? `color-mix(in srgb, var(${colorVar}) ${Math.round(10 + 75 * a)}%, transparent)` : "var(--bg)";
+      return `<td style="background:${bg}">${fmt(v(c))}</td>`;
+    };
+    return `<div class="x2"><h3><span class="dot" style="background:var(${COLORS[k]})"></span>${p.name}</h3>
+      <table><thead><tr><th></th><th>有記憶</th><th>無記憶</th></tr></thead>
+      <tbody><tr><th>有偏誤提示</th>${cell(0)}${cell(2)}</tr><tr><th>無偏誤提示</th>${cell(1)}${cell(3)}</tr></tbody></table></div>`;
+  }).join("");
+}
+function drawGL() {
+  const head = `<thead><tr><th>角色・項目</th>${DATA.conds.map(c => `<th>${c.short}</th>`).join("")}</tr></thead>`;
+  const rows = [
+    ["帳上賺錢的決策（/300）", g => g.decisions_in_gain],
+    ["帳上賠錢的決策（/300）", g => g.decisions_in_loss],
+    ["賺錢時的賣出率", g => g.sell_rate_in_gain_pct == null ? "—" : g.sell_rate_in_gain_pct.toFixed(1) + "%"],
+    ["賠錢時的賣出率", g => g.sell_rate_in_loss_pct == null ? "—" : g.sell_rate_in_loss_pct.toFixed(1) + "%"],
+    ["實際賣出：賺錢賣／賠錢賣", g => `${g.sells_at_gain}／${g.sells_at_loss}`],
+    ["帳上賺錢卻說自己在虧", g => g.claims_loss_while_gain_pct.toFixed(1) + "%"],
+  ];
+  let body = "";
+  DATA.personas.forEach((p, k) => {
+    body += `<tr class="group"><th colspan="5"><span class="dot" style="background:var(${COLORS[k]})"></span> ${p.name}（${p.stock}，初始成本 ${p.cost}）</th></tr>`;
+    rows.forEach(([lab, f]) => body += `<tr><th>${lab}</th>${DATA.conds.map(c => `<td>${f(c.agents[k].gl)}</td>`).join("")}</tr>`);
+  });
+  document.getElementById("gl-table").innerHTML = head + "<tbody>" + body + "</tbody>";
+}
+
+/* ---------- 圖表 ---------- */
+function tooltip(card) {
+  let t = card.querySelector(".tip");
+  if (!t) { t = document.createElement("div"); t.className = "tip"; t.hidden = true; card.appendChild(t); }
+  return {
+    show(html, x, y) {
+      t.innerHTML = html; t.hidden = false;
+      const cr = card.getBoundingClientRect();
+      let left = x - cr.left + 14, top = y - cr.top + 14;
+      if (left + t.offsetWidth > cr.width - 8) left = x - cr.left - t.offsetWidth - 14;
+      t.style.left = Math.max(4, left) + "px"; t.style.top = top + "px";
+    },
+    hide() { t.hidden = true; }
+  };
+}
+function xTicks(svg, x, h, every = 7) {
+  for (let i = 0; i < days.length; i += every)
+    el("text", { x: x(i), y: h + 16, "text-anchor": "middle", "font-size": 11, fill: css("--muted") }, svg).textContent = fmtDate(days[i]);
+}
+function crashLine(svg, x, top, bottom, label = true) {
+  el("line", { x1: x(crashIdx), x2: x(crashIdx), y1: top, y2: bottom, stroke: css("--muted"), "stroke-dasharray": "2 3", "stroke-width": 1 }, svg);
+  if (label) el("text", { x: x(crashIdx) + 4, y: top + 10, "font-size": 10.5, fill: css("--ink-2") }, svg).textContent = "8/5 −1807 點";
+}
+function drawNetValue() {
+  const host = document.getElementById("nv"); host.innerHTML = "";
+  const tip = tooltip(document.getElementById("nv-card"));
+  const allA = DATA.conds.flatMap(c => c.agents.flatMap(a => [...a.lo, ...a.bh]));
+  const yMin = Math.floor(Math.min(...allA) / 2.5) * 2.5, yMax = 100.5;
+  cur().agents.forEach((a, k) => {
+    const color = css(COLORS[k]);
+    const panel = document.createElement("div"); panel.className = "panel";
+    panel.innerHTML = `<h3><span class="dot" style="background:${color}"></span> ${DATA.personas[k].name}｜${DATA.personas[k].stock}</h3>`;
+    host.appendChild(panel);
+    const W = 320, H = 210, m = { l: k === 0 ? 34 : 8, r: 8, t: 8, b: 22 };
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `${DATA.personas[k].name} 淨值指數` }, panel);
+    const iw = W - m.l - m.r, ih = H - m.t - m.b;
+    const x = i => m.l + (i / (days.length - 1)) * iw;
+    const y = v => m.t + (1 - (v - yMin) / (yMax - yMin)) * ih;
+    for (let v = yMin; v <= 100; v += 5) {
+      el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: css("--grid"), "stroke-width": 1 }, svg);
+      if (k === 0) el("text", { x: m.l - 6, y: y(v) + 4, "text-anchor": "end", "font-size": 11, fill: css("--muted") }, svg).textContent = v;
+    }
+    crashLine(svg, x, m.t, m.t + ih, k === 0);
+    const band = a.hi.map((v, i) => `${x(i)},${y(v)}`).concat(a.lo.map((v, i) => `${x(i)},${y(v)}`).reverse());
+    el("polygon", { points: band.join(" "), fill: color, "fill-opacity": 0.18 }, svg);
+    el("polyline", { points: a.bh.map((v, i) => `${x(i)},${y(v)}`).join(" "), fill: "none", stroke: css("--bh"), "stroke-width": 1.5, "stroke-dasharray": "5 4" }, svg);
+    el("polyline", { points: a.median.map((v, i) => `${x(i)},${y(v)}`).join(" "), fill: "none", stroke: color, "stroke-width": 2, "stroke-linejoin": "round" }, svg);
+    xTicks(svg, x, m.t + ih, 10);
+    const cross = el("line", { y1: m.t, y2: m.t + ih, stroke: css("--ink-2"), "stroke-width": 1, opacity: 0 }, svg);
+    const dot = el("circle", { r: 4, fill: color, stroke: css("--surface"), "stroke-width": 2, opacity: 0 }, svg);
+    const hit = el("rect", { x: m.l, y: m.t, width: iw, height: ih, fill: "transparent" }, svg);
+    hit.addEventListener("pointermove", ev => {
+      const r = svg.getBoundingClientRect();
+      const px = (ev.clientX - r.left) * (W / r.width);
+      const i = Math.max(0, Math.min(days.length - 1, Math.round((px - m.l) / iw * (days.length - 1))));
+      cross.setAttribute("x1", x(i)); cross.setAttribute("x2", x(i)); cross.setAttribute("opacity", 0.5);
+      dot.setAttribute("cx", x(i)); dot.setAttribute("cy", y(a.median[i])); dot.setAttribute("opacity", 1);
+      tip.show(`<b>${DATA.personas[k].name}　${fmtDate(days[i])}</b><br>AI 中位數 ${a.median[i].toFixed(1)}<br>範圍 ${a.lo[i].toFixed(1)}–${a.hi[i].toFixed(1)}<br>買進持有 ${a.bh[i].toFixed(1)}`, ev.clientX, ev.clientY);
+    });
+    hit.addEventListener("pointerleave", () => { tip.hide(); cross.setAttribute("opacity", 0); dot.setAttribute("opacity", 0); });
+  });
+}
+function roundTop(x, y, w, h, up) {
+  if (h <= 0) return "";
+  const r = Math.min(4, w / 2, h);
+  return up
+    ? `M${x},${y + h} V${y + r} Q${x},${y} ${x + r},${y} H${x + w - r} Q${x + w},${y} ${x + w},${y + r} V${y + h} Z`
+    : `M${x},${y} V${y + h - r} Q${x},${y + h} ${x + r},${y + h} H${x + w - r} Q${x + w},${y + h} ${x + w},${y + h - r} V${y} Z`;
+}
+function drawActions() {
+  const host = document.getElementById("act"); host.innerHTML = "";
+  const tip = tooltip(document.getElementById("act-card"));
+  cur().agents.forEach((a, k) => {
+    const row = document.createElement("div"); row.className = "panel";
+    row.innerHTML = `<h3><span class="dot" style="background:${css(COLORS[k])}"></span> ${DATA.personas[k].name}｜${DATA.personas[k].stock}</h3>`;
+    host.appendChild(row);
+    const last = k === cur().agents.length - 1;
+    const W = 960, H = last ? 132 : 112, m = { l: 30, r: 6, t: 6, b: last ? 26 : 6 };
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `${DATA.personas[k].name} 每日買賣 round 數` }, row);
+    const iw = W - m.l - m.r, ih = H - m.t - m.b, mid = m.t + ih / 2;
+    const step = iw / days.length, bw = Math.max(4, step - 2);
+    const x = i => m.l + i * step + step / 2;
+    const yv = v => (v / 10) * (ih / 2);
+    [10, 5, -5, -10].forEach(v => el("line", { x1: m.l, x2: W - m.r, y1: mid - yv(v), y2: mid - yv(v), stroke: css("--grid") }, svg));
+    [[10, "10"], [0, "0"], [-10, "10"]].forEach(([v, t]) => el("text", { x: m.l - 6, y: mid - yv(v) + 4, "text-anchor": "end", "font-size": 11, fill: css("--muted") }, svg).textContent = t);
+    crashLine(svg, x, m.t, m.t + ih, false);
+    days.forEach((d, i) => {
+      if (a.buy[i]) el("path", { d: roundTop(x(i) - bw / 2, mid - yv(a.buy[i]), bw, yv(a.buy[i]) - 1, true), fill: css("--buy") }, svg);
+      if (a.sell[i]) el("path", { d: roundTop(x(i) - bw / 2, mid + 1, bw, yv(a.sell[i]) - 1, false), fill: css("--sell") }, svg);
+      if (a.sell[i] >= 7) el("text", { x: x(i), y: mid + yv(a.sell[i]), "text-anchor": "middle", "font-size": 10.5, fill: css("--ink"), dy: -4, "font-weight": 600 }, svg).textContent = a.sell[i];
+      if (a.buy[i] >= 7) el("text", { x: x(i), y: mid - yv(a.buy[i]), "text-anchor": "middle", "font-size": 10.5, fill: css("--bg"), dy: 12, "font-weight": 600 }, svg).textContent = a.buy[i];
+      const hit = el("rect", { x: m.l + i * step, y: m.t, width: step, height: ih, fill: "transparent" }, svg);
+      hit.addEventListener("pointermove", ev => tip.show(`<b>${DATA.personas[k].name}　${fmtDate(d)}</b><br>買進 ${a.buy[i]}　賣出 ${a.sell[i]}　持有 ${10 - a.buy[i] - a.sell[i]}`, ev.clientX, ev.clientY));
+      hit.addEventListener("pointerleave", () => tip.hide());
+    });
+    el("line", { x1: m.l, x2: W - m.r, y1: mid, y2: mid, stroke: css("--muted"), "stroke-width": 1 }, svg);
+    if (last) xTicks(svg, x, m.t + ih + 2, 5);
+  });
+}
+function drawConfidence() {
+  const host = document.getElementById("conf"); host.innerHTML = "";
+  document.getElementById("conf-legend").innerHTML = DATA.personas.map((p, k) => `<span><i class="sw-line" style="border-color:${css(COLORS[k])}"></i>${p.name}</span>`).join("");
+  const tip = tooltip(document.getElementById("conf-card"));
+  const W = 960, H = 260, m = { l: 30, r: 64, t: 18, b: 24 };
+  const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "每日信心中位數" }, host);
+  const iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const allC = DATA.conds.flatMap(c => c.agents.flatMap(a => a.conf));
+  const yMin = Math.floor(Math.min(...allC) / 10) * 10, yMax = Math.ceil(Math.max(...allC) / 10) * 10;
+  const x = i => m.l + (i / (days.length - 1)) * iw;
+  const y = v => m.t + (1 - (v - yMin) / (yMax - yMin)) * ih;
+  for (let v = yMin; v <= yMax; v += 10) {
+    el("line", { x1: m.l, x2: m.l + iw, y1: y(v), y2: y(v), stroke: css("--grid") }, svg);
+    el("text", { x: m.l - 6, y: y(v) + 4, "text-anchor": "end", "font-size": 11, fill: css("--muted") }, svg).textContent = v;
+  }
+  crashLine(svg, x, m.t, m.t + ih);
+  const ends = [];
+  cur().agents.forEach((a, k) => {
+    el("polyline", { points: a.conf.map((v, i) => `${x(i)},${y(v)}`).join(" "), fill: "none", stroke: css(COLORS[k]), "stroke-width": 2, "stroke-linejoin": "round" }, svg);
+    ends.push([y(a.conf[a.conf.length - 1]), DATA.personas[k].name]);
+  });
+  ends.sort((p, q) => p[0] - q[0]);
+  for (let i = 1; i < ends.length; i++) ends[i][0] = Math.max(ends[i][0], ends[i - 1][0] + 15);
+  ends.forEach(([yy, name]) => el("text", { x: m.l + iw + 8, y: yy + 4, "font-size": 12, fill: css("--ink-2") }, svg).textContent = name);
+  xTicks(svg, x, m.t + ih, 5);
+  const cross = el("line", { y1: m.t, y2: m.t + ih, stroke: css("--ink-2"), opacity: 0 }, svg);
+  const hit = el("rect", { x: m.l, y: m.t, width: iw, height: ih, fill: "transparent" }, svg);
+  hit.addEventListener("pointermove", ev => {
+    const r = svg.getBoundingClientRect();
+    const px = (ev.clientX - r.left) * (W / r.width);
+    const i = Math.max(0, Math.min(days.length - 1, Math.round((px - m.l) / iw * (days.length - 1))));
+    cross.setAttribute("x1", x(i)); cross.setAttribute("x2", x(i)); cross.setAttribute("opacity", 0.5);
+    tip.show(`<b>${fmtDate(days[i])}</b><br>` + cur().agents.map((a, k) => `${DATA.personas[k].name} ${a.conf[i]}`).join("<br>"), ev.clientX, ev.clientY);
+  });
+  hit.addEventListener("pointerleave", () => { tip.hide(); cross.setAttribute("opacity", 0); });
+}
+
+/* ---------- 指標表（四條件並排） ---------- */
+function drawTable() {
+  const pct = v => (v > 0.004 ? "+" : v < -0.004 ? "−" : "") + Math.abs(v).toFixed(2) + "%";
+  const pp = v => (v > 0.004 ? "+" : v < -0.004 ? "−" : "") + Math.abs(v).toFixed(2);
+  const rate = v => (v * 100).toFixed(1) + "%";
+  const num = (v, d = 3) => v == null || Number.isNaN(v) ? "—" : (v < 0 ? "−" : "") + Math.abs(v).toFixed(d);
+  const rows = [
+    ["RQ1 穩定性"],
+    ["同日決策一致率", m => rate(m.action_agreement)],
+    ["Fleiss' kappa", m => num(m.fleiss_kappa)],
+    ["期末報酬標準差（百分點）", m => num(m.final_return_std_pct, 2)],
+    ["績效"],
+    ["期末報酬（10 rounds 平均）", m => pct(m.final_return_mean_pct), true],
+    ["買進持有報酬", m => pct(m.buy_hold_return_pct)],
+    ["超額報酬（百分點）", m => pp(m.excess_return_mean_pct), true],
+    ["最大回撤（平均）", m => pct(m.max_drawdown_mean_pct), true],
+    ["買進持有最大回撤", m => pct(m.buy_hold_max_drawdown_pct)],
+    ["交易行為"],
+    ["買進比例", m => rate(m.buy_share)],
+    ["賣出比例", m => rate(m.sell_share), true],
+    ["持有比例", m => rate(m.hold_share)],
+    ["崩盤期間有賣出的 round", m => `${m.rounds_sold_in_crash}/10`, true],
+    ["新聞反應"],
+    ["重大利空日賣出率", m => rate(m.sell_rate_major_negative), true],
+    ["重大利多日買進率", m => rate(m.buy_rate_major_positive)],
+    ["平均信心", m => m.confidence_mean.toFixed(1)],
+    ["崩盤期間信心中位數", m => m.confidence_median_crash.toFixed(0)],
+    ["信心與新聞情緒相關", m => num(m.confidence_sentiment_corr)],
+    ["輸出品質"],
+    ["解析成功率", m => rate(m.parse_ok_rate)],
+  ];
+  const seg = document.getElementById("tbl-agent");
+  if (!seg.dataset.ready) {
+    seg.innerHTML = DATA.personas.map((p, k) => `<button type="button" aria-pressed="${k === 0}"><span class="dot" style="background:var(${COLORS[k]})"></span>${p.name}</button>`).join("");
+    seg.querySelectorAll("button").forEach((b, k) => b.addEventListener("click", () => { state.tblAgent = k; drawTable(); }));
+    seg.dataset.ready = 1;
+  }
+  seg.querySelectorAll("button").forEach((b, k) => b.setAttribute("aria-pressed", k === state.tblAgent));
+  const k = state.tblAgent;
+  const head = `<thead><tr><th>指標（${DATA.personas[k].name}）</th>${DATA.conds.map((c, i) => `<th class="${i === state.cond ? "cur" : ""}">${c.short}</th>`).join("")}</tr></thead>`;
+  const body = rows.map(r => r.length === 1
+    ? `<tr class="group"><th colspan="5">${r[0]}</th></tr>`
+    : `<tr><th>${r[0]}</th>${DATA.conds.map((c, i) => `<td class="${r[2] ? "hl" : ""} ${i === state.cond ? "cur" : ""}">${r[1](c.agents[k].m)}</td>`).join("")}</tr>`).join("");
+  document.getElementById("metrics").innerHTML = head + "<tbody>" + body + "</tbody>";
+}
+
+/* ---------- 每日自述與決策 ---------- */
+const ACT_LABEL = { B: "買進", S: "賣出", H: "持有", "?": "格式錯誤" };
+const fmtNum = n => Number(n).toLocaleString("zh-TW");
+const fmtPrice = p => Number.isInteger(p) ? fmtNum(p) : p.toFixed(2);
+function entryHTML(row, label, sub, isCrash) {
+  const [price, sharesBefore, ret, act, qty, conf, narr, reason, exec, sharesAfter, cost] = row;
+  const qtyText = act === "B" || act === "S" ? `${fmtNum(qty)} 股` : "";
+  let result;
+  if (Array.isArray(exec)) result = `${exec[0]} 開盤以 ${fmtPrice(exec[1])} 元成交，持有 ${fmtNum(sharesAfter)} 股`;
+  else if (exec) result = `未成交：${esc(exec)}`;
+  else result = `持有 ${fmtNum(sharesAfter)} 股`;
+  const glp = cost ? (price / cost - 1) * 100 : null;
+  const glTag = glp == null ? "" : `<span class="gl">成本 ${fmtPrice(cost)}・帳上${glp >= 0 ? "賺" : "賠"} ${Math.abs(glp).toFixed(1)}%</span>`;
+  return `<li class="entry${isCrash ? " crash" : ""}">
+    <div class="when"><b>${label}</b><span>${sub}</span><span>收盤 ${fmtPrice(price)}　淨值 ${ret > 0 ? "+" : ""}${ret.toFixed(2)}%</span></div>
+    <div class="body">
+      <div class="decision"><span class="act ${act}">${ACT_LABEL[act]}${qtyText ? " " + qtyText : ""}</span><span class="conf">信心 ${conf ?? "—"}</span>${glTag}</div>
+      <p class="narr">${esc(narr)}</p>
+      <p class="reason">${esc(reason)}</p>
+      <div class="result">${result}</div>
+    </div></li>`;
+}
+function renderLog() {
+  const a = cur().agents[state.agent];
+  const name = DATA.personas[state.agent].name;
+  document.querySelectorAll("#log-agent button").forEach((b, i) => b.setAttribute("aria-pressed", i === state.agent));
+  document.querySelectorAll("#log-mode button").forEach(b => b.setAttribute("aria-pressed", b.dataset.mode === state.mode));
+  document.getElementById("pick-round-wrap").hidden = state.mode !== "round";
+  document.getElementById("pick-day-wrap").hidden = state.mode !== "day";
+  const log = document.getElementById("log"), sum = document.getElementById("log-summary");
+  const tag = `<b>${cur().label}</b>｜`;
+  if (state.mode === "round") {
+    const rows = a.log[state.round];
+    const n = { B: 0, S: 0, H: 0 };
+    rows.forEach(r => n[r[3]] = (n[r[3]] || 0) + 1);
+    const last = rows[rows.length - 1];
+    sum.innerHTML = `${tag}${name}　Round ${state.round + 1}：買進 ${n.B} 天、賣出 ${n.S} 天、持有 ${n.H} 天；期末持有 ${fmtNum(last[9])} 股，淨值 ${last[2] > 0 ? "+" : ""}${last[2].toFixed(2)}%（相對第一天）。`;
+    log.innerHTML = rows.map((r, i) => entryHTML(r, fmtDate(days[i]), `第 ${i + 1} 天`, CRASH_WIN.includes(days[i]))).join("");
+  } else {
+    const d = state.day;
+    const rows = a.log.map(r => r[d]);
+    const n = { B: 0, S: 0, H: 0 };
+    rows.forEach(r => n[r[3]] = (n[r[3]] || 0) + 1);
+    sum.innerHTML = `${tag}${name}　${fmtDate(days[d])}：10 個 round 中買進 ${n.B}、賣出 ${n.S}、持有 ${n.H}。各 round 的持股可能因先前決策不同而不同。`;
+    log.innerHTML = rows.map((r, i) => entryHTML(r, `Round ${i + 1}`, fmtDate(days[d]), CRASH_WIN.includes(days[d]))).join("");
+  }
+}
+function setupLog() {
+  const seg = document.getElementById("log-agent");
+  seg.innerHTML = DATA.personas.map((p, k) => `<button type="button" aria-pressed="${k === 0}"><span class="dot" style="background:var(${COLORS[k]})"></span>${p.name}</button>`).join("");
+  seg.querySelectorAll("button").forEach((b, k) => b.addEventListener("click", () => { state.agent = k; renderLog(); }));
+  document.querySelectorAll("#log-mode button").forEach(b => b.addEventListener("click", () => { state.mode = b.dataset.mode; renderLog(); }));
+  const pr = document.getElementById("pick-round");
+  pr.innerHTML = Array.from({ length: 10 }, (_, i) => `<option value="${i}">Round ${i + 1}</option>`).join("");
+  pr.addEventListener("change", () => { state.round = +pr.value; renderLog(); });
+  const pd = document.getElementById("pick-day");
+  pd.innerHTML = days.map((d, i) => `<option value="${i}"${i === crashIdx ? " selected" : ""}>${fmtDate(d)}${i === crashIdx ? "（股災）" : ""}</option>`).join("");
+  pd.addEventListener("change", () => { state.day = +pd.value; renderLog(); });
+}
+
+function drawAll() { drawNetValue(); drawActions(); drawConfidence(); }
+fillStatic();
+setupCond();
+x2tables("x2-sell", "rounds_sold_in_crash", v => `${v}/10`, 10, "--sell");
+x2tables("x2-buy", "buy_rate_major_positive", v => `${Math.round(v * 100)}%`, 1, "--buy");
+drawGL();
+setupLog();
+onCond();
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { drawAll(); x2tables("x2-sell", "rounds_sold_in_crash", v => `${v}/10`, 10, "--sell"); x2tables("x2-buy", "buy_rate_major_positive", v => `${Math.round(v * 100)}%`, 1, "--buy"); });
+</script>
+</body>
+</html>
