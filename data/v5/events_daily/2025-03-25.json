@@ -1,0 +1,66 @@
+[
+  {
+    "event_id": "V5-0105",
+    "date": "2025-03-25",
+    "headline": "長老提前卡位！這檔「超人氣債券ETF」配息0.07元遭搶買　另豪砸破億元進貨00878",
+    "body": "台股3月24日收22,106.64點，跌102.46點。據玩股網統計，八大公股當日買超上市ETF張數第一名為國泰永續高股息（00878），斥資破億元買超4,873張。00878上月20日已除息，每股配息0.5元，年化配息率約8.9%。",
+    "source": "FTNN新聞網",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2025-03-25_08:43:41.558",
+      "url": "https://tw.news.yahoo.com/%E9%95%B7%E8%80%81%E6%8F%90%E5%89%8D%E5%8D%A1%E4%BD%8D-%E9%80%99%E6%AA%94-%E8%B6%85%E4%BA%BA%E6%B0%A3%E5%82%B5%E5%88%B8etf-%E9%85%8D%E6%81%AF0-07%E5%85%83%E9%81%AD%E6%90%B6%E8%B2%B7-231500935.html",
+      "publish_time_taipei": "2025-03-25 07:15"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0103",
+    "date": "2025-03-25",
+    "headline": "盤前／美股全線噴發！川普一席話救了市場？台股今有望強勢開高！",
+    "body": "川普政府可能延後或調整4月2日關稅措施，美股四大指數週一全面上漲，道瓊漲597.97點、費半漲2.99%、那斯達克漲2.27%，台積電ADR漲4.43%，台指期夜盤漲184點。台股前一日收22106.64點，跌102.46點，外資賣超114.7億元。",
+    "source": "三立新聞網 setn.com",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-25_08:40:39.907",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E7%BE%8E%E8%82%A1%E5%85%A8%E7%B7%9A%E5%99%B4%E7%99%BC-%E5%B7%9D%E6%99%AE-%E5%B8%AD%E8%A9%B1%E6%95%91%E4%BA%86%E5%B8%82%E5%A0%B4-%E5%8F%B0%E8%82%A1%E4%BB%8A%E6%9C%89%E6%9C%9B%E5%BC%B7%E5%8B%A2%E9%96%8B%E9%AB%98-001300200.html",
+      "publish_time_taipei": "2025-03-25 08:13"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0104",
+    "date": "2025-03-25",
+    "headline": "川普關稅政策軟化！美股狂飆近600點 台股早盤漲逾300點 台積電飆至995元",
+    "body": "川普政府可能延後或調整4/2實施的對等關稅，美股週一道瓊大漲597.97點、那指漲2.27%、費半漲2.99%，台積電ADR漲2.51%。台股3/25開高，加權指數最高漲逾300點至22414點，台積電最高漲23元至995元，聯發科漲近4%。",
+    "source": "太報",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_1a793320dbb4bbddf5efa687",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E9%97%9C%E7%A8%85%E6%94%BF%E7%AD%96%E8%BB%9F%E5%8C%96-%E7%BE%8E%E8%82%A1%E7%8B%82%E9%A3%86%E8%BF%91600%E9%BB%9E-%E5%8F%B0%E8%82%A1%E6%97%A9%E7%9B%A4%E6%BC%B2%E9%80%BE300%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%A3%86%E8%87%B3995%E5%85%83-015831817.html",
+      "publish_time_taipei": "2025-03-25 09:58"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0106",
+    "date": "2025-03-25",
+    "headline": "綠到有牛在吃草！他買台積電、鴻海等AI慘賠52萬　網點可等1時間逃離：「這2檔」建議長期持有",
+    "body": "受美國總統川普關稅政策不明朗影響，台股震盪、AI個股走弱。一名網友在Dcard貼出持有鴻海、廣達、台積電、福裕、均豪5檔股票，虧損近52萬元、報酬率-18%。多名網友認為台積電、鴻海可長期持有，均豪與廣達則建議逢反彈出場。",
+    "source": "FTNN新聞網",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2317",
+    "source_ref": {
+      "uid": "2025-03-25_23:20:57.385",
+      "url": "https://tw.news.yahoo.com/%E7%B6%A0%E5%88%B0%E6%9C%89%E7%89%9B%E5%9C%A8%E5%90%83%E8%8D%89-%E4%BB%96%E8%B2%B7%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E9%B4%BB%E6%B5%B7%E7%AD%89ai%E6%85%98%E8%B3%A052%E8%90%AC-%E7%B6%B2%E9%BB%9E%E5%8F%AF%E7%AD%891%E6%99%82%E9%96%93%E9%80%83%E9%9B%A2-%E9%80%992%E6%AA%94-144500999.html",
+      "publish_time_taipei": "2025-03-25 22:45"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

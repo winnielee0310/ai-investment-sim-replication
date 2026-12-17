@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D008",
+    "date": "2024-07-25",
+    "headline": "美股受特斯拉和Alphabet財報欠佳衝擊 四大指數全面重挫",
+    "body": "特斯拉與Alphabet財報不如預期，道瓊24日跌504點、跌破4萬點，那斯達克跌3.64%，費半重挫5.41%；輝達跌6.8%，台積電ADR跌5.9%。",
+    "source": "民視",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_172966d3d26654c9a4999e26",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E5%8F%97%E7%89%B9%E6%96%AF%E6%8B%89%E5%92%8Calphabet%E8%B2%A1%E5%A0%B1%E6%AC%A0%E4%BD%B3%E8%A1%9D%E6%93%8A-%E5%9B%9B%E5%A4%A7%E6%8C%87%E6%95%B8%E5%85%A8%E9%9D%A2%E9%87%8D%E6%8C%AB-221911009.html",
+      "publish_time_taipei": "2024-07-25 06:19"
+    }
+  },
+  {
+    "event_id": "E015",
+    "date": "2024-07-25",
+    "headline": "台積電ADR暴跌6%！ 謝金河：台股恐跌６百點、部分個股探半年線",
+    "body": "凱米颱風使台股7/24、7/25休市兩天，期間特斯拉與Google財報不佳拖累美股，台積電ADR暴跌約6%，市場預期台股開盤將補跌。",
+    "source": "太報",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_a520517e9b402827ef09db83",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%9A%B4%E8%B7%8C6-%E8%AC%9D%E9%87%91%E6%B2%B3-%E5%8F%B0%E8%82%A1%E6%81%90%E8%B7%8C-%E7%99%BE%E9%BB%9E-%E9%83%A8%E5%88%86%E5%80%8B%E8%82%A1%E6%8E%A2%E5%8D%8A%E5%B9%B4%E7%B7%9A-004410452.html",
+      "publish_time_taipei": "2024-07-25 08:44"
+    }
+  }
+]

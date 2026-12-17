@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "E016",
+    "date": "2024-07-26",
+    "headline": "外資逃命賣超846億元，創台股史上第三高！指數終場大跌752點，2萬2一度失守，為何法人認為這只是多頭修正，AI股還有戲？",
+    "body": "颱風假後台股補跌，盤中重挫逾970點，終場大跌752點收22119點，外資賣超846億元創史上第三高；台積電盤中最低跌至915元。",
+    "source": "今周刊",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_f873c247599f9c586a1e5461",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E9%80%83%E5%91%BD%E8%B3%A3%E8%B6%85846%E5%84%84%E5%85%83-%E5%89%B5%E5%8F%B0%E8%82%A1%E5%8F%B2%E4%B8%8A%E7%AC%AC%E4%B8%89%E9%AB%98-%E6%8C%87%E6%95%B8%E7%B5%82%E5%A0%B4%E5%A4%A7%E8%B7%8C752%E9%BB%9E-2%E8%90%AC2-%E5%BA%A6%E5%A4%B1%E5%AE%88-102646158.html",
+      "publish_time_taipei": "2024-07-26 18:26"
+    }
+  },
+  {
+    "event_id": "E017",
+    "date": "2024-07-26",
+    "headline": "台股暴跌！高股息ETF有甜甜價、00878爆量",
+    "body": "台股大跌之際，高股息ETF成交爆量，00878吸引逢低承接買盤。",
+    "source": "今日新聞NOWNEWS",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "backfill_50c7a673c4f6983a42ecf920",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%9A%B4%E8%B7%8C-%E9%AB%98%E8%82%A1%E6%81%AFetf%E6%9C%89%E7%94%9C%E7%94%9C%E5%83%B9-00878%E7%88%86%E9%87%8F-121352226.html",
+      "publish_time_taipei": "2024-07-26 20:13"
+    }
+  }
+]

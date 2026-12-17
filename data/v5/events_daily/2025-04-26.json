@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "V5-0212",
+    "date": "2025-04-26",
+    "headline": "權值股反攻 台股收復月線",
+    "body": "受Fed官員釋出6月可能降息的鴿派訊號激勵，台股25日加權指數高點觸及20,012點，終場上漲393點、收19,872點站回月線，成交量2,985億元。周線上漲477點，終止連四跌。台積電漲24元收888元，三大法人同步買超，外資買超145.68億元，單周轉買超275.36億元，終止連八周賣超。",
+    "source": "工商時報",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-26_06:12:28.834",
+      "url": "https://tw.news.yahoo.com/%E6%AC%8A%E5%80%BC%E8%82%A1%E5%8F%8D%E6%94%BB-%E5%8F%B0%E8%82%A1%E6%94%B6%E5%BE%A9%E6%9C%88%E7%B7%9A-201000487.html",
+      "publish_time_taipei": "2025-04-26 04:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0213",
+    "date": "2025-04-26",
+    "headline": "川普對關稅、Fed態度軟化！　美股續漲、台積電ADR漲0.56％",
+    "body": "川普對關稅及撤換Fed主席態度軟化，美股週五續漲。道瓊漲0.05%，那斯達克漲1.26%，標普500漲0.74%，費半漲1.03%，台積電ADR漲0.56%。川普稱美中正就關稅協議進行談判，輝達漲4.30%。",
+    "source": "中廣新聞網",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-26_07:45:58.263",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%B0%8D%E9%97%9C%E7%A8%85-fed%E6%85%8B%E5%BA%A6%E8%BB%9F%E5%8C%96-%E7%BE%8E%E8%82%A1%E7%BA%8C%E6%BC%B2-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B20-56-230622797.html",
+      "publish_time_taipei": "2025-04-26 07:06"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

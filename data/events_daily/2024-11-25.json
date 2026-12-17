@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D258",
+    "date": "2024-11-25",
+    "headline": "台積電、日月光 搭輝達順風車",
+    "body": "輝達第三季營收351億美元創新高，預估第四季營收375億美元；執行長黃仁勳在財報會議中感謝台積電與日月光對Blackwell平台的貢獻，台積電被視為主要受惠者。",
+    "source": "工商時報 • 4 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-11-25_08:37:01.844",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E6%97%A5%E6%9C%88%E5%85%89-%E6%90%AD%E8%BC%9D%E9%81%94%E9%A0%86%E9%A2%A8%E8%BB%8A-201000852.html",
+      "publish_time_taipei": "2024-11-25 04:10"
+    }
+  },
+  {
+    "event_id": "D256",
+    "date": "2024-11-25",
+    "headline": "元富期貨：MSCI爆量甩尾，大盤漲勢收斂，23000點整數關卡得而復失",
+    "body": "美國11月綜合PMI初值55.3優於預期，台股25日早盤大漲逾200點，隨權值股翻黑及尾盤MSCI調整，終場僅漲44.05點收22948.37點，成交量4689億元。",
+    "source": "財訊快報 • 41 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-25_16:52:09.958",
+      "url": "https://tw.news.yahoo.com/%E5%85%83%E5%AF%8C%E6%9C%9F%E8%B2%A8-msci%E7%88%86%E9%87%8F%E7%94%A9%E5%B0%BE-%E5%A4%A7%E7%9B%A4%E6%BC%B2%E5%8B%A2%E6%94%B6%E6%96%82-23000%E9%BB%9E%E6%95%B4%E6%95%B8%E9%97%9C%E5%8D%A1%E5%BE%97%E8%80%8C%E5%BE%A9%E5%A4%B1-081103993.html",
+      "publish_time_taipei": "2024-11-25 16:11"
+    }
+  },
+  {
+    "event_id": "D257",
+    "date": "2024-11-25",
+    "headline": "川普新財長出身華爾街　美股道瓊漲逾400點",
+    "body": "川普提名華爾街避險基金經理貝森特出任財政部長，緩解市場對通膨議程的憂慮，美股25日開盤走高，道瓊上漲逾460點創歷史新高，費半漲逾1%。",
+    "source": "今日新聞NOWnews • 2 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-26_01:57:07.638",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E6%96%B0%E8%B2%A1%E9%95%B7%E5%87%BA%E8%BA%AB%E8%8F%AF%E7%88%BE%E8%A1%97-%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E6%BC%B2%E9%80%BE400%E9%BB%9E-153516316.html",
+      "publish_time_taipei": "2024-11-25 23:35"
+    }
+  }
+]

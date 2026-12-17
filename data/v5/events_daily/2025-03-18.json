@@ -1,0 +1,66 @@
+[
+  {
+    "event_id": "V5-0083",
+    "date": "2025-03-18",
+    "headline": "160萬人睡醒領錢！ 「國民ETF」 00878配息今入帳",
+    "body": "國泰永續高股息（00878）於3月18日發放第一季配息，每股0.5元，總金額預估逾89億元，除息前約160萬人參與。去年四季分別配0.4、0.51、0.55、0.55元，本次小幅縮水。前次配息58天填息，截至3月14日受益人達164.5萬人，今年增約9萬人。",
+    "source": "Yahoo奇摩股市",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2025-03-18_09:12:10.011",
+      "url": "https://tw.news.yahoo.com/160%E8%90%AC%E4%BA%BA%E7%9D%A1%E9%86%92%E9%A0%98%E9%8C%A2%EF%BC%81-%E3%80%8C%E5%9C%8B%E6%B0%91etf%E3%80%8D-00878%E9%85%8D%E6%81%AF%E4%BB%8A%E5%85%A5%E5%B8%B3-010559996.html",
+      "publish_time_taipei": "2025-03-18 09:05"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0081",
+    "date": "2025-03-18",
+    "headline": "美國經濟衰退可能性不定 關稅政策反覆無常 牽動台股震盪",
+    "body": "街口投信指出，美國通膨數據放緩，但川普不排除關稅不確定性引發經濟衰退，密大消費者信心指數跌至疫情解封以來新低。上週標普跌2.3%、道瓊跌3.1%、那斯達克跌2.4%、費半跌0.7%，台股再度回跌。川普稱將於4/2前公布對等關稅清單。",
+    "source": "民視",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_d6d2a81b6b78a6ad0d82c2a2",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%9C%8B%E7%B6%93%E6%BF%9F%E8%A1%B0%E9%80%80%E5%8F%AF%E8%83%BD%E6%80%A7%E4%B8%8D%E5%AE%9A-%E9%97%9C%E7%A8%85%E6%94%BF%E7%AD%96%E5%8F%8D%E8%A6%86%E7%84%A1%E5%B8%B8-%E7%89%BD%E5%8B%95%E5%8F%B0%E8%82%A1%E9%9C%87%E7%9B%AA-092149859.html",
+      "publish_time_taipei": "2025-03-18 17:21"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0082",
+    "date": "2025-03-18",
+    "headline": "台股給力+央行護盤 新台幣守住32.99元、小升0.8分",
+    "body": "美股四大指數反彈，台股3月18日上漲153.04點。新台幣兌美元終場收32.997元、升0.8分，總成交值18.25億美元。盤中進口商與政府基金買美元，匯價一度觸及33.035元，後因出口商拋匯及央行尾盤拉抬，重返32.99元字頭。市場關注Fed利率決策與輝達GTC大會。",
+    "source": "太報",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-18_18:33:25.917",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%B5%A6%E5%8A%9B-%E5%A4%AE%E8%A1%8C%E8%AD%B7%E7%9B%A4-%E6%96%B0%E5%8F%B0%E5%B9%A3%E5%AE%88%E4%BD%8F32-99%E5%85%83-%E5%B0%8F%E5%8D%870-094848871.html",
+      "publish_time_taipei": "2025-03-18 17:48"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0084",
+    "date": "2025-03-18",
+    "headline": "0056勁敵009802明掛牌！ 聯發科、長榮等10大成分股揭曉",
+    "body": "富邦旗艦50（009802）於3月6日獲准成立，3月19日掛牌上市，標題稱其為0056勁敵。前十大成分股包括聯發科、富邦金、中信金、台達電、長榮等。該ETF追蹤台灣上市上櫃旗艦動能50指數，於3月、9月換股，每次換股不超過24檔。",
+    "source": "Yahoo奇摩股市",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "0056",
+    "source_ref": {
+      "uid": "2025-03-18_18:28:44.384",
+      "url": "https://tw.news.yahoo.com/0056%E5%8B%81%E6%95%B5009802%E6%98%8E%E6%8E%9B%E7%89%8C%EF%BC%81-%E8%81%AF%E7%99%BC%E7%A7%91%E3%80%81%E9%95%B7%E6%A6%AE%E7%AD%8910%E5%A4%A7%E6%88%90%E5%88%86%E8%82%A1%E6%8F%AD%E6%9B%89-101157078.html",
+      "publish_time_taipei": "2025-03-18 18:11"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "event_id": "V5-0234",
+    "date": "2025-05-02",
+    "headline": "盤前／ 微軟Meta財報炸裂　激勵美股八連紅　台股收假完開門紅?",
+    "body": "微軟與Meta財報優於預期，股價分別漲逾7%與4%，美股週四收高，那斯達克漲1.5%、標普500漲0.6%、道瓊漲0.2%，連八紅創今年最長紀錄。北京暗示美方主動聯繫，盼重啟貿易談判。台指期夜盤漲276點收20430點，三大法人上交易日賣超近99億元。",
+    "source": "三立新聞網 setn.com",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-05-02_08:37:54.191",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E5%BE%AE%E8%BB%9F%E8%87%89%E6%9B%B8%E8%B2%A1%E5%A0%B1%E7%82%B8%E8%A3%82-%E6%BF%80%E5%8B%B5%E7%BE%8E%E8%82%A1%E5%85%AB%E9%80%A3%E7%B4%85-%E5%8F%B0%E8%82%A1%E6%94%B6%E5%81%87%E5%AE%8C%E9%96%8B%E9%96%80%E7%B4%85-223900536.html",
+      "publish_time_taipei": "2025-05-02 06:39"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0235",
+    "date": "2025-05-02",
+    "headline": "開盤／台指期狂噴　帶動大盤漲378點直攻20600點！台積電強噴30元",
+    "body": "美股三大指數八連紅，寫下今年最長漲勢，微軟、Meta財報優於預期，微軟股價大漲逾7%，Meta飆升超過4%。激勵台指期大漲388點，台股5月2日開盤第一盤漲378點至20613.25點，台積電漲30元至938元；蘋果、亞馬遜財報則表現不一。",
+    "source": "三立新聞網 setn.com",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-05-02_10:16:34.602",
+      "url": "https://tw.news.yahoo.com/%E9%96%8B%E7%9B%A4-%E5%8F%B0%E6%8C%87%E6%9C%9F%E7%8B%82%E5%99%B4-%E5%B8%B6%E5%8B%95%E5%A4%A7%E7%9B%A4%E6%BC%B2378%E9%BB%9E%E7%9B%B4%E6%94%BB20600%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%BC%B7%E5%99%B430%E9%BB%9E-011100108.html",
+      "publish_time_taipei": "2025-05-02 09:11"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0236",
+    "date": "2025-05-02",
+    "headline": "美科技巨頭財報亮眼！ 台積電領漲台股2日早盤上揚逾400點",
+    "body": "微軟與Meta財報優於預期，美股1日主要指數上漲，那斯達克漲1.52%、費半漲0.42%。台股5月2日開盤大漲299.05點，10點前最高達20646.67點、漲逾411點，台積電領漲，10點前漲25元至933元，半導體類股漲逾2%。",
+    "source": "CTWANT",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_7d466bd45dd4bfc8ae32f104",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E7%A7%91%E6%8A%80%E5%B7%A8%E9%A0%AD%E8%B2%A1%E5%A0%B1%E4%BA%AE%E7%9C%BC-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%A0%98%E6%BC%B2%E5%8F%B0%E8%82%A12%E6%97%A5%E6%97%A9%E7%9B%A4%E4%B8%8A%E6%8F%9A%E9%80%BE400%E9%BB%9E-020038130.html",
+      "publish_time_taipei": "2025-05-02 10:00"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0237",
+    "date": "2025-05-02",
+    "headline": "鴻海勁揚4%！投信「連買6天」再奉上5.4億　這檔GB200受惠股也吸金5.7億",
+    "body": "台股加權指數5月2日漲552.61點、漲2.73%，收20,787.64點。鴻海由跌轉漲，勁揚4.24%收147.5元，成交量5.8萬張；外資買超2.1萬張，投信砸5.49億元買進3755張，已連買6日，為投信當日買超張數最多個股。",
+    "source": "FTNN新聞網",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2317",
+    "source_ref": {
+      "uid": "2025-05-02_20:24:28.100",
+      "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E5%8B%81%E6%8F%9A4-%E6%8A%95%E4%BF%A1-%E9%80%A3%E8%B2%B76%E5%A4%A9-%E5%86%8D%E5%A5%89%E4%B8%8A5-4%E5%84%84-110000900.html",
+      "publish_time_taipei": "2025-05-02 19:00"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

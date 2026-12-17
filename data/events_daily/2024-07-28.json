@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D010",
+    "date": "2024-07-28",
+    "headline": "賣超846億元！外資撤出創史上第3大",
+    "body": "26日外資賣超846億元為史上第三大，三大法人合計賣超973億元，僅投信買超；法人認為下檔仍有買盤，止跌關鍵看下週美國科技股財報。",
+    "source": "引新聞",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_9cb0f1545a61670c2524f55c",
+      "url": "https://tw.news.yahoo.com/%E8%B3%A3%E8%B6%85846%E5%84%84%E5%85%83-%E5%A4%96%E8%B3%87%E6%92%A4%E5%87%BA%E5%89%B5%E5%8F%B2%E4%B8%8A%E7%AC%AC3%E5%A4%A7-014312988.html",
+      "publish_time_taipei": "2024-07-28 09:43"
+    }
+  },
+  {
+    "event_id": "D011",
+    "date": "2024-07-28",
+    "headline": "台股自高點修正近滿足點 低接質優科技股",
+    "body": "台股本週下跌3.28%，基金經理人認為已自高點修正約10%、接近修正滿足點；投信連續8週買超，外資本週賣超795億元。",
+    "source": "今日新聞NOWNEWS",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_924c6cf600f03cc0799fe3da",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%87%AA%E9%AB%98%E9%BB%9E%E4%BF%AE%E6%AD%A3%E8%BF%91%E6%BB%BF%E8%B6%B3%E9%BB%9E-%E4%BD%8E%E6%8E%A5%E8%B3%AA%E5%84%AA%E7%A7%91%E6%8A%80%E8%82%A1-042015727.html",
+      "publish_time_taipei": "2024-07-28 14:15"
+    }
+  },
+  {
+    "event_id": "D012",
+    "date": "2024-07-28",
+    "headline": "台積電股東上週增7.7萬人 總數突破140萬人",
+    "body": "台積電上週下跌46元收924元、市值縮水1.19兆元，股東人數仍增加7.7萬人、突破140萬人；法人認為回檔是漲多修正，基本面未改變。",
+    "source": "中央社",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_09bb064f08ca57be62899448",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%82%A1%E6%9D%B1%E4%B8%8A%E9%80%B1%E5%A2%9E7-7%E8%90%AC%E4%BA%BA-%E7%B8%BD%E6%95%B8%E7%AA%81%E7%A0%B4140%E8%90%AC%E4%BA%BA-074839063.html",
+      "publish_time_taipei": "2024-07-28 15:48"
+    }
+  }
+]

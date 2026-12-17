@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "V5-0131",
+    "date": "2025-04-02",
+    "headline": "盤前／川普關稅將至那指止跌 台股開盤風雨欲來？",
+    "body": "美股收盤漲跌互見，那指止住連四黑、上漲0.9%，台指期夜盤漲147點至21,334點，台積電期貨盤後漲3元。川普對等關稅定4月2日生效，細節將於台灣時間週四凌晨公布。法人合計賣超29.5億元，外資賣超43.9億元、期貨淨空單29,385口，投信買超53.4億元，融資減少約15億元。",
+    "source": "三立新聞網 setn.com",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_4edeb96ecf082b038a9d867a",
+      "url": "https://tw.news.yahoo.com/%E9%96%8B%E7%9B%A4-%E5%B7%9D%E6%99%AE%E9%97%9C%E7%A8%85%E5%B0%87%E8%87%B3%E9%82%A3%E6%8C%87%E6%AD%A2%E8%B7%8C-%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E9%A2%A8%E9%9B%A8%E6%AC%B2%E4%BE%86-001100951.html",
+      "publish_time_taipei": "2025-04-02 08:11"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0132",
+    "date": "2025-04-02",
+    "headline": "靜待對等關稅出爐! 台股量縮觀望 台積電翻黑震盪 加權指數收漲18點",
+    "body": "美國即將公布對等關稅，加上清明連假在即，台股觀望氣氛濃厚、量縮震盪，加權指數終場收漲18.05點至21298.22點，成交量約2328億元。台積電翻黑收跌2元至942元；新台幣暫收33.204元，續創逾9年低點。",
+    "source": "太報",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_6500c9424e682c52b6c92e8e",
+      "url": "https://tw.news.yahoo.com/%E5%85%A8%E6%9D%91%E8%A7%80%E6%9C%9B%E5%B0%8D%E7%AD%89%E9%97%9C%E7%A8%85%E5%87%BA%E7%88%90-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8D%88%E7%9B%A4%E7%BF%BB%E9%BB%91-%E5%8A%A0%E6%AC%8A%E6%8C%87%E6%95%B8%E6%8B%89%E5%9B%9E%E5%B9%B3%E7%9B%A4%E9%9C%87%E7%9B%AA-043219048.html",
+      "publish_time_taipei": "2025-04-02 13:42"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

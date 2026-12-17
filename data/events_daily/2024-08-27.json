@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "E081",
+    "date": "2024-08-27",
+    "headline": "市場待輝達財報美股漲跌互見 道瓊創收盤歷史新高",
+    "body": "市場等待輝達財報，美股漲跌互見，道瓊創收盤歷史新高，費半走弱。",
+    "source": "民視",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_80cbbcd9358450196dc1b8a3",
+      "url": "https://tw.news.yahoo.com/%E5%B8%82%E5%A0%B4%E5%BE%85%E8%BC%9D%E9%81%94%E8%B2%A1%E5%A0%B1%E7%BE%8E%E8%82%A1%E6%BC%B2%E8%B7%8C%E4%BA%92%E8%A6%8B-%E9%81%93%E7%93%8A%E5%89%B5%E6%94%B6%E7%9B%A4%E6%AD%B7%E5%8F%B2%E6%96%B0%E9%AB%98-222505027.html",
+      "publish_time_taipei": "2024-08-27 06:25"
+    }
+  },
+  {
+    "event_id": "E082",
+    "date": "2024-08-27",
+    "headline": "尾盤跌勢收斂！終場加權指數小跌55點 台積電收942元",
+    "body": "台股量縮整理，終場小跌55點，台積電收942元。",
+    "source": "民視",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_9218ef689366061a19bb9448",
+      "url": "https://tw.news.yahoo.com/%E5%B0%BE%E7%9B%A4%E8%B7%8C%E5%8B%A2%E6%94%B6%E6%96%82-%E7%B5%82%E5%A0%B4%E5%8A%A0%E6%AC%8A%E6%8C%87%E6%95%B8%E5%B0%8F%E8%B7%8C55%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%94%B6942%E5%85%83-054853330.html",
+      "publish_time_taipei": "2024-08-27 13:48"
+    }
+  },
+  {
+    "event_id": "E083",
+    "date": "2024-08-27",
+    "headline": "觀望輝達財報出爐 外資賣超130億元 台股量縮下跌55點 成交量不足3000億元",
+    "body": "觀望輝達財報，外資賣超130億元，台股成交量不足3000億元、創近7個月低量。",
+    "source": "太報",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_6cd4d9b908541e7c4a8b6bca",
+      "url": "https://tw.news.yahoo.com/%E8%A7%80%E6%9C%9B%E8%BC%9D%E9%81%94%E8%B2%A1%E5%A0%B1%E5%87%BA%E7%88%90-%E5%A4%96%E8%B3%87%E8%B3%A3%E8%B6%85130%E5%84%84%E5%85%83-%E5%8F%B0%E8%82%A1%E9%87%8F%E7%B8%AE%E4%B8%8B%E8%B7%8C55%E9%BB%9E-%E6%88%90%E4%BA%A4%E9%87%8F%E4%B8%8D%E8%B6%B33000%E5%84%84%E5%85%83-071405584.html",
+      "publish_time_taipei": "2024-08-27 15:14"
+    }
+  }
+]

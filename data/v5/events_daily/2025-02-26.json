@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0016",
+    "date": "2025-02-26",
+    "headline": "台指期 外資淨空單續增",
+    "body": "台股25日跌破月線，AI類股重挫，加權指數跌279點收23,285點，台指期跌257點收23,299點。外資台指期淨空單增加3,653口至35,332口，期交所VIX升至19.66。微軟傳不續租資料中心拖累費半成份股，台積電跌破季線，市場關注輝達27日財報。",
+    "source": "工商時報",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-02-26_05:39:48.722",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E6%8C%87%E6%9C%9F-%E5%A4%96%E8%B3%87%E6%B7%A8%E7%A9%BA%E5%96%AE%E7%BA%8C%E5%A2%9E-201000927.html",
+      "publish_time_taipei": "2025-02-26 04:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0017",
+    "date": "2025-02-26",
+    "headline": "電子股回神！台股收盤勁揚116點收復23400大關 台積電漲至1060元",
+    "body": "台股2/26開低走高，早盤最低跌129點至23156點，尾盤買盤湧入，加權指數收漲116.83點至23402.55點，漲幅0.5%，收復月線，成交值3683.6億元。台積電收1060元漲0.47%，廣達漲2.16%居權值股之最。前一日費半挫2.29%。",
+    "source": "太報",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_89a4e6aafaa330c421cc61b5",
+      "url": "https://tw.news.yahoo.com/%E9%9B%BB%E5%AD%90%E8%82%A1%E5%9B%9E%E7%A5%9E-%E5%8F%B0%E8%82%A1%E6%94%B6%E7%9B%A4%E5%8B%81%E6%8F%9A116%E9%BB%9E%E6%94%B6%E5%BE%A923400%E5%A4%A7%E9%97%9C-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%BC%B2%E8%87%B31060%E5%85%83-054805040.html",
+      "publish_time_taipei": "2025-02-26 13:48"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0018",
+    "date": "2025-02-26",
+    "headline": "緊抱6金磚不放手！三大法人砸7.6億猛掃「它」　敲進鴻海旗下「這檔」逾9000張",
+    "body": "2月26日台股漲116.83點，收23,402.55點，成交金額3690.72億元，三大法人合計賣超98.82億元。鴻海旗下PCB廠廣宇獲外資、自營商買進，三大法人合計買超9,681張，居買超第七名。買超前十名中金融股占6檔，中信金居首，買超1萬8,765張。",
+    "source": "FTNN新聞網",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2317",
+    "source_ref": {
+      "uid": "2025-02-26_22:21:16.156",
+      "url": "https://tw.news.yahoo.com/%E7%B7%8A%E6%8A%B16%E9%87%91%E7%A3%9A%E4%B8%8D%E6%94%BE%E6%89%8B-%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E7%A0%B87-6%E5%84%84%E7%8C%9B%E6%8E%83-%E5%AE%83-%E6%95%B2%E9%80%B2%E9%B4%BB%E6%B5%B7%E6%97%97%E4%B8%8B-130000781.html",
+      "publish_time_taipei": "2025-02-26 21:00"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

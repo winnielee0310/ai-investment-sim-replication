@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0004",
+    "date": "2025-02-22",
+    "headline": "道瓊暴跌748點川普就任來漲幅沒了! 台股下周靜待輝達財報多空測試",
+    "body": "美國2月密西根大學消費者信心指數降至64.7、服務業PMI跌入收縮、1月成屋銷售降至408萬套，引發經濟擔憂。道瓊跌748.63點（1.69%），那斯達克跌2.20%，費半跌3.28%，輝達跌逾4%，台積電ADR跌0.93%。台股下周面臨MSCI季調生效及輝達財報。",
+    "source": "太報",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_3aaad85c150f4bb0582d78ca",
+      "url": "https://tw.news.yahoo.com/%E9%81%93%E7%93%8A%E6%9A%B4%E8%B7%8C748%E9%BB%9E%E5%B7%9D%E6%99%AE%E5%B0%B1%E4%BB%BB%E4%BE%86%E6%BC%B2%E5%B9%85%E6%B2%92%E4%BA%86-%E5%8F%B0%E8%82%A1%E4%B8%8B%E5%91%A8%E9%9D%9C%E5%BE%85%E8%BC%9D%E9%81%94%E8%B2%A1%E5%A0%B1%E5%A4%9A%E7%A9%BA%E6%B8%AC%E8%A9%A6-000230371.html",
+      "publish_time_taipei": "2025-02-22 08:02"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0006",
+    "date": "2025-02-22",
+    "headline": "高股息真有這麼糟？他30張00878、20張00918長抱20年　網勸快逃：一點也不穩健",
+    "body": "一名月收入8至9萬元的網友在Dcard發文，表示持有國泰永續高股息（00878）30張、大華優利高填息30（00918）20張，打算長抱20年，並質疑高股息ETF為何常遭批評。網友多認為其漲幅不如市值型、跌時照跌，長期報酬較低，也有人認為能長期持有獲利即是好的理財方式。",
+    "source": "FTNN新聞網",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2025-02-22_12:05:43.686",
+      "url": "https://tw.news.yahoo.com/%E9%AB%98%E8%82%A1%E6%81%AF%E7%9C%9F%E6%9C%89%E9%80%99%E9%BA%BC%E7%B3%9F-%E4%BB%9630%E5%BC%B500878-20%E5%BC%B500918%E9%95%B7%E6%8A%B120%E5%B9%B4-%E7%B6%B2%E5%8B%B8%E5%BF%AB%E9%80%83-%E9%BB%9E%E4%B9%9F%E4%B8%8D%E7%A9%A9%E5%81%A5-033200403.html",
+      "publish_time_taipei": "2025-02-22 11:32"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0005",
+    "date": "2025-02-22",
+    "headline": "美股挫輝達跌逾4% 法人：台股恐出現高檔震盪壓力",
+    "body": "美股週五挫跌，道瓊跌748.63點，那斯達克跌2.2%，費半跌3.28%，輝達跌逾4%，台積電ADR跌0.93%。台股21日漲242.79點收23730.25點，法人指24日恐逢高檔震盪壓力，市場關注川普關稅及輝達財報。",
+    "source": "中央社",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-02-22_16:55:59.005",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E6%8C%AB%E8%BC%9D%E9%81%94%E8%B7%8C%E9%80%BE4-%E6%B3%95%E4%BA%BA-%E5%8F%B0%E8%82%A1%E6%81%90%E5%87%BA%E7%8F%BE%E9%AB%98%E6%AA%94%E9%9C%87%E7%9B%AA%E5%A3%93%E5%8A%9B-082824770.html",
+      "publish_time_taipei": "2025-02-22 16:28"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

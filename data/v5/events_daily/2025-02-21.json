@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0003",
+    "date": "2025-02-21",
+    "headline": "國泰金調查：川普課稅 將衝擊台灣經濟",
+    "body": "國泰金20日公布2月國民經濟信心調查，34%受訪者認為川普課徵關稅是影響今年台灣經濟最大因素。未來景氣展望樂觀指數降至-11.2，連七個月為負，創2023年2月來新低；38.8%預期未來半年景氣惡化。民眾預期今年經濟成長率平均2.84%，低於主計總處預估的3.29%。",
+    "source": "工商時報",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2882",
+    "source_ref": {
+      "uid": "2025-02-21_08:56:20.947",
+      "url": "https://tw.news.yahoo.com/%E5%9C%8B%E6%B3%B0%E9%87%91%E8%AA%BF%E6%9F%A5-%E5%B7%9D%E6%99%AE%E8%AA%B2%E7%A8%85-%E5%B0%87%E8%A1%9D%E6%93%8A%E5%8F%B0%E7%81%A3%E7%B6%93%E6%BF%9F-201000230.html",
+      "publish_time_taipei": "2025-02-21 04:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0001",
+    "date": "2025-02-21",
+    "headline": "〈美股盤後〉沃爾瑪財測遜色 道瓊收跌逾450點 標普自歷史高位回落",
+    "body": "美股20日走低，道瓊跌450.94點或1.01%收44,176.65點，標普500自歷史高位回落0.43%，那斯達克跌0.47%，費半微漲0.018%。沃爾瑪財測不佳重挫6.53%，美國1月領先指標下跌0.3%。台積電ADR跌0.42%，日月光ADR跌1.58%。",
+    "source": "鉅亨網",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-02-21_07:09:21.721",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%BE%8C-%E6%B2%83%E7%88%BE%E7%91%AA%E8%B2%A1%E6%B8%AC%E9%81%9C%E8%89%B2-%E9%81%93%E7%93%8A%E6%94%B6%E8%B7%8C%E9%80%BE450%E9%BB%9E-%E6%A8%99%E6%99%AE%E8%87%AA%E6%AD%B7%E5%8F%B2%E9%AB%98%E4%BD%8D%E5%9B%9E%E8%90%BD-213036650.html",
+      "publish_time_taipei": "2025-02-21 05:30"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0002",
+    "date": "2025-02-21",
+    "headline": "關稅利空鈍化? 台積電反彈 台股收漲242點 突破23700點",
+    "body": "台股2月21日開高反彈，台積電收1095元漲1.39%，重電族群續強，加權指數終場上漲242.79點，收23730.25點，突破23700點並創近1個半月新高，周線上揚577點，成交值3911億元。台積電、鴻海、聯發科合計貢獻約140點。",
+    "source": "太報",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_ac16e2efddc2298643cbbee6",
+      "url": "https://tw.news.yahoo.com/%E9%97%9C%E7%A8%85%E5%88%A9%E7%A9%BA%E9%88%8D%E5%8C%96-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8F%8D%E5%BD%88-%E5%8F%B0%E8%82%A1%E6%BC%B2%E9%80%BE200%E9%BB%9E-%E7%9B%A4%E4%B8%AD%E7%AA%81%E7%A0%B423700%E9%BB%9E-040412418.html",
+      "publish_time_taipei": "2025-02-21 13:52"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

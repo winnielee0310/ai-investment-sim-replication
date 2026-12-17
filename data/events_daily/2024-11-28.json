@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D266",
+    "date": "2024-11-28",
+    "headline": "台股失守季線 台積電力拚守千元",
+    "body": "受墨西哥概念股重挫影響，台積電27日跌破季線險守千元；投信連8買、八大公股行庫買超111.6億元，勞動基金已撥款175億元由投信操作，法人稱中長期趨勢不變。",
+    "source": "工商時報 • 2 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-11-28_06:19:56.500",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%A4%B1%E5%AE%88%E5%AD%A3%E7%B7%9A-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8A%9B%E6%8B%9A%E5%AE%88%E5%8D%83%E5%85%83-201000970.html",
+      "publish_time_taipei": "2024-11-28 04:10"
+    }
+  },
+  {
+    "event_id": "D265",
+    "date": "2024-11-28",
+    "headline": "市場憂心通膨恐導致降息時程變化　美股全面收黑、道瓊跌138點",
+    "body": "美國10月PCE數據公布，市場憂心通膨使聯準會降息轉趨謹慎，美股27日全面收黑，道瓊跌138.25點，那指跌0.60%，費半跌1.51%，台積電ADR跌1.44%。",
+    "source": "民視 • 1 小時前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-28_08:03:48.908",
+      "url": "https://tw.news.yahoo.com/%E5%B8%82%E5%A0%B4%E6%86%82%E5%BF%83%E9%80%9A%E8%86%A8%E6%81%90%E5%B0%8E%E8%87%B4%E9%99%8D%E6%81%AF%E6%99%82%E7%A8%8B%E8%AE%8A%E5%8C%96-%E7%BE%8E%E8%82%A1%E5%85%A8%E9%9D%A2%E6%94%B6%E9%BB%91-%E9%81%93%E7%93%8A%E8%B7%8C138%E9%BB%9E-223759676.html",
+      "publish_time_taipei": "2024-11-28 06:37"
+    }
+  },
+  {
+    "event_id": "D264",
+    "date": "2024-11-28",
+    "headline": "外資賣98億、投信買超36億　台股終場跌35點",
+    "body": "美國核心通膨數據走高拖累美股，台股28日開高走低，終場跌35.88點收22298.9點，日K連4黑，成交量3248億元；外資連3賣、賣超98.85億元，投信買超36.89億元。",
+    "source": "今日新聞NOWnews • 1 小時前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-28_15:53:46.290",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E8%B3%A398%E5%84%84-%E6%8A%95%E4%BF%A1%E8%B2%B7%E8%B6%8536%E5%84%84-%E5%8F%B0%E8%82%A1%E7%B5%82%E5%A0%B4%E8%B7%8C35%E9%BB%9E-070700587.html",
+      "publish_time_taipei": "2024-11-28 15:07"
+    }
+  }
+]

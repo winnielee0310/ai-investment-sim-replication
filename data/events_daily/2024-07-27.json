@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D009",
+    "date": "2024-07-27",
+    "headline": "史上第二大 台股重挫752點 跌破季線",
+    "body": "颱風假後台股26日補跌，外資賣超846億元創史上第三大，加權指數重挫752點收22119點、跌破季線，台積電盤中最低915元。",
+    "source": "中時新聞網",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_428fda495e0796cc56535419",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B2%E4%B8%8A%E7%AC%AC%E4%BA%8C%E5%A4%A7-%E5%8F%B0%E8%82%A1%E9%87%8D%E6%8C%AB752%E9%BB%9E-%E8%B7%8C%E7%A0%B4%E5%AD%A3%E7%B7%9A-201000144.html",
+      "publish_time_taipei": "2024-07-27 04:10"
+    }
+  },
+  {
+    "event_id": "E018",
+    "date": "2024-07-27",
+    "headline": "美股道瓊大漲654點、科技股也回神！ 台積電ADR漲1.04％",
+    "body": "美國PCE通膨數據提振降息希望，道瓊大漲654點，台積電ADR漲1.04%。",
+    "source": "中廣新聞網",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_166e74383ab1f5e2c71d55bb",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E5%A4%A7%E6%BC%B2654%E9%BB%9E-%E7%A7%91%E6%8A%80%E8%82%A1%E4%B9%9F%E5%9B%9E%E7%A5%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B21-04-003005550.html",
+      "publish_time_taipei": "2024-07-27 08:30"
+    }
+  }
+]

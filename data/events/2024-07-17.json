@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "E001",
+    "date": "2024-07-17",
+    "headline": "川普一句話！台積電重挫25元 台股收盤跌227點摜破23800點大關",
+    "body": "川普受訪稱台灣搶走美國晶片生意、應支付保護費，台積電收跌25元至1030元，加權指數跌227點收23769點。",
+    "source": "太報",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_a4363dd7dcd27a0ae05e578b",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E8%A8%80%E8%AB%96%E5%BD%B1%E9%9F%BF-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%87%8D%E6%8C%AB25%E5%85%83-%E5%8F%B0%E8%82%A1%E6%94%B6%E7%9B%A4%E8%B7%8C227%E9%BB%9E%E6%91%9C%E7%A0%B423800%E9%BB%9E%E5%A4%A7%E9%97%9C-054259025.html",
+      "publish_time_taipei": "2024-07-17 13:42"
+    }
+  },
+  {
+    "event_id": "E002",
+    "date": "2024-07-17",
+    "headline": "川普一席話 三大法人賣超台股418億元 外資減碼台積電逾２萬張",
+    "body": "受川普言論衝擊，三大法人合計賣超台股418億元，外資單日減碼台積電逾2萬張。",
+    "source": "太報",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_ec47dddb731da44f170783c0",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE-%E5%B8%AD%E8%A9%B1-%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B3%A3%E8%B6%85%E5%8F%B0%E8%82%A1418%E5%84%84%E5%85%83-%E5%A4%96%E8%B3%87%E6%B8%9B%E7%A2%BC%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%80%BE-%E8%90%AC%E5%BC%B5-093610981.html",
+      "publish_time_taipei": "2024-07-17 17:36"
+    }
+  }
+]

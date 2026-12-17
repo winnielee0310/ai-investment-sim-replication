@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D133",
+    "date": "2024-10-08",
+    "headline": "美債殖利率攀升！美股道瓊重挫398點、台積電ADR反漲1.85％",
+    "body": "市場降低Fed降息押注，美國10年期公債殖利率8月以來首度升破4%，道瓊7日跌398.51點收41954.24點、那指跌1.18%，台積電ADR逆勢漲1.85%。",
+    "source": "中時財經即時 • 2 小時前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-08_08:11:42.164",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%82%B5%E6%AE%96%E5%88%A9%E7%8E%87%E6%94%80%E5%8D%87-%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E9%87%8D%E6%8C%AB398%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E5%8F%8D%E6%BC%B21-85-215305180.html",
+      "publish_time_taipei": "2024-10-08 05:53"
+    }
+  },
+  {
+    "event_id": "D132",
+    "date": "2024-10-08",
+    "headline": "外資、自營商站回賣超　台股下跌91點",
+    "body": "受道瓊前一日下跌398點拖累，台股8日盤中一度重挫284點，終場跌91.17點收22611.39點；外資賣超253.22億元，台積電尾盤翻紅收1010元。",
+    "source": "今日新聞NOWnews • 41 分鐘前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-08_17:25:19.014",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87-%E8%87%AA%E7%87%9F%E5%95%86%E7%AB%99%E5%9B%9E%E8%B3%A3%E8%B6%85-%E5%8F%B0%E8%82%A1%E4%B8%8B%E8%B7%8C91%E9%BB%9E-084400063.html",
+      "publish_time_taipei": "2024-10-08 16:44"
+    }
+  },
+  {
+    "event_id": "D134",
+    "date": "2024-10-08",
+    "headline": "三大法人賣超台股299.8億元 外資減碼多檔高股息ETF",
+    "body": "三大法人8日合計賣超299.8億元，其中外資賣超253.22億元，賣超名單包括00940、00929、00919等多檔高股息ETF；分析師認為盤面缺乏主流，短線偏向箱型整理。",
+    "source": "中央社 • 2 小時前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-08_22:51:09.145",
+      "url": "https://tw.news.yahoo.com/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B3%A3%E8%B6%85%E5%8F%B0%E8%82%A1299-8%E5%84%84%E5%85%83-%E5%A4%96%E8%B3%87%E6%B8%9B%E7%A2%BC%E5%A4%9A%E6%AA%94%E9%AB%98%E8%82%A1%E6%81%AFetf-122904247.html",
+      "publish_time_taipei": "2024-10-08 20:29"
+    }
+  }
+]

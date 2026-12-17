@@ -1,0 +1,66 @@
+[
+  {
+    "event_id": "V5-0113",
+    "date": "2025-03-28",
+    "headline": "盤前／震撼彈！川普開打汽車關稅 台股開盤很不妙！",
+    "body": "川普宣布對非美國製汽車課徵25%新關稅，美股週四全面收黑，道瓊跌155點，費半跌2.07%，台積電ADR跌3.03%。台指期夜盤跌144點至21,827點。外資昨賣超台股387.9億元，期貨空單增至36,414口。",
+    "source": "三立新聞網 setn.com",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_f3c2bd24780a15bf4c941488",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E9%9C%87%E6%92%BC%E5%BD%88-%E5%B7%9D%E6%99%AE%E9%96%8B%E6%89%93%E6%B1%BD%E8%BB%8A%E9%97%9C%E7%A8%85-%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E5%BE%88%E4%B8%8D%E5%A6%99-001500946.html",
+      "publish_time_taipei": "2025-03-28 08:15"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0114",
+    "date": "2025-03-28",
+    "headline": "川普關稅震撼全球股市 台積電跌至半年低點、台股收跌348點 3月份共重挫1450點",
+    "body": "川普宣布對進口汽車及零組件加徵關稅，美股費半重挫2.07%，台股開低走低，加權指數收跌348.87點至21602.89點，創半年新低。台積電收952元，盤中最低946元。三大法人賣超468.28億元，其中外資賣超336.68億元。3月以來台股累計下跌1450.29點。",
+    "source": "太報",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_a0d284278c4ea591ac9ce6f8",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E9%97%9C%E7%A8%85%E9%9C%87%E6%92%BC%E5%BD%88%E5%89%B5%E5%85%A8%E7%90%83%E8%82%A1%E5%B8%82-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%A0%98%E8%B7%8C%E8%87%B3%E5%8D%8A%E5%B9%B4%E6%96%B0%E4%BD%8E-%E5%8F%B0%E8%82%A1%E7%9B%A4%E4%B8%AD%E4%B8%8B%E6%8C%AB%E9%80%BE370%E9%BB%9E-030420475.html",
+      "publish_time_taipei": "2025-03-28 14:35"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0115",
+    "date": "2025-03-28",
+    "headline": "鴻海股價重挫！外資不愛了5個月「狂倒88萬張」　散戶看準時機「零股交易仍爆量」",
+    "body": "鴻海28日跌破160元，終場收154元，創近10個月新低，市值縮至2.13兆元退居台股第三。外資自去年11月起連5個月賣超逾88.7萬張，持股比率由約40%降至33%左右。高盛將鴻海目標價由236元下修至220元。去年EPS 11.01元創新高，當日零股成交突破512萬股居冠。",
+    "source": "FTNN新聞網",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "2317",
+    "source_ref": {
+      "uid": "2025-03-28_14:51:23.011",
+      "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E8%82%A1%E5%83%B9%E9%87%8D%E6%8C%AB-%E5%A4%96%E8%B3%87%E4%B8%8D%E6%84%9B%E4%BA%865%E5%80%8B%E6%9C%88-%E7%8B%82%E5%80%9288%E8%90%AC%E5%BC%B5-%E6%95%A3%E6%88%B6%E7%9C%8B%E6%BA%96%E6%99%82%E6%A9%9F-%E9%9B%B6%E8%82%A1%E4%BA%A4%E6%98%93%E4%BB%8D%E7%88%86%E9%87%8F-063500759.html",
+      "publish_time_taipei": "2025-03-28 14:35"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0116",
+    "date": "2025-03-28",
+    "headline": "外資砍到滿手血？獵殺「這檔ETF」破4.4萬張！00878挨刀2萬張、00940也遭殃",
+    "body": "2025年3月28日台股收21,602.89點，下跌348.87點、跌幅1.59%，外資賣超336.68億元。國泰永續高股息（00878）遭外資賣超2萬5,140張，居ETF賣超第二名，僅次於00919的4萬4,428張。",
+    "source": "FTNN新聞網",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2025-03-28_19:34:44.231",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E7%A0%8D%E5%88%B0%E6%BB%BF%E6%89%8B%E8%A1%80-%E7%8D%B5%E6%AE%BA-%E9%80%99%E6%AA%94etf-%E7%A0%B44-4%E8%90%AC%E5%BC%B5-103000084.html",
+      "publish_time_taipei": "2025-03-28 18:30"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D076",
+    "date": "2024-09-16",
+    "headline": "台股ETF規模2.54兆創新高　這三檔「高股息型」最猛增近1700億",
+    "body": "台股ETF總規模截至9月13日達2.54兆元創新高，今年增加1.06兆元；單檔增幅以00940、00919、00929居前，0050增828億元，00878增682億元。",
+    "source": "CTWANT • 1 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-16_14:03:19.158",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1etf%E8%A6%8F%E6%A8%A12-54%E5%85%86%E5%89%B5%E6%96%B0%E9%AB%98-%E9%80%99%E4%B8%89%E6%AA%94-%E9%AB%98%E8%82%A1%E6%81%AF%E5%9E%8B-%E6%9C%80%E7%8C%9B%E5%A2%9E%E8%BF%911700%E5%84%84-045611596.html",
+      "publish_time_taipei": "2024-09-16 12:56"
+    }
+  },
+  {
+    "event_id": "D075",
+    "date": "2024-09-16",
+    "headline": "聯準會週四拍板降息幅度 台股秋節前量縮小漲",
+    "body": "中秋節前夕市場觀望Fed利率決策，台股16日盤中一度翻黑，終場漲90點收21850點，收復月線，成交量2314億元為8個半月新低；三大法人合計賣超47億元，17日休市。",
+    "source": "中央廣播電台 • 1 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-16_19:15:42.430",
+      "url": "https://tw.news.yahoo.com/%E8%81%AF%E6%BA%96%E6%9C%83%E9%80%B1%E5%9B%9B%E6%8B%8D%E6%9D%BF%E9%99%8D%E6%81%AF%E5%B9%85%E5%BA%A6-%E5%8F%B0%E8%82%A1%E7%A7%8B%E7%AF%80%E5%89%8D%E9%87%8F%E7%B8%AE%E5%B0%8F%E6%BC%B2-101039565.html",
+      "publish_time_taipei": "2024-09-16 18:10"
+    }
+  }
+]

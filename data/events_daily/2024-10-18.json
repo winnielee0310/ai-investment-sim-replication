@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D158",
+    "date": "2024-10-18",
+    "headline": "美消費強勁AI火熱激勵美股! 台積電ADR暴漲近10％、道瓊續創新高",
+    "body": "台積電獲利與展望優於預期，ADR於17日暴漲9.79%收205.84美元；美國9月零售銷售月增0.4%優於預期，道瓊漲161.35點收43239.05點再創新高。",
+    "source": "新頭殼 • 1 小時前",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-10-18_08:01:49.352",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E6%B6%88%E8%B2%BB%E5%BC%B7%E5%8B%81ai%E7%81%AB%E7%86%B1%E6%BF%80%E5%8B%B5%E7%BE%8E%E8%82%A1-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%9A%B4%E6%BC%B2%E8%BF%9110-%E9%81%93%E7%93%8A%E7%BA%8C%E5%89%B5%E6%96%B0%E9%AB%98-224917689.html",
+      "publish_time_taipei": "2024-10-18 06:49"
+    }
+  },
+  {
+    "event_id": "D159",
+    "date": "2024-10-18",
+    "headline": "熱門股／高含積量ETF同樂！0050、006208漲逾3% 逼近歷史高",
+    "body": "台積電創新天價帶動高含積量ETF走揚，台積電占比55.4%的0050盤中跳空上漲逾3%，最高200.2元，逼近歷史高點202.8元；006208也漲逾3%。",
+    "source": "非凡新聞 • 1 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "0050",
+    "source_ref": {
+      "uid": "2024-10-18_13:23:07.887",
+      "url": "https://tw.news.yahoo.com/%E7%86%B1%E9%96%80%E8%82%A1-%E9%AB%98%E5%90%AB%E7%A9%8D%E9%87%8Fetf%E5%90%8C%E6%A8%82-0050-006208%E6%BC%B2%E9%80%BE3-%E9%80%BC%E8%BF%91%E6%AD%B7%E5%8F%B2%E9%AB%98-041824630.html",
+      "publish_time_taipei": "2024-10-18 12:18"
+    }
+  },
+  {
+    "event_id": "D157",
+    "date": "2024-10-18",
+    "headline": "台積電領軍、台股終場漲433點　櫃買卻走跌",
+    "body": "台積電法說報喜，股價盤中創1100元新天價，帶動台股18日上漲433.43點收23487.27點，週漲585.63點；櫃買指數則下跌1.14%，中小型股走弱。",
+    "source": "今日新聞NOWnews • 1 小時前",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-18_15:37:53.286",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%A0%98%E8%BB%8D-%E5%8F%B0%E8%82%A1%E7%B5%82%E5%A0%B4%E6%BC%B2433%E9%BB%9E-%E6%AB%83%E8%B2%B7%E5%8D%BB%E8%B5%B0%E8%B7%8C-063039614.html",
+      "publish_time_taipei": "2024-10-18 14:46"
+    }
+  }
+]

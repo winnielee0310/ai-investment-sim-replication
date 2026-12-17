@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D236",
+    "date": "2024-11-17",
+    "headline": "〈台股風向球〉輝達財報左右多空勢力 測試季線支撐",
+    "body": "台股上週重挫811點跌破月線，外資單週賣超1107億元，為9月初以來最大，其中台積電近400億元；交易員指外資期貨淨空單達4.5萬口，輝達財報將是多空關鍵。",
+    "source": "鉅亨網 • 1 小時前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-17_13:10:30.438",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%A2%A8%E5%90%91%E7%90%83-%E8%BC%9D%E9%81%94%E8%B2%A1%E5%A0%B1%E5%B7%A6%E5%8F%B3%E5%A4%9A%E7%A9%BA%E5%8B%A2%E5%8A%9B-%E6%B8%AC%E8%A9%A6%E5%AD%A3%E7%B7%9A%E6%94%AF%E6%92%90-035002495.html",
+      "publish_time_taipei": "2024-11-17 11:50"
+    }
+  },
+  {
+    "event_id": "D237",
+    "date": "2024-11-17",
+    "headline": "台股市值一週縮水2.5兆！股市重挫800點　多頭信心動搖？",
+    "body": "台股上週收22742.77點，全週重挫811.12點、跌幅3.44%，為近月最差一週；上市公司總市值由75.41兆元降至72.85兆元，單週蒸發約2.56兆元。",
+    "source": "三立新聞網 setn.com • 1 小時前",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-17_14:54:36.488",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B8%82%E5%80%BC-%E9%80%B1%E7%B8%AE%E6%B0%B42-5%E5%85%86-%E8%82%A1%E5%B8%82%E9%87%8D%E6%8C%AB800%E9%BB%9E-%E5%A4%9A%E9%A0%AD%E4%BF%A1%E5%BF%83%E5%8B%95%E6%90%96-055400285.html",
+      "publish_time_taipei": "2024-11-17 13:54"
+    }
+  }
+]

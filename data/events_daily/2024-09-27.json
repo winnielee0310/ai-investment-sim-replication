@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D104",
+    "date": "2024-09-27",
+    "headline": "經濟數據表現佳！美光飆漲14.7％　帶領美股全面收紅",
+    "body": "美國第二季GDP終值成長3%優於預期，初領失業金人數降至4個月新低，加上美光財報亮眼，美股26日全面收紅，標普再創新高，費半大漲3.47%，台積電ADR漲2.46%。",
+    "source": "民視 • 2 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-27_08:50:01.388",
+      "url": "https://tw.news.yahoo.com/%E7%B6%93%E6%BF%9F%E6%95%B8%E6%93%9A%E8%A1%A8%E7%8F%BE%E4%BD%B3-%E7%BE%8E%E8%82%A1%E5%85%A8%E9%9D%A2%E6%94%B6%E7%B4%85-%E6%A8%99%E6%99%AE%E5%86%8D%E5%89%B5%E6%96%B0%E9%AB%98-214743031.html",
+      "publish_time_taipei": "2024-09-27 06:36"
+    }
+  },
+  {
+    "event_id": "D105",
+    "date": "2024-09-27",
+    "headline": "三大法人連7日加碼台股　 台股收跌36點",
+    "body": "台股27日開高後一度站上23079點，但遇獲利了結賣壓，尾盤台積電翻黑拖累，終場跌36點收22822點，結束連4紅；三大法人合計買超272億元，外資連7買、買超246.9億元。",
+    "source": "今日新聞NOWnews • 24 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-27_15:35:55.952",
+      "url": "https://tw.news.yahoo.com/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E9%80%A37%E6%97%A5%E5%8A%A0%E7%A2%BC%E5%8F%B0%E8%82%A1-%E5%8F%B0%E8%82%A1%E6%94%B6%E8%B7%8C36%E9%BB%9E-071126077.html",
+      "publish_time_taipei": "2024-09-27 15:11"
+    }
+  },
+  {
+    "event_id": "D106",
+    "date": "2024-09-27",
+    "headline": "140萬投資人嗨翻！00878填息了　專家曝成分股後續走勢",
+    "body": "國泰永續高股息00878第三季配息0.55元創新高，自8月16日除息後歷經30個交易日，於27日完成填息；近1個月受益人數增加逾3.5萬人，持續創國內ETF紀錄。",
+    "source": "三立新聞網 setn.com • 14 分鐘前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2024-09-27_15:35:03.650",
+      "url": "https://tw.news.yahoo.com/140%E8%90%AC%E6%8A%95%E8%B3%87%E4%BA%BA%E5%97%A8%E7%BF%BB-00878%E5%A1%AB%E6%81%AF%E4%BA%86-%E5%B0%88%E5%AE%B6%E6%9B%9D%E6%88%90%E5%88%86%E8%82%A1%E5%BE%8C%E7%BA%8C%E8%B5%B0%E5%8B%A2-072100900.html",
+      "publish_time_taipei": "2024-09-27 15:21"
+    }
+  }
+]

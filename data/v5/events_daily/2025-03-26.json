@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "V5-0107",
+    "date": "2025-03-26",
+    "headline": "美股多走揚台積電ADR小跌 投顧：台股留意套牢賣壓",
+    "body": "美股4大指數25日多走揚，輝達跌0.59%，台積電ADR跌0.14%。台股25日漲166.55點，收22273.19點，成交值2498.64億元，三大法人合計買超102.09億元。投顧指出，觀察重點為美國4月2日關稅實際課徵情況。",
+    "source": "中央社",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-26_09:39:43.016",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E5%A4%9A%E8%B5%B0%E6%8F%9A%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E5%B0%8F%E8%B7%8C-%E6%8A%95%E9%A1%A7-%E5%8F%B0%E8%82%A1%E7%95%99%E6%84%8F%E5%A5%97%E7%89%A2%E8%B3%A3%E5%A3%93-003011850.html",
+      "publish_time_taipei": "2025-03-26 08:30"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0108",
+    "date": "2025-03-26",
+    "headline": "盤前／美信心指數創低！台指期夜盤漲68點　開盤就看這檔指標股！",
+    "body": "美國3月消費者信心指數降至92.9，創2021年2月以來新低，費半跌0.7%；俄烏就黑海停火達共識，那指與標普連三日收紅。台指期夜盤漲68點；前日加權指數漲166點收22,273點，三大法人買超101.8億元。",
+    "source": "三立新聞網 setn.com",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-26_09:39:08.389",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E7%BE%8E%E4%BF%A1%E5%BF%83%E6%8C%87%E6%95%B8%E5%89%B5%E4%BD%8E-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E6%BC%B268%E9%BB%9E-%E9%96%8B%E7%9B%A4%E5%B0%B1%E7%9C%8B%E9%80%99%E6%AA%94%E6%8C%87%E6%A8%99%E8%82%A1-003600918.html",
+      "publish_time_taipei": "2025-03-26 08:36"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

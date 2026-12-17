@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D043",
+    "date": "2024-09-05",
+    "headline": "美股漲跌互見 輝達否認收到傳票股價續跌、台積電ADR收紅",
+    "body": "美股4日漲跌互見，道瓊漲0.09%、費半漲0.25%，標普與那斯達克續跌；輝達續跌1.66%，並否認收到司法部反壟斷傳票，台積電ADR收紅0.24%。",
+    "source": "中廣新聞網",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_e064d33bef2ce0617cbebce3",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E6%BC%B2%E8%B7%8C%E4%BA%92%E8%A6%8B-%E8%BC%9D%E9%81%94%E5%90%A6%E8%AA%8D%E6%94%B6%E5%88%B0%E5%82%B3%E7%A5%A8%E8%82%A1%E5%83%B9%E7%BA%8C%E8%B7%8C-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%94%B6%E7%B4%85-224100754.html",
+      "publish_time_taipei": "2024-09-05 06:41"
+    }
+  },
+  {
+    "event_id": "D045",
+    "date": "2024-09-05",
+    "headline": "00878、00919、00929跌近5%有買？高息ETF就靠股災拚張數！年化配息率逾10%還有價差賺",
+    "body": "台股4日暴跌999點，00878、00919、00929開盤跌近5%，收盤分別跌3.11%、2.53%、2.76%；台股ETF受益人單週增2.7萬人達954萬人，連27週創新高。",
+    "source": "今周刊",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "backfill_6423a3cdcb159578bfbfeb3e",
+      "url": "https://tw.news.yahoo.com/00878-00919-00929%E8%B7%8C%E8%BF%915-%E6%9C%89%E8%B2%B7-%E9%AB%98%E6%81%AFetf%E5%B0%B1%E9%9D%A0%E8%82%A1%E7%81%BD%E6%8B%9A%E5%BC%B5%E6%95%B8-091904708.html",
+      "publish_time_taipei": "2024-09-05 17:19"
+    }
+  },
+  {
+    "event_id": "D044",
+    "date": "2024-09-05",
+    "headline": "反彈乏力台股開高走低漲94點 外資續賣253億",
+    "body": "台股5日早盤反彈逾300點，追價謹慎漲幅收斂，終場漲94點收21187點，成交3213億元；外資再賣超253.57億元、連12日賣超，自營商賣超149億元。",
+    "source": "中廣新聞網",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_f85920072223b2f856106160",
+      "url": "https://tw.news.yahoo.com/%E5%8F%8D%E5%BD%88%E4%B9%8F%E5%8A%9B%E5%8F%B0%E8%82%A1%E9%96%8B%E9%AB%98%E8%B5%B0%E4%BD%8E%E6%BC%B294%E9%BB%9E-%E5%A4%96%E8%B3%87%E7%BA%8C%E8%B3%A3253%E5%84%84-092850803.html",
+      "publish_time_taipei": "2024-09-05 17:28"
+    }
+  }
+]

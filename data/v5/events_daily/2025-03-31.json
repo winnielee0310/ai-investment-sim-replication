@@ -1,0 +1,98 @@
+[
+  {
+    "event_id": "V5-0122",
+    "date": "2025-03-31",
+    "headline": "盤前／川普惹禍美股大跌 台股今天怎麼活？",
+    "body": "美股上週五受通膨回升與關稅升級打擊，道瓊跌715點、S&P500跌1.97%、那斯達克挫2.7%。台指期夜盤跌458點，台積電期貨盤後跌27元。三大法人週五賣超466億元，外資賣336億元，期貨空單增至36,697口。",
+    "source": "三立新聞網 setn.com",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-31_08:48:11.670",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E5%B7%9D%E6%99%AE%E6%83%B9%E7%A6%8D%E7%BE%8E%E8%82%A1%E5%A4%A7%E8%B7%8C-%E5%8F%B0%E8%82%A1%E4%BB%8A%E5%A4%A9%E6%80%8E%E9%BA%BC%E6%B4%BB-235500110.html",
+      "publish_time_taipei": "2025-03-31 07:55"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0124",
+    "date": "2025-03-31",
+    "headline": "114萬股東垂淚...鴻海重挫5%摜破150元大關、鴻家軍也全線走跌",
+    "body": "受美股重挫衝擊，鴻海（2317）3月31日隨大盤重挫，股價跌破150元，最低觸及145元，跌幅達5.8%，創去年4月底以來新低。臻鼎-KY、建漢、鴻準、廣宇等鴻家軍下跌4%至6.9%。高盛另將鴻海目標價由236元降至220元。",
+    "source": "Yahoo奇摩股市",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "2317",
+    "source_ref": {
+      "uid": "2025-03-31_10:26:26.321",
+      "url": "https://tw.news.yahoo.com/114%E8%90%AC%E8%82%A1%E6%9D%B1%E5%9E%82%E6%B7%9A%E9%B4%BB%E6%B5%B7%E9%87%8D%E6%8C%AB5%E6%91%9C%E7%A0%B4150%E5%85%83%E5%A4%A7%E9%97%9C%E3%80%81%E9%B4%BB%E5%AE%B6%E8%BB%8D%E4%B9%9F%E5%85%A8%E7%B7%9A%E8%B5%B0%E8%B7%8C-014423500.html",
+      "publish_time_taipei": "2025-03-31 09:44"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0125",
+    "date": "2025-03-31",
+    "headline": "00878、00919、0056爆近70萬大量！狂吸避險金…奪成交王",
+    "body": "台股近日回檔修正，0056、00878、00919於3月31日全面爆量，截至上午11點47分合計成交近70萬張，吸引避險資金。今年以來00878淨申購金額達523億元，0056為577億元、00919為539億元，均低於0050的905億元。",
+    "source": "Yahoo奇摩股市",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2025-03-31_12:16:41.000",
+      "url": "https://tw.news.yahoo.com/00878%E3%80%8100919%E3%80%810056%E7%88%86%E8%BF%9170%E8%90%AC%E5%A4%A7%E9%87%8F%EF%BC%81%E7%8B%82%E5%90%B8%E9%81%BF%E9%9A%AA%E9%87%91%E5%A5%AA%E6%88%90%E4%BA%A4%E7%8E%8B-035914135.html",
+      "publish_time_taipei": "2025-03-31 11:59"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0123",
+    "date": "2025-03-31",
+    "headline": "川普關稅暴風！台股重摔906點「創史上第4大」 台積電、重電族群領跌",
+    "body": "川普預告4月2日對所有國家實施對等關稅，美股上週五重挫，台股31日加權指數收跌906.99點至20695.9點，跌幅4.2%，創史上第4大跌點，居亞股之冠。台積電收910元，跌42元；聯發科、鴻海跌逾5%，重電族群多檔跌停。",
+    "source": "太報",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_481ccab14386c0a72397c760",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E9%97%9C%E7%A8%85%E9%A2%A8%E6%9A%B4%E9%87%8D%E5%89%B5%E4%BA%9E%E8%82%A1-%E5%8F%B0%E8%82%A1%E6%94%B6%E8%B7%8C906%E9%BB%9E-%E5%89%B5%E5%8F%B2%E4%B8%8A%E7%AC%AC4%E5%A4%A7%E8%B7%8C%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E9%87%8D%E9%9B%BB%E6%97%8F%E7%BE%A4%E9%A0%98%E8%B7%8C-054827468.html",
+      "publish_time_taipei": "2025-03-31 13:48"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0126",
+    "date": "2025-03-31",
+    "headline": "高股息ETF領錢了 0056單季配1.07元",
+    "body": "元大高股息（0056）第二季每單位配發1.07元，連續四季維持此水準，以3月31日收盤價34.76元計，單季配息率約3.07%，近一年累積11.28%，4月23日除息。當日台股受川普恐釋出全面關稅消息影響大跌逾900點，資金轉進防禦型標的，0056成交量24.8萬張、零股871萬股，雙創成立以來最大量。",
+    "source": "今日新聞NOWNEWS",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "0056",
+    "source_ref": {
+      "uid": "backfill_ad8bb3e390ee5e36735aa9e0",
+      "url": "https://tw.news.yahoo.com/%E9%AB%98%E8%82%A1%E6%81%AFetf%E9%A0%98%E9%8C%A2%E4%BA%86-0056%E5%96%AE%E5%AD%A3%E9%85%8D1-07%E5%85%83-075234705.html",
+      "publish_time_taipei": "2025-03-31 15:52"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0127",
+    "date": "2025-03-31",
+    "headline": "台股重挫906點「創第4大跌點」！ 台積電尾盤再殺1.2萬張",
+    "body": "川普將於4月2日宣布全球對等關稅，台股終場重挫906點、創單日第4大跌點。台積電雖於高雄舉辦2奈米擴產典禮、預計下半年量產，股價仍下跌42元、跌幅4.41%，以最低點910元作收，尾盤爆1.2萬張賣單。",
+    "source": "中廣新聞網",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_9f69fc93beba7919c85fe940",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%87%8D%E6%8C%AB906%E9%BB%9E-%E5%89%B5%E7%AC%AC4%E5%A4%A7%E8%B7%8C%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B0%BE%E7%9B%A4%E5%86%8D%E6%AE%BA1-2%E8%90%AC%E5%BC%B5-083037884.html",
+      "publish_time_taipei": "2025-03-31 16:30"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0293",
+    "date": "2025-05-20",
+    "headline": "台股520前夕拉回 5日線失守",
+    "body": "受美國信用評等遭穆迪調降影響，台股5月19日開低走低，加權指數終場跌319點收21,523點，失守5日線，成交量縮至3,364億元。外資終止11連買，轉賣超130.5億元；自營商賣超40.16億元，投信與八大公股行庫分別買超3.53億元及56.66億元。",
+    "source": "工商時報",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-05-20_06:45:30.214",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1520%E5%89%8D%E5%A4%95%E6%8B%89%E5%9B%9E-5%E6%97%A5%E7%B7%9A%E5%A4%B1%E5%AE%88-201000875.html",
+      "publish_time_taipei": "2025-05-20 04:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0294",
+    "date": "2025-05-20",
+    "headline": "台股盤前／標普連六紅撐信心　台股今可望反彈收復失土？",
+    "body": "穆迪將美國主權信評由AAA降至Aa1，30年美債殖利率一度破5%後回落，美股三大指數收紅，標普500連六漲。前一日加權指數重挫319點收21,523點，外資賣超130.5億元終止連11買；台指期夜盤則大漲212點，台積電期貨漲11元。",
+    "source": "三立新聞網 setn.com",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-05-20_08:10:49.673",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%89%8D-%E6%A8%99%E6%99%AE%E9%80%A3%E5%85%AD%E7%B4%85%E6%92%90%E4%BF%A1%E5%BF%83-%E5%8F%B0%E8%82%A1%E4%BB%8A%E5%8F%AF%E6%9C%9B%E5%8F%8D%E5%BD%88%E6%94%B6%E5%BE%A9%E5%A4%B1%E5%9C%9F-223600390.html",
+      "publish_time_taipei": "2025-05-20 06:36"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0295",
+    "date": "2025-05-20",
+    "headline": "國泰金5月國民經濟信心調查，景氣樂觀指數續降，股市樂觀回揚",
+    "body": "國泰金控5月國民經濟信心調查顯示，景氣現況樂觀指數降至-55.3，展望樂觀指數降至-42.2；台股樂觀指數上揚至-10.8，風險偏好指數降至-1.1。民眾預期2025年經濟成長率平均2.49%、通膨2.32%；37%有意參與除權息，低於去年的41%。",
+    "source": "財訊快報",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2882",
+    "source_ref": {
+      "uid": "2025-05-20_11:16:34.790",
+      "url": "https://tw.news.yahoo.com/%E5%9C%8B%E6%B3%B0%E9%87%915%E6%9C%88%E5%9C%8B%E6%B0%91%E7%B6%93%E6%BF%9F%E4%BF%A1%E5%BF%83%E8%AA%BF%E6%9F%A5-%E6%99%AF%E6%B0%A3%E6%A8%82%E8%A7%80%E6%8C%87%E6%95%B8%E7%BA%8C%E9%99%8D-%E8%82%A1%E5%B8%82%E6%A8%82%E8%A7%80%E5%9B%9E%E6%8F%9A-024625525.html",
+      "publish_time_taipei": "2025-05-20 10:46"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

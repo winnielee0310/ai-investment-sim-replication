@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0246",
+    "date": "2025-05-06",
+    "headline": "盤前／川普再放話　美股終結9連紅　台股開盤恐再跌?",
+    "body": "美股昨夜受川普言論衝擊四大指數收黑，標普500終結9連紅跌36點，費半跌40點；台指期週五夜盤重挫225點。台股昨跌254點收20,532點，外資買超244億元但期貨淨空單增至26,159口，新台幣連2日大幅升值。",
+    "source": "三立新聞網 setn.com",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-05-06_07:55:20.479",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E5%B7%9D%E6%99%AE%E5%86%8D%E6%94%BE%E8%A9%B1-%E7%BE%8E%E8%82%A1%E7%B5%82%E7%B5%909%E9%80%A3%E7%B4%85-%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E6%81%90%E5%86%8D%E8%B7%8C-223700166.html",
+      "publish_time_taipei": "2025-05-06 06:37"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0248",
+    "date": "2025-05-06",
+    "headline": "外資大賣ETF！高股息00878、0056均遭出貨　「這檔」一口氣倒破7萬張",
+    "body": "據證交所盤後籌碼，5月5日台股加權指數下跌254.65點、收20532.99點，跌幅1.23%。外資及陸資賣超ETF前十名中，元大高股息（0056）居第六，賣超7309張；00712以7萬3031張居首，高股息ETF 00878、00919、00882亦在榜。",
+    "source": "FTNN新聞網",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "0056",
+    "source_ref": {
+      "uid": "2025-05-06_07:54:07.661",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E5%A4%A7%E8%B3%A3etf-%E9%AB%98%E8%82%A1%E6%81%AF00878-0056%E5%9D%87%E9%81%AD%E5%87%BA%E8%B2%A8-%E9%80%99%E6%AA%94-%E5%8F%A3%E6%B0%A3%E5%80%92%E7%A0%B47%E8%90%AC%E5%BC%B5-231500234.html",
+      "publish_time_taipei": "2025-05-06 07:15"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0247",
+    "date": "2025-05-06",
+    "headline": "美股跌台指期夜盤失守20200點 法人：台股關注匯率變數",
+    "body": "美中關稅戰陰影未解，美股四大指數收黑，費半跌0.93%，台積電ADR跌1.61%；台指期夜盤跌225點至20198點。台股5日跌254.65點收20532.99點，外資買超244.62億元。新台幣連2天升值1.872元、升幅6.21%，權值股受匯損拖累，央行稱不尋常狀況「到此為止」。",
+    "source": "中央社",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-05-06_09:42:47.228",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E8%B7%8C%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E5%A4%B1%E5%AE%8820200%E9%BB%9E-%E6%B3%95%E4%BA%BA-%E5%8F%B0%E8%82%A1%E9%97%9C%E6%B3%A8%E5%8C%AF%E7%8E%87%E8%AE%8A%E6%95%B8-002925576.html",
+      "publish_time_taipei": "2025-05-06 08:29"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

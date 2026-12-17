@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D084",
+    "date": "2024-09-20",
+    "headline": "Fed激進降息激勵 道瓊大漲522點創新高 台積電ADR狂飆5.34％",
+    "body": "受Fed降息2碼激勵，美股19日全面大漲，道瓊漲522點收42025點、標普收5713點，雙創新高；那指漲2.51%，費半漲4.27%，台積電ADR大漲5.34%。",
+    "source": "中時財經即時 • 2 小時前",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-20_07:12:37.401",
+      "url": "https://tw.news.yahoo.com/fed%E6%BF%80%E9%80%B2%E9%99%8D%E6%81%AF%E6%BF%80%E5%8B%B5-%E9%81%93%E7%93%8A%E5%A4%A7%E6%BC%B2522%E9%BB%9E%E5%89%B5%E6%96%B0%E9%AB%98-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E7%8B%82%E9%A3%865-34-213707847.html",
+      "publish_time_taipei": "2024-09-20 05:37"
+    }
+  },
+  {
+    "event_id": "D086",
+    "date": "2024-09-20",
+    "headline": "央行重手打炒房　營建股淪海嘯第一排 類股指數重挫逾7% 13檔跌停躺平",
+    "body": "央行理監事會維持利率不變，調升存準率1碼並祭出第七波房市信用管制；20日營建類股指數盤中重挫逾7%，13檔營建股跌停，與大盤上漲走勢兩樣情。",
+    "source": "太報 • 37 分鐘前",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-20_11:26:41.014",
+      "url": "https://tw.news.yahoo.com/%E5%A4%AE%E8%A1%8C%E9%87%8D%E6%89%8B%E6%89%93%E7%82%92%E6%88%BF-%E7%87%9F%E5%BB%BA%E8%82%A1%E6%B7%AA%E6%B5%B7%E5%98%AF%E7%AC%AC-%E6%8E%92-%E9%A1%9E%E8%82%A1%E6%8C%87%E6%95%B8%E9%87%8D%E6%8C%AB%E9%80%BE7-13%E6%AA%94%E8%B7%8C%E5%81%9C%E8%BA%BA%E5%B9%B3-024951857.html",
+      "publish_time_taipei": "2024-09-20 10:49"
+    }
+  },
+  {
+    "event_id": "D085",
+    "date": "2024-09-20",
+    "headline": "台股收盤／營建股慘綠逾10檔跌停！台股放量漲百點收22159點",
+    "body": "台股20日開高，早盤一度漲逾300點至22354點後回落，終場漲116.73點收22159點，成交量放大至4614億元；台積電漲13元收973元，營建類股表現疲弱。",
+    "source": "三立新聞網 setn.com • 1 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-20_18:04:19.243",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E7%9B%A4-%E7%87%9F%E5%BB%BA%E8%82%A1%E6%85%98%E7%B6%A0%E9%80%BE10%E6%AA%94%E8%B7%8C%E5%81%9C-%E5%8F%B0%E8%82%A1%E6%94%BE%E9%87%8F%E6%BC%B2%E7%99%BE%E9%BB%9E%E6%94%B622159%E9%BB%9E-061523007.html",
+      "publish_time_taipei": "2024-09-20 17:10"
+    }
+  }
+]

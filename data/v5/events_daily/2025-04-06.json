@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0142",
+    "date": "2025-04-06",
+    "headline": "美股史詩級崩盤，台股呢？川普關稅後6兆美元蒸發　專家看血腥星期五：道瓊快入熊",
+    "body": "美國總統川普宣布對等關稅，對各國課徵17%至49%，台灣稅率32%，中國以相同稅率反制。美股周五重挫，道瓊跌5.50%，標普500跌5.97%，那斯達克跌5.82%並進入熊市，市值蒸發約6兆美元。台股清明連假休市，富台期近兩日自高點跌10.6%。",
+    "source": "風傳媒",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-06_04:21:18.689",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E5%8F%B2%E8%A9%A9%E7%B4%9A%E5%B4%A9%E7%9B%A4-%E5%8F%B0%E8%82%A1%E5%91%A2-%E5%B7%9D%E6%99%AE%E9%97%9C%E7%A8%85%E5%BE%8C6%E5%85%86%E7%BE%8E%E5%85%83%E8%92%B8%E7%99%BC-%E5%B0%88%E5%AE%B6%E7%9C%8B%E8%A1%80%E8%85%A5%E6%98%9F%E6%9C%9F%E4%BA%94-%E9%81%93%E7%93%8A%E5%BF%AB%E5%85%A5%E7%86%8A-192817951.html",
+      "publish_time_taipei": "2025-04-06 03:28"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0143",
+    "date": "2025-04-06",
+    "headline": "中美關稅亂鬥 美股慘崩挨熊掌",
+    "body": "中美關稅戰升溫，中國4日宣布對所有美國商品加徵34％關稅，鮑爾稱談降息言之過早，美股三大指數4日跌幅均逾5.5％，創2020年以來最大單日跌幅。那指跌入熊市，道瓊重挫2,231.07點，兩日蒸發6.6兆美元，VIX升破40。",
+    "source": "工商時報",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-06_08:26:24.849",
+      "url": "https://tw.news.yahoo.com/%E4%B8%AD%E7%BE%8E%E9%97%9C%E7%A8%85%E4%BA%82%E9%AC%A5-%E7%BE%8E%E8%82%A1%E6%85%98%E5%B4%A9%E6%8C%A8%E7%86%8A%E6%8E%8C-201000555.html",
+      "publish_time_taipei": "2025-04-06 04:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0144",
+    "date": "2025-04-06",
+    "headline": "可以薯條加大了！0056擬配1.07長老搶買破9萬張　另猛砸85億橫掃2檔「人氣高息ETF」",
+    "body": "元大高股息（0056）公告第2季預估配息每單位1.07元，4月22日為最後買進日、4月23日除息、5月14日發放。據玩股網統計，八大公股近20日砸33億元買超0056達9萬3,009張，居ETF買超第三。同期台股3月下跌10.23%。",
+    "source": "FTNN新聞網",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "0056",
+    "source_ref": {
+      "uid": "2025-04-06_08:21:43.294",
+      "url": "https://tw.news.yahoo.com/%E5%8F%AF%E4%BB%A5%E8%96%AF%E6%A2%9D%E5%8A%A0%E5%A4%A7%E4%BA%86-0056%E6%93%AC%E9%85%8D1-07%E9%95%B7%E8%80%81%E6%90%B6%E8%B2%B7%E7%A0%B49%E8%90%AC%E5%BC%B5-%E5%8F%A6%E7%8C%9B%E7%A0%B885%E5%84%84%E6%A9%AB%E6%8E%832%E6%AA%94-%E4%BA%BA%E6%B0%A3%E9%AB%98%E6%81%AFetf-230000107.html",
+      "publish_time_taipei": "2025-04-06 07:00"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

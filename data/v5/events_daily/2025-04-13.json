@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "V5-0172",
+    "date": "2025-04-13",
+    "headline": "Fed安撫市場 美股齊收高",
+    "body": "美國關稅政策衝擊市場信心，波士頓聯準銀行總裁柯林斯表示若金融市場混亂，Fed將動用工具穩定市場，美股11日全面收高。道指漲1.6%、標普500漲1.8%、那指漲2.1%；三大指數周線分別大漲5%、5.7%、7.3%。花旗則將標普500年底目標由6,500點下修至5,800點。",
+    "source": "工商時報",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-13_05:46:32.646",
+      "url": "https://tw.news.yahoo.com/fed%E5%AE%89%E6%92%AB%E5%B8%82%E5%A0%B4-%E7%BE%8E%E8%82%A1%E9%BD%8A%E6%94%B6%E9%AB%98-201000161.html",
+      "publish_time_taipei": "2025-04-13 04:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0173",
+    "date": "2025-04-13",
+    "headline": "Fed將救市？ 美股最動盪一周 3大指數收漲",
+    "body": "美股三大指數11日齊收紅，道指漲1.56％、標普500漲1.81％、那指漲2.06％，費半漲2.51％，台積電ADR漲3.94％。全周標普500累漲5.70％，創2023年11月以來最佳單周表現。密大4月消費者信心指數降至50.8，波士頓聯準銀行總裁柯林斯稱必要時Fed將動用彈藥穩定市場。",
+    "source": "中時新聞網",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-13_05:46:03.565",
+      "url": "https://tw.news.yahoo.com/fed%E5%B0%87%E6%95%91%E5%B8%82-%E7%BE%8E%E8%82%A1%E6%9C%80%E5%8B%95%E7%9B%AA-%E5%91%A8-3%E5%A4%A7%E6%8C%87%E6%95%B8%E6%94%B6%E6%BC%B2-201000559.html",
+      "publish_time_taipei": "2025-04-13 04:10"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

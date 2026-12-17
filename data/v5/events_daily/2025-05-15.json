@@ -1,0 +1,66 @@
+[
+  {
+    "event_id": "V5-0278",
+    "date": "2025-05-15",
+    "headline": "操盤心法－美中關稅戰停火 台股補漲挑戰年線",
+    "body": "美中於瑞士日內瓦發表降低關稅的停火協議，川普撤銷拜登政府AI晶片出口限制，輝達將售予沙烏地新創Humain 18,000顆AI晶片，帶動費半、那斯達克收復關稅戰失土。美國4月CPI 2.3%，創2021年2月來新低。台股融資由3,200億元降至2,100億元，指數反彈逾4,000點，國安基金進場護盤。",
+    "source": "工商時報",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-05-15_08:23:33.749",
+      "url": "https://tw.news.yahoo.com/%E6%93%8D%E7%9B%A4%E5%BF%83%E6%B3%95-%E7%BE%8E%E4%B8%AD%E9%97%9C%E7%A8%85%E6%88%B0%E5%81%9C%E7%81%AB-%E5%8F%B0%E8%82%A1%E8%A3%9C%E6%BC%B2%E6%8C%91%E6%88%B0%E5%B9%B4%E7%B7%9A-201000247.html",
+      "publish_time_taipei": "2025-05-15 04:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0279",
+    "date": "2025-05-15",
+    "headline": "台股盤前／輝達領軍美科技股續揚 台股開盤有望再攻高？",
+    "body": "美股週三科技股續揚，輝達勁揚、美超微漲逾15%，費半漲0.6%，標普500連三漲，台指期夜盤漲46點。前一日加權指數大漲452.73點，收21,782.87點，成交值4,093億元；三大法人買超620.9億元，外資買超446.9億元。",
+    "source": "三立新聞網 setn.com",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_31b576aaef55a76f0c05b603",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%89%8D-%E8%BC%9D%E9%81%94%E9%A0%98%E8%BB%8D%E7%BE%8E%E7%A7%91%E6%8A%80%E8%82%A1%E7%BA%8C%E6%8F%9A-%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E6%9C%89%E6%9C%9B%E5%86%8D%E6%94%BB%E9%AB%98-223200852.html",
+      "publish_time_taipei": "2025-05-15 06:32"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0280",
+    "date": "2025-05-15",
+    "headline": "快重返千元? 台積電股價收993元 魏哲家:四月已加碼20張股票",
+    "body": "台積電5月15日股價收993元，盤中開在1000元後回落。董事長魏哲家4月買進20張自家股票，並表示2025年客戶AI需求強勁。第一季合併營收8392.5億元，年增41.6%；稅後純益3615.6億元，EPS 13.94元；季配息5元創新高。分析師指外資與投信連四天買超，本益比15.7倍。",
+    "source": "民視",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2025-05-15_19:57:43.803",
+      "url": "https://tw.news.yahoo.com/%E5%BF%AB%E9%87%8D%E8%BF%94%E5%8D%83%E5%85%83-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%82%A1%E5%83%B9%E6%94%B6993%E5%85%83-%E9%AD%8F%E5%93%B2%E5%AE%B6-%E5%9B%9B%E6%9C%88%E5%B7%B2%E5%8A%A0%E7%A2%BC20%E5%BC%B5%E8%82%A1%E7%A5%A8-104603563.html",
+      "publish_time_taipei": "2025-05-15 18:55"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0281",
+    "date": "2025-05-15",
+    "headline": "毛利率創近15年新高仍挨刀！三大法人出清電子五哥「這檔」3萬張　鴻海「止步連5漲」遭抽血30.3億",
+    "body": "鴻海14日公布第一季財報，營收1兆6443.15億元，獲利421.08億元，年增91.3%，EPS 3.03元，創史上最旺第一季。15日股價收159.5元、跌2.15%，跌破160元，止步連5漲，三大法人賣超1萬8943張、約30.3億元。",
+    "source": "FTNN新聞網",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "2317",
+    "source_ref": {
+      "uid": "2025-05-15_23:12:35.935",
+      "url": "https://tw.news.yahoo.com/%E6%AF%9B%E5%88%A9%E7%8E%87%E5%89%B5%E8%BF%9115%E5%B9%B4%E6%96%B0%E9%AB%98%E4%BB%8D%E6%8C%A8%E5%88%80-%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%87%BA%E6%B8%85%E9%9B%BB%E5%AD%90%E4%BA%94%E5%93%A5-%E9%80%99%E6%AA%94-3%E8%90%AC%E5%BC%B5-%E9%B4%BB%E6%B5%B7-133000133.html",
+      "publish_time_taipei": "2025-05-15 21:30"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

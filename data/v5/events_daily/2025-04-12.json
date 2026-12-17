@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "V5-0170",
+    "date": "2025-04-12",
+    "headline": "Fed表態穩軍心　美股道瓊強彈619點、台積電ADR大漲3.94％",
+    "body": "Fed表態將協助穩定市場，週五道瓊收漲619.05點或1.56%至40212.71點，那斯達克漲2.06%，費城半導體指數漲2.51%，台積電ADR漲3.94%收157.08美元。美對陸關稅達145%，陸將對美關稅提高至125%；密大調查顯示預期通膨飆至1981年以來最高。",
+    "source": "中廣新聞網",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-12_09:55:16.041",
+      "url": "https://tw.news.yahoo.com/fed%E8%A1%A8%E6%85%8B%E7%A9%A9%E8%BB%8D%E5%BF%83-%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E5%BC%B7%E5%BD%88619%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E5%A4%A7%E6%BC%B23-94-230608421.html",
+      "publish_time_taipei": "2025-04-12 07:06"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0171",
+    "date": "2025-04-12",
+    "headline": "對等關稅台股劇烈震盪 市場關注台積電17日法說會",
+    "body": "美國對等關稅引發市場劇烈震盪，台股本週出現史上最大收盤漲、跌點。國安基金第9度進場護盤，11日台股漲528.74點，收19528.77點，三大法人合計買超326.47億元。美股11日收紅，費半漲2.51%。投顧指出對等關稅僅暫緩而非解除，關注台積電17日法說會。",
+    "source": "中央社",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-12_13:00:47.554",
+      "url": "https://tw.news.yahoo.com/%E5%B0%8D%E7%AD%89%E9%97%9C%E7%A8%85%E5%8F%B0%E8%82%A1%E5%8A%87%E7%83%88%E9%9C%87%E7%9B%AA-%E5%B8%82%E5%A0%B4%E9%97%9C%E6%B3%A8%E5%8F%B0%E7%A9%8D%E9%9B%BB17%E6%97%A5%E6%B3%95%E8%AA%AA%E6%9C%83-040915394.html",
+      "publish_time_taipei": "2025-04-12 12:09"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

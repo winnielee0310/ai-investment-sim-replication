@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D263",
+    "date": "2024-11-27",
+    "headline": "美股擺脫川普關稅陰霾! 道瓊標普再寫新高、台積電ADR續跌0.67%",
+    "body": "聯準會會議紀錄顯示將逐步降息，以黎也達成停火，美股26日擺脫關稅陰霾，道瓊與標普收盤創新高；台積電ADR則續跌0.67%，輝達小漲。",
+    "source": "新頭殼 • 17 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-27_08:41:56.424",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E6%93%BA%E8%84%AB%E5%B7%9D%E6%99%AE%E9%97%9C%E7%A8%85%E9%99%B0%E9%9C%BE-%E9%81%93%E7%93%8A%E6%A8%99%E6%99%AE%E5%86%8D%E5%AF%AB%E6%96%B0%E9%AB%98-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E7%BA%8C%E8%B7%8C0-67-002452387.html",
+      "publish_time_taipei": "2024-11-27 08:24"
+    }
+  },
+  {
+    "event_id": "D262",
+    "date": "2024-11-27",
+    "headline": "4大權值股領跌 台股季線失守收22334.78點",
+    "body": "費半下挫1.21%，加上川普擬對墨西哥、加拿大課徵25%關稅，台股27日跌343.98點收22334.78點，跌破季線及半年線；台積電跌10元收1000元，鴻海跌破200元。",
+    "source": "中央社 • 27 分鐘前",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-27_14:45:19.480",
+      "url": "https://tw.news.yahoo.com/4%E5%A4%A7%E6%AC%8A%E5%80%BC%E8%82%A1%E9%A0%98%E8%B7%8C-%E5%8F%B0%E8%82%A1%E5%AD%A3%E7%B7%9A%E5%A4%B1%E5%AE%88%E6%94%B622334-78%E9%BB%9E-061835425.html",
+      "publish_time_taipei": "2024-11-27 14:18"
+    }
+  }
+]

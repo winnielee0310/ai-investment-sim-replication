@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D022",
+    "date": "2024-08-18",
+    "headline": "全球央行年會將登場 台股低檔反彈逾2500點、挑戰重返季線",
+    "body": "全球央行年會本週登場，聯準會主席鮑爾將出席；台股16日漲454點收22349點，自低點反彈逾2500點，法人稱本週將挑戰季線，並關注台積電德國廠動土。",
+    "source": "太報",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_9a42d746f5b0949cddc69c90",
+      "url": "https://tw.news.yahoo.com/%E5%85%A8%E7%90%83%E5%A4%AE%E8%A1%8C%E5%B9%B4%E6%9C%83%E5%B0%87%E7%99%BB%E5%A0%B4-%E5%8F%B0%E8%82%A1%E4%BD%8E%E6%AA%94%E5%8F%8D%E5%BD%88%E9%80%BE2500%E9%BB%9E-%E6%8C%91%E6%88%B0%E9%87%8D%E8%BF%94%E5%AD%A3%E7%B7%9A-230004676.html",
+      "publish_time_taipei": "2024-08-18 07:00"
+    }
+  },
+  {
+    "event_id": "D023",
+    "date": "2024-08-18",
+    "headline": "台積電德國廠20日動土 魏哲家率秦永沛等高層出席",
+    "body": "台積電德國廠20日於德勒斯登動土，董事長魏哲家率高層出席；ESMC總投資逾100億歐元，台積電持股70%，預計2027年底量產，月產能約4萬片12吋晶圓。",
+    "source": "中央社",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_4ab0e5e682be72c09b49040d",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%BE%B7%E5%9C%8B%E5%BB%A020%E6%97%A5%E5%8B%95%E5%9C%9F-%E9%AD%8F%E5%93%B2%E5%AE%B6%E7%8E%87%E7%A7%A6%E6%B0%B8%E6%B2%9B%E7%AD%89%E9%AB%98%E5%B1%A4%E5%87%BA%E5%B8%AD-072049162.html",
+      "publish_time_taipei": "2024-08-18 15:20"
+    }
+  }
+]

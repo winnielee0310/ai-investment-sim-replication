@@ -1,0 +1,98 @@
+[
+  {
+    "event_id": "V5-0091",
+    "date": "2025-03-21",
+    "headline": "美經濟、川普關稅現疑慮! 美股小幅收低、台積電ADR逆勢漲2.14％",
+    "body": "美股20日小幅收低，道瓊跌11.31點或0.03%，標普500跌0.22%，那斯達克跌0.33%，費城半導體指數跌0.72%。聯準會維持利率不變並暗示今年可能降息兩次，投資人聚焦川普下月可能加徵關稅；台積電ADR逆勢漲2.14%，收177.47美元。",
+    "source": "Newtalk新聞",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_d380e1531c2547b55a72d61f",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E7%B6%93%E6%BF%9F-%E5%B7%9D%E6%99%AE%E9%97%9C%E7%A8%85%E7%8F%BE%E7%96%91%E6%85%AE-%E7%BE%8E%E8%82%A1%E5%B0%8F%E5%B9%85%E6%94%B6%E4%BD%8E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E9%80%86%E5%8B%A2%E6%BC%B22-14-000209420.html",
+      "publish_time_taipei": "2025-03-21 08:02"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0092",
+    "date": "2025-03-21",
+    "headline": "川普喊關稅來了、快降息！台股開盤跌15點　台積電挫4元至981元",
+    "body": "川普向聯準會主席鮑爾喊話「關稅來了，快降息」，美股四大指數下跌，費半跌0.72%，台積電ADR逆勢漲2.14%。台股21日早盤以22362點開出，跌15點，十分鐘內一度跌至22294點；台積電最低觸及981元，跌4元。前一日台股大漲416點，三大法人買超246.54億元。",
+    "source": "Yahoo奇摩股市",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-21_09:50:32.263",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%96%8A%E9%97%9C%E7%A8%85%E4%BE%86%E4%BA%86%E3%80%81%E5%BF%AB%E9%99%8D%E6%81%AF%EF%BC%81%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E8%B7%8C15%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%8C%AB4%E5%85%83%E8%87%B3981%E5%85%83-011010592.html",
+      "publish_time_taipei": "2025-03-21 09:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0093",
+    "date": "2025-03-21",
+    "headline": "鴻海電動車奪三菱訂單受惠 裕隆一度大漲8%成交量翻倍",
+    "body": "據日媒報導，三菱汽車計畫委託鴻海集團生產電動車，與旗下鴻華先進共同開發並拓展海外市場，將是鴻華先進第二款電動車。鴻海日前亦表達希望與本田及日產合作。代工夥伴裕隆股價一度大漲8.7%，鴻海早盤則開小紅後翻落平盤，狹幅震盪。",
+    "source": "Yahoo奇摩股市",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "2317",
+    "source_ref": {
+      "uid": "2025-03-21_09:49:41.346",
+      "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E9%9B%BB%E5%8B%95%E8%BB%8A%E5%A5%AA%E4%B8%89%E8%8F%B1%E8%A8%82%E5%96%AE%E5%8F%97%E6%83%A0-%E8%A3%95%E9%9A%86%E4%B8%80%E5%BA%A6%E5%A4%A7%E6%BC%B28%E6%88%90%E4%BA%A4%E9%87%8F%E7%BF%BB%E5%80%8D-012908036.html",
+      "publish_time_taipei": "2025-03-21 09:29"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0094",
+    "date": "2025-03-21",
+    "headline": "台積電擋不住賣壓！收盤下殺13元至972 台股挫低168點",
+    "body": "台積電3月21日早盤下跌4元後一度翻紅小漲2元，盤中持續遭拋售，尾盤觸及最低970元，終場下跌13元收972元，重返千元挑戰大。受最大權值股疲弱拖累，台股收22209.10點，下跌168.16點。前一日外資終結連17賣，轉為買超218.3億元。",
+    "source": "中時財經即時",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2025-03-21_14:29:18.157",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%93%8B%E4%B8%8D%E4%BD%8F%E8%B3%A3%E5%A3%93-%E6%94%B6%E7%9B%A4%E4%B8%8B%E6%AE%BA13%E5%85%83%E8%87%B3972-%E5%8F%B0%E8%82%A1%E6%8C%AB%E4%BD%8E168%E9%BB%9E-054139844.html",
+      "publish_time_taipei": "2025-03-21 13:41"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0095",
+    "date": "2025-03-21",
+    "headline": "2025國泰金健康走開始報名 5／17台北開走",
+    "body": "國泰金控推出「2025國泰金控健康走」，5月17日下午2點於台北敦煌碼頭開走，即日起報名至4月3日。分一般組3KM、5KM、8KM及特別組，每位報名費捐100元給公益團體並提供視障與弱勢團體名額；報名繳費可抽最高價值1萬8千元的Apple Watch等好禮，集團客戶另有加碼。",
+    "source": "今日新聞NOWNEWS",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2882",
+    "source_ref": {
+      "uid": "backfill_eddc2d304140f6eef30ae0c9",
+      "url": "https://tw.news.yahoo.com/2025%E5%9C%8B%E6%B3%B0%E9%87%91%E5%81%A5%E5%BA%B7%E8%B5%B0%E9%96%8B%E5%A7%8B%E5%A0%B1%E5%90%8D-5-17%E5%8F%B0%E5%8C%97%E9%96%8B%E8%B5%B0-093237331.html",
+      "publish_time_taipei": "2025-03-21 17:32"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0096",
+    "date": "2025-03-21",
+    "headline": "煙硝味蔓延？外資拋售0050換逃難金！「這檔殺近萬」成頭號獵物　0056也被盯上",
+    "body": "2025年3月21日台股加權指數下跌168.16點，收22,209.1點，跌幅0.75%，外資合計賣超176.84億元。外資賣超ETF前十大中，元大高股息（0056）居第六名，賣超1,667張；賣超第一名為群益優選非投等債（00953B），達9,890張。",
+    "source": "FTNN新聞網",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "0056",
+    "source_ref": {
+      "uid": "2025-03-21_19:03:39.555",
+      "url": "https://tw.news.yahoo.com/%E7%85%99%E7%A1%9D%E5%91%B3%E8%94%93%E5%BB%B6-%E5%A4%96%E8%B3%87%E6%8B%8B%E5%94%AE0050%E6%8F%9B%E9%80%83%E9%9B%A3%E9%87%91-%E9%80%99%E6%AA%94%E6%AE%BA%E8%BF%91%E8%90%AC-%E6%88%90%E9%A0%AD%E8%99%9F%E7%8D%B5%E7%89%A9-0056%E4%B9%9F%E8%A2%AB%E7%9B%AF%E4%B8%8A-103000273.html",
+      "publish_time_taipei": "2025-03-21 18:30"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

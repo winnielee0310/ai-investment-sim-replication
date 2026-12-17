@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0009",
+    "date": "2025-02-24",
+    "headline": "台股週報》停滯性通膨干擾　且看輝達財報",
+    "body": "台股上週反彈472.08點，收23,730.25點，週K收紅。三大法人合計買超220.73億元，外資回補312.25億元、自營商買超59.03億元，投信賣超150.55億元。美國經濟數據不佳引發停滯性通膨疑慮，美股2/21大跌；輝達將於台灣時間2/27清晨公布財報。",
+    "source": "卡優新聞網",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-02-24_03:40:37.008",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%80%B1%E5%A0%B1-%E5%81%9C%E6%BB%AF%E6%80%A7%E9%80%9A%E8%86%A8%E5%B9%B2%E6%93%BE-%E4%B8%94%E7%9C%8B%E8%BC%9D%E9%81%94%E8%B2%A1%E5%A0%B1-175441578.html",
+      "publish_time_taipei": "2025-02-24 01:54"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0010",
+    "date": "2025-02-24",
+    "headline": "美股大跌輝達將公布財報 法人：台股拚反攻唯量是問",
+    "body": "美股21日重挫，費半跌3.28%、輝達挫4%，那斯達克跌2.20%。台股21日收23730.25點，漲242.79點，外資買超176.85億元。輝達本週公布財報、台達電27日法說；凱基投顧稱量能需維持月均量約3663億元。",
+    "source": "中央社",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-02-24_09:03:34.572",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E5%A4%A7%E8%B7%8C%E8%BC%9D%E9%81%94%E5%B0%87%E5%85%AC%E5%B8%83%E8%B2%A1%E5%A0%B1-%E6%B3%95%E4%BA%BA-%E5%8F%B0%E8%82%A1%E6%8B%9A%E5%8F%8D%E6%94%BB%E5%94%AF%E9%87%8F%E6%98%AF%E5%95%8F-003543175.html",
+      "publish_time_taipei": "2025-02-24 08:35"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0011",
+    "date": "2025-02-24",
+    "headline": "TLPGA鴻海高球賽申智愛、曾雅妮球后同台較勁 一桿進洞送納智捷n7",
+    "body": "鴻海與TLPGA合辦第二屆鴻海台灣女子職業高爾夫選手錦標賽，2月27日至3月2日於東方高爾夫俱樂部舉行。賽事匯聚12位世界前百選手，總獎金達史上最高150萬美元。選手於後兩回合指定洞一桿進洞，可獲鴻海MODEL C打造的Luxgen n7電動車。",
+    "source": "Yahoo奇摩股市",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2317",
+    "source_ref": {
+      "uid": "2025-02-24_16:55:10.688",
+      "url": "https://tw.news.yahoo.com/tlpga%E9%B4%BB%E6%B5%B7%E9%AB%98%E7%90%83%E8%B3%BD%E7%94%B3%E6%99%BA%E6%84%9B%E3%80%81%E6%9B%BE%E9%9B%85%E5%A6%AE%E7%90%83%E5%90%8E%E5%90%8C%E5%8F%B0%E8%BC%83%E5%8B%81-%E4%B8%80%E6%A1%BF%E9%80%B2%E6%B4%9E%E9%80%81%E7%B4%8D%E6%99%BA%E6%8D%B7n7-083944249.html",
+      "publish_time_taipei": "2025-02-24 16:39"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

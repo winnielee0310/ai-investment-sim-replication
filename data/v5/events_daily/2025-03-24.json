@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "V5-0101",
+    "date": "2025-03-24",
+    "headline": "美2月PCE本周揭曉 台指期夜盤走升",
+    "body": "美股四大指數24日同步強勁反彈，費半指數大漲近3%，台指期夜盤勁揚116點，暫報22,267點，台積電ADR漲逾2%。市場持續關注4月2日美國對等關稅，本周將公布2月PCE物價指數，元富期貨指台指成交量萎縮，仍未攻上年線。",
+    "source": "中時財經即時",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-24_22:43:14.208",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E2%E6%9C%88pce%E6%9C%AC%E5%91%A8%E6%8F%AD%E6%9B%89-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E8%B5%B0%E5%8D%87-140328792.html",
+      "publish_time_taipei": "2025-03-24 22:03"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0102",
+    "date": "2025-03-24",
+    "headline": "對等關稅無晶片？美股輝達與台積電ADR開高",
+    "body": "華爾街日報引述美國官員指出，美國政府4月2日不太可能對汽車、晶片等特定產業宣布徵收對等關稅，但詳細計畫仍待當天公布。美股24日早盤晶片股大漲，費城半導體指數漲3%，台積電ADR漲2.74%，輝達漲2.85%，那斯達克指數漲1.98%。",
+    "source": "今日新聞NOWnews",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-25_00:14:58.357",
+      "url": "https://tw.news.yahoo.com/%E5%B0%8D%E7%AD%89%E9%97%9C%E7%A8%85%E7%84%A1%E6%99%B6%E7%89%87-%E7%BE%8E%E8%82%A1%E8%BC%9D%E9%81%94%E8%88%87%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E9%96%8B%E9%AB%98-145104048.html",
+      "publish_time_taipei": "2025-03-24 22:51"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

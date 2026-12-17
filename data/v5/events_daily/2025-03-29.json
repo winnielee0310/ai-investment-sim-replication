@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0117",
+    "date": "2025-03-29",
+    "headline": "關稅衝擊通膨隱憂美股拋售 道瓊暴跌715點",
+    "body": "川普下週將祭出新一波關稅，加上美國2月核心PCE月增0.4%、年增2.8%高於預期，消費支出低於預期，引發美股週五拋售。道瓊跌715.80點或1.69%，那斯達克跌2.70%，費半跌2.95%，台積電ADR跌1.78%收165.25美元。",
+    "source": "中時財經即時",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-29_08:49:56.572",
+      "url": "https://tw.news.yahoo.com/%E9%97%9C%E7%A8%85%E8%A1%9D%E6%93%8A%E9%80%9A%E8%86%A8%E9%9A%B1%E6%86%82%E7%BE%8E%E8%82%A1%E6%8B%8B%E5%94%AE-%E9%81%93%E7%93%8A%E6%9A%B4%E8%B7%8C715%E9%BB%9E-222432682.html",
+      "publish_time_taipei": "2025-03-29 06:24"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0118",
+    "date": "2025-03-29",
+    "headline": "川普關稅衝擊美股！　道瓊暴跌715點、台積電ADR續挫1.78％",
+    "body": "川普下週將祭出新一波關稅，加上2月核心PCE月增0.4%、年增2.8%高於預期，消費支出低於預期，美股週五重挫。道瓊跌715.80點或1.69%，標普500跌1.97%，那斯達克跌2.70%，費城半導體指數跌2.95%，台積電ADR跌1.78%收165.25美元。",
+    "source": "中廣新聞網",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-29_08:45:54.579",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E9%97%9C%E7%A8%85%E8%A1%9D%E6%93%8A%E7%BE%8E%E8%82%A1-%E9%81%93%E7%93%8A%E6%9A%B4%E8%B7%8C715%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E7%BA%8C%E6%8C%AB1-78-000107703.html",
+      "publish_time_taipei": "2025-03-29 08:01"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0119",
+    "date": "2025-03-29",
+    "headline": "國泰金發重訊！大陸首席金融市場官離職",
+    "body": "國泰金控於2025年3月29日上午10時許發布即時重大訊息，代子公司國泰世華銀行(大陸)公告首席金融市場官異動，首席金融市場官姜幼霖提出離職。公告未說明離職原因，接任人選目前尚未確定，詳細情形仍有待國泰金控進一步說明。",
+    "source": "中天新聞網",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2882",
+    "source_ref": {
+      "uid": "2025-03-29_23:10:19.749",
+      "url": "https://tw.news.yahoo.com/%E5%9C%8B%E6%B3%B0%E9%87%91%E7%99%BC%E9%87%8D%E8%A8%8A-%E5%A4%A7%E9%99%B8%E9%A6%96%E5%B8%AD%E9%87%91%E8%9E%8D%E5%B8%82%E5%A0%B4%E5%AE%98%E9%9B%A2%E8%81%B7-134315146.html",
+      "publish_time_taipei": "2025-03-29 21:43"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

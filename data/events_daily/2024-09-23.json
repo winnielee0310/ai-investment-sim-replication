@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D094",
+    "date": "2024-09-23",
+    "headline": "台積電和三星電子考慮豪擲千億美元，赴阿聯建晶片廠",
+    "body": "華爾街日報引述消息人士報導，台積電與三星考慮在阿聯興建新晶片廠，台積電已派員考察並與官員討論；雙方商談仍屬初步階段，若成真建廠成本可能逾1000億美元。",
+    "source": "財訊快報 • 2 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-09-23_09:15:55.147",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%92%8C%E4%B8%89%E6%98%9F%E9%9B%BB%E5%AD%90%E8%80%83%E6%85%AE%E8%B1%AA%E6%93%B2%E5%8D%83%E5%84%84%E7%BE%8E%E5%85%83-%E8%B5%B4%E9%98%BF%E8%81%AF%E5%BB%BA%E6%99%B6%E7%89%87%E5%BB%A0-233752935.html",
+      "publish_time_taipei": "2024-09-23 07:37"
+    }
+  },
+  {
+    "event_id": "D092",
+    "date": "2024-09-23",
+    "headline": "台股漲126點收22285.53點 本週持續挑戰季線",
+    "body": "美股道瓊續創新高，台股23日高檔狹幅震盪，電金齊漲，終場漲126點收22285點，盤中挑戰季線約22322點，成交值3010億元；台積電漲4元，營建股仍有逾5檔跌停。",
+    "source": "中央社 • 1 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-23_15:10:43.087",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%BC%B2126%E9%BB%9E%E6%94%B622285-53%E9%BB%9E-%E6%9C%AC%E9%80%B1%E6%8C%81%E7%BA%8C%E6%8C%91%E6%88%B0%E5%AD%A3%E7%B7%9A-061516567.html",
+      "publish_time_taipei": "2024-09-23 14:15"
+    }
+  },
+  {
+    "event_id": "D093",
+    "date": "2024-09-23",
+    "headline": "美國降息循環啟動 台股外資單周轉淨流入10億美元",
+    "body": "Fed上週降息2碼並預期今年共降4碼，資金外溢新興亞洲，新興亞洲指數上週漲2.7%；中信投信指出，台股外資單週轉為淨流入10.1億美元。",
+    "source": "Yahoo奇摩股市 • 14 分鐘前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-23_15:05:00.130",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%9C%8B%E9%99%8D%E6%81%AF%E5%BE%AA%E7%92%B0%E5%95%9F%E5%8B%95-%E5%8F%B0%E8%82%A1%E5%A4%96%E8%B3%87%E5%96%AE%E5%91%A8%E8%BD%89%E6%B7%A8%E6%B5%81%E5%85%A510%E5%84%84%E7%BE%8E%E5%85%83-065045693.html",
+      "publish_time_taipei": "2024-09-23 14:50"
+    }
+  }
+]

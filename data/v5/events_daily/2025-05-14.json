@@ -1,0 +1,82 @@
+[
+  {
+    "event_id": "V5-0273",
+    "date": "2025-05-14",
+    "headline": "台股盤前／美通膨降溫　費半勁揚　台股今開盤續強？",
+    "body": "美中宣布互降關稅，美國4月CPI年增率降至2.3%、為2021年以來新低，美股13日走揚：標普500漲0.72%，那斯達克漲1.61%，費城半導體指數漲3.15%。台指期夜盤大漲322點；前一日三大法人合計買超187.8億元，其中外資151.6億元。",
+    "source": "三立新聞網 setn.com",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-05-14_07:12:59.321",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%89%8D-%E7%BE%8E%E9%80%9A%E8%86%A8%E9%99%8D%E6%BA%AB-%E8%B2%BB%E5%8D%8A%E5%8B%81%E6%8F%9A-%E5%8F%B0%E8%82%A1%E4%BB%8A%E9%96%8B%E7%9B%A4%E7%BA%8C%E5%BC%B7-223100713.html",
+      "publish_time_taipei": "2025-05-14 06:31"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0274",
+    "date": "2025-05-14",
+    "headline": "美股多收高輝達勁揚 法人：台股維持高檔震盪格局",
+    "body": "美中貿易談判降關稅、美國4月通膨降溫，美股多收高，費城半導體指數漲3.15%，輝達漲5.63%，台積電ADR漲3.75%。台股13日上漲200.60點，收21330.14點，三大法人合計買超189.54億元。",
+    "source": "中央社",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-05-14_09:08:33.120",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E5%A4%9A%E6%94%B6%E9%AB%98%E8%BC%9D%E9%81%94%E5%8B%81%E6%8F%9A-%E6%B3%95%E4%BA%BA-%E5%8F%B0%E8%82%A1%E7%B6%AD%E6%8C%81%E9%AB%98%E6%AA%94%E9%9C%87%E7%9B%AA%E6%A0%BC%E5%B1%80-002924163.html",
+      "publish_time_taipei": "2025-05-14 08:29"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0275",
+    "date": "2025-05-14",
+    "headline": "台積電首季配息5元　董事會通過152億美元投入先進製程擴產",
+    "body": "台積電13日董事會通過第1季財報，合併營收8,392.5億元，稅後純益3,615.6億元，EPS 13.94元；每股配息5元，9月16日除息。另核准資本預算約152億美元，用於先進製程、先進封裝等產能及新廠興建。",
+    "source": "風傳媒",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2025-05-14_12:48:45.003",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%A6%96%E5%AD%A3%E9%85%8D%E6%81%AF5%E5%85%83-%E8%91%A3%E4%BA%8B%E6%9C%83%E9%80%9A%E9%81%8E152%E5%84%84%E7%BE%8E%E5%85%83%E6%8A%95%E5%85%A5%E5%85%88%E9%80%B2%E8%A3%BD%E7%A8%8B%E6%93%B4%E7%94%A2-044405775.html",
+      "publish_time_taipei": "2025-05-14 12:44"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0276",
+    "date": "2025-05-14",
+    "headline": "鴻海Q1獲利年增91% EPS 3.03元同期最旺",
+    "body": "鴻海公告第一季財報，營收1兆6443.15億元，獲利421.08億元，年增91.3%，EPS 3.03元（去年同期1.59元），為史上最旺第一季，優於市場預期的378億元。AI伺服器助攻營收，股價當日漲5元，收163元。",
+    "source": "今日新聞NOWNEWS",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2317",
+    "source_ref": {
+      "uid": "backfill_4747581dcf22f4d75c1491f0",
+      "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7q1%E7%8D%B2%E5%88%A9%E5%B9%B4%E5%A2%9E91-eps-3-03%E5%85%83%E5%90%8C%E6%9C%9F%E6%9C%80%E6%97%BA-064655362.html",
+      "publish_time_taipei": "2025-05-14 14:46"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0277",
+    "date": "2025-05-14",
+    "headline": "領錢了！00878配息0.47元、5/19除息",
+    "body": "國泰永續高股息（00878）公布每受益單位配息0.47元，5月19日除息，6月13日入帳。國泰投信統計，自去年以來受益人數增加約46萬人。法人指出美中初步達成協議、雙方調降關稅，且成分股多為內需大型股。00878當日上漲0.25元或1.19%，收21.26元。",
+    "source": "今日新聞NOWNEWS",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "backfill_bf65dd5a889959a9ebf00527",
+      "url": "https://tw.news.yahoo.com/%E9%A0%98%E9%8C%A2%E4%BA%86-00878%E9%85%8D%E6%81%AF0-47%E5%85%83-5-19%E9%99%A4%E6%81%AF-075739105.html",
+      "publish_time_taipei": "2025-05-14 15:57"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

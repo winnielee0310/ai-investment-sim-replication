@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D033",
+    "date": "2024-09-01",
+    "headline": "台股週線翻紅 法人：9月資金聚焦蘋概AI半導體",
+    "body": "台股8月30日收22268.09點，週線上漲110.04點；法人指短線以區間整理為主，個股表現空間較大，9月資金焦點可望落在蘋概、AI及半導體族群。",
+    "source": "中央社",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_4fd0db7ae7d12b66b8f3d549",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%80%B1%E7%B7%9A%E7%BF%BB%E7%B4%85-%E6%B3%95%E4%BA%BA-9%E6%9C%88%E8%B3%87%E9%87%91%E8%81%9A%E7%84%A6%E8%98%8B%E6%A6%82ai%E5%8D%8A%E5%B0%8E%E9%AB%94-025932727.html",
+      "publish_time_taipei": "2024-09-01 10:59"
+    }
+  },
+  {
+    "event_id": "D034",
+    "date": "2024-09-01",
+    "headline": "7、8月賣超逾4800億 外資8月淨匯出機會大！",
+    "body": "金管會統計外資8月賣超台股1347.54億元，7、8月合計賣超逾4800億元，法人推測8月外資淨匯出機會大，主因市場擔憂美國經濟衰退及日本央行升息。",
+    "source": "台視新聞網",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_6c1a346b9f58419611a625a7",
+      "url": "https://tw.news.yahoo.com/7-8%E6%9C%88%E8%B3%A3%E8%B6%85%E9%80%BE4800%E5%84%84-%E5%A4%96%E8%B3%878%E6%9C%88%E6%B7%A8%E5%8C%AF%E5%87%BA%E6%A9%9F%E6%9C%83%E5%A4%A7-123616860.html",
+      "publish_time_taipei": "2024-09-01 20:36"
+    }
+  }
+]

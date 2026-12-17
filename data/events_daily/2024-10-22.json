@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D169",
+    "date": "2024-10-22",
+    "headline": "道瓊終結連3紅 台股後續觀察財報及法說",
+    "body": "美股21日漲跌互見，道瓊下跌344.31點收42931.60點，終結連三紅，那指小漲0.27%；分析師指美國調查台積電是否違規售晶片給華為，但仍須回歸基本面。",
+    "source": "中央社 • 2 小時前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-22_10:10:03.619",
+      "url": "https://tw.news.yahoo.com/%E9%81%93%E7%93%8A%E7%B5%82%E7%B5%90%E9%80%A33%E7%B4%85-%E5%8F%B0%E8%82%A1%E5%BE%8C%E7%BA%8C%E8%A7%80%E5%AF%9F%E8%B2%A1%E5%A0%B1%E5%8F%8A%E6%B3%95%E8%AA%AA-003527244.html",
+      "publish_time_taipei": "2024-10-22 08:35"
+    }
+  },
+  {
+    "event_id": "D168",
+    "date": "2024-10-22",
+    "headline": "台股跌7點　外資買78億、三大法人買超121億",
+    "body": "台股22日受台積電拖累，盤中一度下跌272點，鴻海與金融股抗跌使跌幅收斂，終場小跌7.1點收23535.43點；外資連三買、買超78.57億元，台積電收1075元。",
+    "source": "今日新聞NOWnews • 1 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-22_16:10:21.097",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%B7%8C7%E9%BB%9E-%E5%A4%96%E8%B3%87%E8%B2%B778%E5%84%84-%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7%E8%B6%85121%E5%84%84-071415900.html",
+      "publish_time_taipei": "2024-10-22 15:14"
+    }
+  }
+]

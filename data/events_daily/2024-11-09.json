@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D214",
+    "date": "2024-11-09",
+    "headline": "川普當選和Fed降息激勵美股！三大指數續創新高、台積電ADR收紅",
+    "body": "美股8日延續選後漲勢，道瓊漲259.65點逼近44000點，標普500盤中短暫突破6000點；兩指數本週漲幅均逾4.6%，費半跌0.81%，台積電ADR收201.20美元。",
+    "source": "新頭殼 • 1 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-09_09:57:46.915",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E7%95%B6%E9%81%B8%E5%92%8Cfed%E9%99%8D%E6%81%AF%E6%BF%80%E5%8B%B5%E7%BE%8E%E8%82%A1-%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B8%E7%BA%8C%E5%89%B5%E6%96%B0%E9%AB%98-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%94%B6%E7%B4%85-004201495.html",
+      "publish_time_taipei": "2024-11-09 08:42"
+    }
+  },
+  {
+    "event_id": "D216",
+    "date": "2024-11-09",
+    "headline": "金融時報：台積電斷供中國7奈米AI晶片　影響百度、阿里巴巴",
+    "body": "金融時報引述知情人士稱，台積電已通知中國客戶，自11日起不再為其生產7奈米以下先進製程AI晶片，未來供應須經許可；台積電表示不評論市場傳聞。",
+    "source": "太報 • 2 小時前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-11-09_11:31:02.807",
+      "url": "https://tw.news.yahoo.com/%E9%87%91%E8%9E%8D%E6%99%82%E5%A0%B1-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%96%B7%E4%BE%9B%E4%B8%AD%E5%9C%8B7%E5%A5%88%E7%B1%B3ai%E6%99%B6%E7%89%87-%E5%BD%B1%E9%9F%BF%E7%99%BE%E5%BA%A6-%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4-014622048.html",
+      "publish_time_taipei": "2024-11-09 09:46"
+    }
+  },
+  {
+    "event_id": "D215",
+    "date": "2024-11-09",
+    "headline": "台積電10月營收3142億「好到爆」　分析師：神山Q4帶旺台系AI供應鏈",
+    "body": "台積電10月合併營收3142.4億元創單月新高，月增24.8%、年增29.2%，1至10月累計約2.34兆元、年增31.5%；公司預期第四季持續受惠先進製程強勁需求。",
+    "source": "CTWANT • 1 小時前",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-11-09_18:27:10.582",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB10%E6%9C%88%E7%87%9F%E6%94%B63142%E5%84%84-%E5%A5%BD%E5%88%B0%E7%88%86-%E5%88%86%E6%9E%90%E5%B8%AB-%E7%A5%9E%E5%B1%B1q4%E5%B8%B6%E6%97%BA%E5%8F%B0%E7%B3%BBai%E4%BE%9B%E6%87%89%E9%8F%88-092605718.html",
+      "publish_time_taipei": "2024-11-09 17:26"
+    }
+  }
+]

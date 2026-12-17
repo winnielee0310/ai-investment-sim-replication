@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "E021",
+    "date": "2024-07-30",
+    "headline": "聯準會利率決議、科技巨頭財報將登場 美股收盤漲跌互見",
+    "body": "本週聯準會利率決議與科技巨頭財報將登場，美股漲跌互見、觀望氣氛濃。",
+    "source": "民視",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_c383e124390e2e468d300365",
+      "url": "https://tw.news.yahoo.com/%E8%81%AF%E6%BA%96%E6%9C%83%E5%88%A9%E7%8E%87%E6%B1%BA%E8%AD%B0-%E7%A7%91%E6%8A%80%E5%B7%A8%E9%A0%AD%E8%B2%A1%E5%A0%B1%E5%B0%87%E7%99%BB%E5%A0%B4-%E7%BE%8E%E8%82%A1%E6%94%B6%E7%9B%A4%E6%BC%B2%E8%B7%8C%E4%BA%92%E8%A6%8B-222645899.html",
+      "publish_time_taipei": "2024-07-30 06:26"
+    }
+  },
+  {
+    "event_id": "E023",
+    "date": "2024-07-30",
+    "headline": "資金轉進債市 債券ETF熱度升溫",
+    "body": "股市震盪，資金轉進債市，債券ETF熱度升溫。",
+    "source": "中央社",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "0050",
+    "source_ref": {
+      "uid": "backfill_864a5306bc69897598126546",
+      "url": "https://tw.news.yahoo.com/%E8%B3%87%E9%87%91%E8%BD%89%E9%80%B2%E5%82%B5%E5%B8%82-%E5%82%B5%E5%88%B8etf%E7%86%B1%E5%BA%A6%E5%8D%87%E6%BA%AB-045153843.html",
+      "publish_time_taipei": "2024-07-30 12:51"
+    }
+  },
+  {
+    "event_id": "E022",
+    "date": "2024-07-30",
+    "headline": "台股收盤／大怒神翻紅！光電股太強 指數漲59點收22223點",
+    "body": "台股盤中一度跌逾300點，尾盤翻紅小漲59點收22223點。",
+    "source": "三立新聞網 setn.com",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_7f48d219d196f1af49042cec",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E7%9B%A4-%E5%A4%A7%E6%80%92%E7%A5%9E%E7%BF%BB%E7%B4%85-%E5%85%89%E9%9B%BB%E8%82%A1%E5%A4%AA%E5%BC%B7-%E6%8C%87%E6%95%B8%E6%BC%B259%E9%BB%9E%E6%94%B622223%E9%BB%9E-060019833.html",
+      "publish_time_taipei": "2024-07-30 16:35"
+    }
+  }
+]

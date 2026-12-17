@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "E078",
+    "date": "2024-08-24",
+    "headline": "Fed主席鮑爾喊｢降息時機已到｣ 道瓊漲462點、台積電ADR升2.91％",
+    "body": "鮑爾釋出降息訊號，道瓊漲462點，台積電ADR漲2.91%。",
+    "source": "Newtalk新聞",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_741ee086360f6a3a81455145",
+      "url": "https://tw.news.yahoo.com/fed%E4%B8%BB%E5%B8%AD%E9%AE%91%E7%88%BE%E5%96%8A-%E9%99%8D%E6%81%AF%E6%99%82%E6%A9%9F%E5%B7%B2%E5%88%B0-%E9%81%93%E7%93%8A%E6%BC%B2462%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E5%8D%872-91-004913199.html",
+      "publish_time_taipei": "2024-08-24 08:49"
+    }
+  },
+  {
+    "event_id": "D024",
+    "date": "2024-08-24",
+    "headline": "台股週線收黑跌191.28點 下週聚焦NVIDIA財報與展望",
+    "body": "台股本週下跌191.28點、跌幅0.86%，收22158.05點，價跌量縮；鮑爾支持降息激勵美股23日勁揚，台積電ADR漲2.91%，下週焦點為28日輝達財報。",
+    "source": "中央社",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_ee5371aa14e76e9215ad47b8",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%80%B1%E7%B7%9A%E6%94%B6%E9%BB%91%E8%B7%8C191-28%E9%BB%9E-%E4%B8%8B%E9%80%B1%E8%81%9A%E7%84%A6nvidia%E8%B2%A1%E5%A0%B1%E8%88%87%E5%B1%95%E6%9C%9B-052057223.html",
+      "publish_time_taipei": "2024-08-24 13:20"
+    }
+  }
+]

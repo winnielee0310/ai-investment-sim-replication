@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "E080",
+    "date": "2024-08-26",
+    "headline": "台股週報》反彈遇上套牢區 待輝達財報指路",
+    "body": "台股反彈遇套牢區，市場等待輝達財報指引方向。",
+    "source": "卡優新聞網",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_dea7f46ce188a8173921de9f",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%80%B1%E5%A0%B1-%E5%8F%8D%E5%BD%88%E9%81%87%E4%B8%8A%E5%A5%97%E7%89%A2%E5%8D%80-%E5%BE%85%E8%BC%9D%E9%81%94%E8%B2%A1%E5%A0%B1%E6%8C%87%E8%B7%AF-180855473.html",
+      "publish_time_taipei": "2024-08-26 02:08"
+    }
+  },
+  {
+    "event_id": "E079",
+    "date": "2024-08-26",
+    "headline": "台積電驚險收紅 台股終場上漲82點",
+    "body": "台股終場上漲82點，台積電驚險收紅。",
+    "source": "今日新聞NOWNEWS",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_eb98054931f44252e6aaa71d",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%A9%9A%E9%9A%AA%E6%94%B6%E7%B4%85-%E5%8F%B0%E8%82%A1%E7%B5%82%E5%A0%B4%E4%B8%8A%E6%BC%B282%E9%BB%9E-061046734.html",
+      "publish_time_taipei": "2024-08-26 14:40"
+    }
+  },
+  {
+    "event_id": "D027",
+    "date": "2024-08-26",
+    "headline": "鮑爾放鴿亞幣齊揚 新台幣盤中狂漲逾2角收31.817元",
+    "body": "鮑爾表態降息時機已到，美元走弱帶動亞幣走揚，新台幣26日盤中一度升逾2角，收31.817元、升1.59角，創逾5個月新高，成交金額放大至18.24億美元。",
+    "source": "中央社",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_057a25aac60f60f697cb88be",
+      "url": "https://tw.news.yahoo.com/%E9%AE%91%E7%88%BE%E6%94%BE%E9%B4%BF%E4%BA%9E%E5%B9%A3%E9%BD%8A%E6%8F%9A-%E6%96%B0%E5%8F%B0%E5%B9%A3%E7%9B%A4%E4%B8%AD%E7%8B%82%E6%BC%B2%E9%80%BE2%E8%A7%92%E6%94%B631-817%E5%85%83-100111285.html",
+      "publish_time_taipei": "2024-08-26 18:01"
+    }
+  }
+]

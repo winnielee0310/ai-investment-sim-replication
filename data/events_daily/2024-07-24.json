@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D005",
+    "date": "2024-07-24",
+    "headline": "美股收黑 投顧：台股上檔壓力暫看月線",
+    "body": "凱米颱風來襲，台股休市；美股23日收黑、費半跌最重。台股23日大漲615點收22872點，投顧認為觸季線止跌反彈，上檔壓力先看月線23412點。",
+    "source": "中央社",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_4f896b324bc721c5299b130e",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E6%94%B6%E9%BB%91-%E6%8A%95%E9%A1%A7-%E5%8F%B0%E8%82%A1%E4%B8%8A%E6%AA%94%E5%A3%93%E5%8A%9B%E6%9A%AB%E7%9C%8B%E6%9C%88%E7%B7%9A-014008603.html",
+      "publish_time_taipei": "2024-07-24 09:40"
+    }
+  },
+  {
+    "event_id": "D006",
+    "date": "2024-07-24",
+    "headline": "台股ETF受益人突破900萬大關 彎腰撿便宜「這5檔」受青睞",
+    "body": "台股ETF投資人數突破900萬人、連續21週創新高，投資人逢回加碼；今年受益人增加最多的前5名都是高股息ETF，包含00878。",
+    "source": "中廣新聞網",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "backfill_bdb947177459873edcfd7914",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1etf%E5%8F%97%E7%9B%8A%E4%BA%BA%E7%AA%81%E7%A0%B4900%E8%90%AC%E5%A4%A7%E9%97%9C-%E5%BD%8E%E8%85%B0%E6%92%BF%E4%BE%BF%E5%AE%9C-%E9%80%995%E6%AA%94-%E5%8F%97%E9%9D%92%E7%9D%9E-071734437.html",
+      "publish_time_taipei": "2024-07-24 15:17"
+    }
+  },
+  {
+    "event_id": "D007",
+    "date": "2024-07-24",
+    "headline": "特斯拉財報不佳暴跌12% 台積電ADR挫逾4％",
+    "body": "特斯拉第二季營收年減7%、淨利衰退45%，股價24日美股盤中重挫約12%，科技股全面走弱，台積電ADR盤中跌逾4%。",
+    "source": "今日新聞NOWNEWS",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_ec415f70df120cc697665b3a",
+      "url": "https://tw.news.yahoo.com/%E7%89%B9%E6%96%AF%E6%8B%89%E8%B2%A1%E5%A0%B1%E4%B8%8D%E4%BD%B3%E6%9A%B4%E8%B7%8C12-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%8C%AB%E9%80%BE4-154908807.html",
+      "publish_time_taipei": "2024-07-24 23:49"
+    }
+  }
+]

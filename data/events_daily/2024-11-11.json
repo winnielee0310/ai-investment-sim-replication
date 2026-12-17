@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D220",
+    "date": "2024-11-11",
+    "headline": "台股ETF投資人數衝破千萬 「00878、0056…」5高股息ETF占半數",
+    "body": "集保數據顯示台股ETF投資人數達1001.98萬人，首度突破千萬；前五名皆為高股息ETF，00878以146.59萬人居冠，單週增加1.2萬人，為各檔中增加最多。",
+    "source": "Yahoo奇摩股市 • 37 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2024-11-11_12:13:46.767",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1etf%E6%8A%95%E8%B3%87%E4%BA%BA%E6%95%B8%E8%A1%9D%E7%A0%B4%E5%8D%83%E8%90%AC-%E3%80%8C00878%E3%80%810056%E3%80%8D5%E9%AB%98%E8%82%A1%E6%81%AFetf%E5%8D%A0%E5%8D%8A%E6%95%B8-033617452.html",
+      "publish_time_taipei": "2024-11-11 11:36"
+    }
+  },
+  {
+    "event_id": "D219",
+    "date": "2024-11-11",
+    "headline": "台股跌勢收斂！收盤小挫24點收23529點　台積電跌5元至1085元",
+    "body": "外媒報導美方要求台積電停供中國7奈米以下AI晶片，台股11日早盤一度跌247點，尾盤跌勢收斂，終場小跌24.25點收23529.64點；台積電跌5元收1085元。",
+    "source": "太報 • 30 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-11_14:17:43.977",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%B7%8C%E5%8B%A2%E6%94%B6%E6%96%82-%E6%94%B6%E7%9B%A4%E5%B0%8F%E6%8C%AB24%E9%BB%9E%E6%94%B623529%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C5%E5%85%83%E8%87%B31085%E5%85%83-054709332.html",
+      "publish_time_taipei": "2024-11-11 13:47"
+    }
+  },
+  {
+    "event_id": "D221",
+    "date": "2024-11-11",
+    "headline": "這次押對寶了？川普交易持續發酵！道瓊早盤漲逾400點　台積電ADR卻泛綠光",
+    "body": "美股11日盤中道瓊上漲約1%，標普500與那指小漲，費城半導體指數則下跌約2%；台積電ADR開出後一度下挫至194.71美元，跌幅逾3%，市場關注週三通膨數據。",
+    "source": "FTNN新聞網 • 2 小時前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-12_01:04:25.175",
+      "url": "https://tw.news.yahoo.com/%E9%80%99%E6%AC%A1%E6%8A%BC%E5%B0%8D%E5%AF%B6%E4%BA%86-%E5%B7%9D%E6%99%AE%E4%BA%A4%E6%98%93%E6%8C%81%E7%BA%8C%E7%99%BC%E9%85%B5-%E9%81%93%E7%93%8A%E6%97%A9%E7%9B%A4%E6%BC%B2%E9%80%BE400%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E5%8D%BB%E6%B3%9B%E7%B6%A0%E5%85%89-153312373.html",
+      "publish_time_taipei": "2024-11-11 23:33"
+    }
+  }
+]

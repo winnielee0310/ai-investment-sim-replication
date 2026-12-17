@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D224",
+    "date": "2024-11-12",
+    "headline": "台積7奈米以下 AI 晶片禁銷陸 外資：免驚衝擊有限",
+    "body": "針對美方禁止陸企委託代工7奈米以下AI晶片，摩根士丹利與花旗維持台積電正向評級，目標價1330元、1540元；集邦估影響台積電營收約5%至8%。",
+    "source": "聯合新聞網 • 1 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-11-12_07:51:17.642",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D7%E5%A5%88%E7%B1%B3%E4%BB%A5%E4%B8%8B-ai-%E6%99%B6%E7%89%87%E7%A6%81%E9%8A%B7%E9%99%B8-%E5%A4%96%E8%B3%87-%E5%85%8D%E9%A9%9A%E8%A1%9D%E6%93%8A%E6%9C%89%E9%99%90-223938050.html",
+      "publish_time_taipei": "2024-11-12 06:39"
+    }
+  },
+  {
+    "event_id": "D222",
+    "date": "2024-11-12",
+    "headline": "台積電AI概念股領跌 台股重挫547點失守23000點",
+    "body": "台積電ADR下挫3.55%，AI概念股走弱，台股12日終場重挫547.87點收22981.77點，失守23000點及月線；台積電跌35元收1050元，鴻海、聯發科跌逾2%。",
+    "source": "中央社 • 23 分鐘前",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-12_14:10:46.277",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BBai%E6%A6%82%E5%BF%B5%E8%82%A1%E9%A0%98%E8%B7%8C-%E5%8F%B0%E8%82%A1%E9%87%8D%E6%8C%AB547%E9%BB%9E%E5%A4%B1%E5%AE%8823000%E9%BB%9E-054749695.html",
+      "publish_time_taipei": "2024-11-12 13:47"
+    }
+  },
+  {
+    "event_id": "D223",
+    "date": "2024-11-12",
+    "headline": "土洋對作！外資大砍476億、投信加碼63億元",
+    "body": "台股12日大跌548點，三大法人合計賣超618億元，其中外資連3賣、賣超476億元，自營商賣超近205億元，投信則連10買、買超63億元，形成土洋對作。",
+    "source": "今日新聞NOWnews • 1 小時前",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-12_16:15:45.606",
+      "url": "https://tw.news.yahoo.com/%E5%9C%9F%E6%B4%8B%E5%B0%8D%E4%BD%9C-%E5%A4%96%E8%B3%87%E5%A4%A7%E7%A0%8D476%E5%84%84-%E6%8A%95%E4%BF%A1%E5%8A%A0%E7%A2%BC63%E5%84%84%E5%85%83-071748630.html",
+      "publish_time_taipei": "2024-11-12 15:17"
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D040",
+    "date": "2024-09-04",
+    "headline": "道瓊跌626點、費半跌8% 輝達跌9.5％、台積電ADR跌6.57%",
+    "body": "經濟萎縮隱憂與科技股賣壓下，美股3日重挫，道瓊跌626.15點、標普跌2.12%、那斯達克跌3.26%，費半重挫8%，輝達跌9.5%，台積電ADR跌6.57%。",
+    "source": "中廣新聞網",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_8cc6827bbde7eac8faff2e37",
+      "url": "https://tw.news.yahoo.com/%E9%81%93%E7%93%8A%E8%B7%8C626%E9%BB%9E-%E8%B2%BB%E5%8D%8A%E8%B7%8C8-%E8%BC%9D%E9%81%94%E8%B7%8C9-5-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C6-220202394.html",
+      "publish_time_taipei": "2024-09-04 06:02"
+    }
+  },
+  {
+    "event_id": "D042",
+    "date": "2024-09-04",
+    "headline": "血流成河！ 台股跌999點史上第3慘、台積電失守900元",
+    "body": "台積電4日失守900元收889元；台股盤中重挫1170點，上市僅27家上漲、1052家下跌，分析師指輝達收司法部傳票及美國8月製造業PMI連二月萎縮為主因。",
+    "source": "台視新聞網",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_f48babf75771f2dff07a443e",
+      "url": "https://tw.news.yahoo.com/%E8%A1%80%E6%B5%81%E6%88%90%E6%B2%B3-%E5%8F%B0%E8%82%A1%E8%B7%8C999%E9%BB%9E%E5%8F%B2%E4%B8%8A%E7%AC%AC3%E6%85%98-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%A4%B1%E5%AE%88900%E5%85%83-063020878.html",
+      "publish_time_taipei": "2024-09-04 14:30"
+    }
+  },
+  {
+    "event_id": "D041",
+    "date": "2024-09-04",
+    "headline": "外資賣超1007億元創紀錄! 台股收跌999點 創史上第3大跌點",
+    "body": "美股科技股重挫拖累，台股4日暴跌999.46點收21092.75點，創史上第3大跌點並跌破半年線；外資賣超1007.51億元創歷史新高，台積電失守900元。",
+    "source": "太報",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_fe2eb20bcaae9ef256e31548",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E8%B3%A3%E8%B6%851007%E5%84%84%E5%85%83%E5%89%B5%E7%B4%80%E9%8C%84-%E5%8F%B0%E8%82%A1%E6%94%B6%E8%B7%8C999%E9%BB%9E-%E5%89%B5%E5%8F%B2%E4%B8%8A%E7%AC%AC3%E5%A4%A7%E8%B7%8C%E9%BB%9E-074655381.html",
+      "publish_time_taipei": "2024-09-04 15:46"
+    }
+  }
+]

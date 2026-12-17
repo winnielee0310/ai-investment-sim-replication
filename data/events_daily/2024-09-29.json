@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D109",
+    "date": "2024-09-29",
+    "headline": "三大法人上週化身水手！貨櫃三雄均進貨上萬張　「這檔」買進破26萬張最多",
+    "body": "台股上週漲663點收22822點，三大法人合計買超1389億元；買超個股以新光金26.1萬張居冠，萬海與國泰金居次，貨櫃三雄長榮、陽明亦名列前十大。",
+    "source": "FTNN新聞網 • 3 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-30_00:41:39.529",
+      "url": "https://tw.news.yahoo.com/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E4%B8%8A%E9%80%B1%E5%8C%96%E8%BA%AB%E6%B0%B4%E6%89%8B-%E8%B2%A8%E6%AB%83%E4%B8%89%E9%9B%84%E5%9D%87%E9%80%B2%E8%B2%A8%E4%B8%8A%E8%90%AC%E5%BC%B5-%E9%80%99%E6%AA%94-%E8%B2%B7%E9%80%B2%E7%A0%B426%E8%90%AC%E5%BC%B5%E6%9C%80%E5%A4%9A-135000159.html",
+      "publish_time_taipei": "2024-09-29 21:50"
+    }
+  },
+  {
+    "event_id": "D110",
+    "date": "2024-09-29",
+    "headline": "本週操盤筆記：全球PMI數據、美關鍵就業報告、歐元區通膨數據",
+    "body": "本週市場聚焦美國非農就業報告、ISM製造業與服務業PMI及Fed官員談話；分析師預估美國9月製造業將萎縮、服務業可望擴張，數據可能影響後續降息步調。",
+    "source": "鉅亨網 • 3 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-30_00:41:39.510",
+      "url": "https://tw.news.yahoo.com/%E6%9C%AC%E9%80%B1%E6%93%8D%E7%9B%A4%E7%AD%86%E8%A8%98-%E5%85%A8%E7%90%83pmi%E6%95%B8%E6%93%9A-%E7%BE%8E%E9%97%9C%E9%8D%B5%E5%B0%B1%E6%A5%AD%E5%A0%B1%E5%91%8A-%E6%AD%90%E5%85%83%E5%8D%80%E9%80%9A%E8%86%A8%E6%95%B8%E6%93%9A-135003546.html",
+      "publish_time_taipei": "2024-09-29 21:50"
+    }
+  }
+]

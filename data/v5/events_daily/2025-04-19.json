@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0189",
+    "date": "2025-04-19",
+    "headline": "川普狂譙Fed「道瓊挫、台積電ADR漲」　股市達人揭法說會重點：短線震盪是契機",
+    "body": "川普對等關稅進入90天暫緩期，但對中國關稅加碼至245%。鮑爾示警關稅恐推升通膨、拖累成長，利率將保持觀望，川普抨擊並要求其辭職，道瓊盤中最多跌逾700點，終場跌幅收窄，四大指數漲跌互現。台積電首季EPS 13.94元，維持全年營收成長24至26%預期，ADR開高走低、小漲作收。",
+    "source": "風傳媒",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-19_04:55:56.536",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E7%8B%82%E8%AD%99fed-%E9%81%93%E7%93%8A%E6%8C%AB-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B2-%E8%82%A1%E5%B8%82%E9%81%94%E4%BA%BA%E6%8F%AD%E6%B3%95%E8%AA%AA%E6%9C%83%E9%87%8D%E9%BB%9E-%E7%9F%AD%E7%B7%9A%E9%9C%87%E7%9B%AA%E6%98%AF%E5%A5%91%E6%A9%9F-194547538.html",
+      "publish_time_taipei": "2025-04-19 03:45"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0190",
+    "date": "2025-04-19",
+    "headline": "神山績優也難救...台股量縮 創今年來次低",
+    "body": "受川普關稅效應影響，台股18日終場上漲56點收19,395點，未站上5日均線，成交量縮至2,016億元，創今年以來次低，單周下跌0.68%，連四周收跌。台積電法說釋出正向看法，股價僅小漲3元收850元，三大法人減碼7,212張。",
+    "source": "工商時報",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-19_06:52:44.508",
+      "url": "https://tw.news.yahoo.com/%E7%A5%9E%E5%B1%B1%E7%B8%BE%E5%84%AA%E4%B9%9F%E9%9B%A3%E6%95%91-%E5%8F%B0%E8%82%A1%E9%87%8F%E7%B8%AE-%E5%89%B5%E4%BB%8A%E5%B9%B4%E4%BE%86%E6%AC%A1%E4%BD%8E-201000623.html",
+      "publish_time_taipei": "2025-04-19 04:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0191",
+    "date": "2025-04-19",
+    "headline": "「這檔」高股息ETF將除息！八大公股砸逾1.4億元進貨　再買00878、0050",
+    "body": "台股4月18日加權指數上漲56.3點，收19395.03點，成交金額1967.14億元。據證交所盤後籌碼，八大公股銀行買超ETF張數前十名中，國泰永續高股息（00878）以買超2829張居第二，僅次於元大高股息（0056）的4300張，元大台灣50（0050）亦獲買超1844張。",
+    "source": "FTNN新聞網",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2025-04-19_08:23:44.732",
+      "url": "https://tw.news.yahoo.com/%E9%80%99%E6%AA%94-%E9%AB%98%E8%82%A1%E6%81%AFetf%E5%B0%87%E9%99%A4%E6%81%AF-%E5%85%AB%E5%A4%A7%E5%85%AC%E8%82%A1%E7%A0%B8%E9%80%BE1-4%E5%84%84%E5%85%83%E9%80%B2%E8%B2%A8-%E5%86%8D%E8%B2%B700878-231500142.html",
+      "publish_time_taipei": "2025-04-19 07:15"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

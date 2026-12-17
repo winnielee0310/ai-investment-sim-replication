@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0211",
+    "date": "2025-04-25",
+    "headline": "國泰投信：川普亂局 00878、00725B保護自己",
+    "body": "國泰投信表示，川普對等關稅造成股市震盪，主張股債配置，00878與00725B皆為季配息。截至4月18日00878受益人數逾172萬人；國安基金近3次護盤名單中有9檔為其成分股，截至3/31合計權重28%。",
+    "source": "自立晚報",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "backfill_edfc6ec2a09776f50148e1a8",
+      "url": "https://tw.news.yahoo.com/%E5%9C%8B%E6%B3%B0%E6%8A%95%E4%BF%A1-%E5%B7%9D%E6%99%AE%E4%BA%82%E5%B1%80-%E9%85%8D%E7%BD%AE00878-00725b%E4%BF%9D%E8%AD%B7%E8%87%AA%E5%B7%B1-204415173.html",
+      "publish_time_taipei": "2025-04-25 04:44"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0209",
+    "date": "2025-04-25",
+    "headline": "盤前／聯準會官員放鴿 引爆費半狂飆 台股開盤要噴了？",
+    "body": "聯準會多位官員暗示最快6月可能降息，美股三大指數連三日上漲，道瓊收漲486點重返40,093點，費城半導體指數大漲5.63%，台積電ADR漲逾4%。台指期夜盤漲485點，台積電期貨盤後漲30元。台股前一日收19,478點，下跌160點，三大法人賣超78.1億元。",
+    "source": "三立新聞網 setn.com",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_e064b76d5ab8532b5d291c5c",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E8%81%AF%E6%BA%96%E6%9C%83%E5%AE%98%E5%93%A1%E6%94%BE%E9%B4%BF-%E5%BC%95%E7%88%86%E8%B2%BB%E5%8D%8A%E7%8B%82%E9%A3%86-%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E8%A6%81%E5%99%B4%E4%BA%86-224000511.html",
+      "publish_time_taipei": "2025-04-25 06:40"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0210",
+    "date": "2025-04-25",
+    "headline": "聯準會降息預期激勵全球股市 台股強彈500點衝破2萬大關",
+    "body": "聯準會釋出6月可能降息訊號，美股4大指數大漲、費半漲5.63%，帶動台股25日跳空開高，盤中漲逾500點、最高20012.27點，再站上2萬點。台積電漲37元至901元，聯發科、鴻海漲逾2%。後市須留意5月7日半導體關稅決議。",
+    "source": "CTWANT",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_3c12af109ee3f02cad79034a",
+      "url": "https://tw.news.yahoo.com/%E8%81%AF%E6%BA%96%E6%9C%83%E9%99%8D%E6%81%AF%E9%A0%90%E6%9C%9F%E6%BF%80%E5%8B%B5%E5%85%A8%E7%90%83%E8%82%A1%E5%B8%82-%E5%8F%B0%E8%82%A1%E5%BC%B7%E5%BD%88500%E9%BB%9E%E8%A1%9D%E7%A0%B42%E8%90%AC%E5%A4%A7%E9%97%9C-012735396.html",
+      "publish_time_taipei": "2025-04-25 09:27"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

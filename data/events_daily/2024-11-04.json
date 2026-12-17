@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D201",
+    "date": "2024-11-04",
+    "headline": "00878 Q4配息0.55元",
+    "body": "國泰投信公告00878第四季配息0.55元，除息交易日為11月18日，須於11月15日前買進，股利12月12日入帳；以11月1日收盤價22.77元計，年化配息率約9.7%。",
+    "source": "工商時報 • 2 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2024-11-04_06:28:41.170",
+      "url": "https://tw.news.yahoo.com/00878-q4%E9%85%8D%E6%81%AF0-55%E5%85%83-201000184.html",
+      "publish_time_taipei": "2024-11-04 04:10"
+    }
+  },
+  {
+    "event_id": "D202",
+    "date": "2024-11-04",
+    "headline": "00878再次超車台積電！股東數衝破145萬人 穩坐台股人氣王",
+    "body": "截至11月1日，00878受益人數達145.39萬人再創新高，超越台積電股東數139.41萬人，成為全台最多人投資的標的；台股ETF受益人數合計達999.34萬人。",
+    "source": "Yahoo奇摩股市 • 44 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2024-11-04_14:56:30.654",
+      "url": "https://tw.news.yahoo.com/00878%E5%86%8D%E6%AC%A1%E8%B6%85%E8%BB%8A%E5%8F%B0%E7%A9%8D%E9%9B%BB%EF%BC%81%E8%82%A1%E6%9D%B1%E6%95%B8%E8%A1%9D%E7%A0%B4145%E8%90%AC%E4%BA%BA-%E7%A9%A9%E5%9D%90%E5%8F%B0%E8%82%A1%E4%BA%BA%E6%B0%A3%E7%8E%8B-061203652.html",
+      "publish_time_taipei": "2024-11-04 14:12"
+    }
+  },
+  {
+    "event_id": "D200",
+    "date": "2024-11-04",
+    "headline": "台股終場漲185點　台積電漲15元以1040元收",
+    "body": "美國大選倒數，台股4日開高走高，終場大漲185點收22965點，漲幅0.81%，成交量3117億元較前日量縮；台積電漲15元收1040元，鴻海、廣達漲近3%。",
+    "source": "今日新聞NOWnews • 21 分鐘前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-04_14:52:36.394",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%B5%82%E5%A0%B4%E6%BC%B2185%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%BC%B215%E5%85%83%E4%BB%A51040%E5%85%83%E6%94%B6-062938936.html",
+      "publish_time_taipei": "2024-11-04 14:31"
+    }
+  }
+]

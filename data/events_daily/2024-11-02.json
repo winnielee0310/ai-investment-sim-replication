@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D196",
+    "date": "2024-11-02",
+    "headline": "看好Fed下週再度降息　美股全面收高、台積電ADR漲1.26％",
+    "body": "亞馬遜、英特爾財報優於預期，美股1日四大指數全面收高，道瓊漲288.73點收42052.19點，費半漲1.11%；10月非農僅增1.2萬人，市場押注Fed降息1碼。",
+    "source": "中廣新聞網 • 2 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-02_10:25:38.243",
+      "url": "https://tw.news.yahoo.com/%E7%9C%8B%E5%A5%BDfed%E4%B8%8B%E9%80%B1%E5%86%8D%E5%BA%A6%E9%99%8D%E6%81%AF-%E7%BE%8E%E8%82%A1%E5%85%A8%E9%9D%A2%E6%94%B6%E9%AB%98-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B21-26-001446195.html",
+      "publish_time_taipei": "2024-11-02 08:14"
+    }
+  },
+  {
+    "event_id": "D197",
+    "date": "2024-11-02",
+    "headline": "台股劇震 全靠台積穩盤…三大資金拉抬權王、盤勢弱中透強",
+    "body": "台股1日一度重挫589點，國家隊與投信等資金買進台積電穩盤，終場小跌40點收22780點，週線大跌568點；金管會強調上市櫃前9月營收年增11.91%。",
+    "source": "聯合新聞網 • 1 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-02_17:38:43.127",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%8A%87%E9%9C%87-%E5%85%A8%E9%9D%A0%E5%8F%B0%E7%A9%8D%E7%A9%A9%E7%9B%A4-%E4%B8%89%E5%A4%A7%E8%B3%87%E9%87%91%E6%8B%89%E6%8A%AC%E6%AC%8A%E7%8E%8B-%E7%9B%A4%E5%8B%A2%E5%BC%B1%E4%B8%AD%E9%80%8F%E5%BC%B7-083603902.html",
+      "publish_time_taipei": "2024-11-02 16:36"
+    }
+  }
+]

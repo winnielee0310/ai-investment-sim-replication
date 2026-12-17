@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D204",
+    "date": "2024-11-05",
+    "headline": "美國總統大選在即　美股道瓊跌257點、台積電ADR跌0.72％",
+    "body": "美國大選投票前投資人觀望，美股週一主要指數收跌，道瓊下挫257.59點或0.61%收41794.60點，那指跌0.33%；台積電ADR跌0.72%收191.56美元。",
+    "source": "中廣新聞網 • 1 小時前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-05_10:11:53.598",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%9C%8B%E7%B8%BD%E7%B5%B1%E5%A4%A7%E9%81%B8%E5%9C%A8%E5%8D%B3-%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E8%B7%8C257%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C0-72-005752196.html",
+      "publish_time_taipei": "2024-11-05 08:57"
+    }
+  },
+  {
+    "event_id": "D205",
+    "date": "2024-11-05",
+    "headline": "AI需求強勁，Nvidia和台積電10月市值各增9.3%和6.5%，蘋果減少3%",
+    "body": "受AI晶片需求帶動，台積電市值10月成長6.5%達8328億美元，Nvidia市值成長9.3%達3.26兆美元；台積電第三季財報優於預期，並對AI需求提出強勁展望。",
+    "source": "財訊快報 • 21 分鐘前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-11-05_10:04:57.580",
+      "url": "https://tw.news.yahoo.com/ai%E9%9C%80%E6%B1%82%E5%BC%B7%E5%8B%81-nvidia%E5%92%8C%E5%8F%B0%E7%A9%8D%E9%9B%BB10%E6%9C%88%E5%B8%82%E5%80%BC%E5%90%84%E5%A2%9E9-3-%E5%92%8C6-5-014342836.html",
+      "publish_time_taipei": "2024-11-05 09:43"
+    }
+  },
+  {
+    "event_id": "D203",
+    "date": "2024-11-05",
+    "headline": "AI領軍＋航運衝鋒 台股收漲141點 收復2萬3",
+    "body": "台股5日早盤一度跌逾110點，隨後買盤拉抬翻紅，終場漲141點收23106點並收復月線，成交量3285億元；台積電漲10元收1050元，機器人與航運股走強。",
+    "source": "EBC東森財經新聞 • 1 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-05_14:44:30.384",
+      "url": "https://tw.news.yahoo.com/ai%E9%A0%98%E8%BB%8D-%E8%88%AA%E9%81%8B%E8%A1%9D%E9%8B%92-%E5%8F%B0%E8%82%A1%E6%94%B6%E6%BC%B2141%E9%BB%9E-%E6%94%B6%E5%BE%A92%E8%90%AC3-055800510.html",
+      "publish_time_taipei": "2024-11-05 13:58"
+    }
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "event_id": "V5-0159",
+    "date": "2025-04-10",
+    "headline": "川普關稅重大逆轉，美股全面飆漲，台股有望止跌反彈",
+    "body": "川普宣布對等關稅暫停實施90天，僅徵收10%，道瓊飆漲近3000點，那斯達克漲12.16%，台指期夜盤鎖漲停18902點。台股前一日加權指數重挫1068.19點、5.79%，收17391.76點，國安基金已決議進場護盤。",
+    "source": "財訊快報",
+    "type": "positive",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-10_08:09:35.226",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E9%97%9C%E7%A8%85%E9%87%8D%E5%A4%A7%E9%80%86%E8%BD%89-%E7%BE%8E%E8%82%A1%E5%85%A8%E9%9D%A2%E9%A3%86%E6%BC%B2-%E5%8F%B0%E8%82%A1%E6%9C%89%E6%9C%9B%E6%AD%A2%E8%B7%8C%E5%8F%8D%E5%BD%88-232555533.html",
+      "publish_time_taipei": "2025-04-10 07:25"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0160",
+    "date": "2025-04-10",
+    "headline": "盤前／川普收起關稅大刀美股噴翻　台股將迎來暴漲開盤！",
+    "body": "川普宣布暫緩對75國課徵關稅90天，美股暴漲，道瓊飆漲近3,000點創疫情來最大單日漲幅，標普500漲9.52%、那斯達克漲12.16%、費半漲18.73%。台指期夜盤漲停大漲1,718點，台積電期貨盤後漲停。台股前日大跌1,068點收17,391點，外資賣超356億元。",
+    "source": "三立新聞網 setn.com",
+    "type": "positive",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-10_08:08:05.699",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E5%B7%9D%E6%99%AE%E6%94%B6%E8%B5%B7%E9%97%9C%E7%A8%85%E5%A4%A7%E5%88%80%E7%BE%8E%E8%82%A1%E5%99%B4%E7%BF%BB-%E5%8F%B0%E8%82%A1%E5%B0%87%E8%BF%8E%E4%BE%86%E6%9A%B4%E6%BC%B2%E9%96%8B%E7%9B%A4-233500678.html",
+      "publish_time_taipei": "2025-04-10 07:35"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0161",
+    "date": "2025-04-10",
+    "headline": "00878、0056五大天王漲停！近40萬張排隊等買　逾百億元追價",
+    "body": "川普宣布關稅除中國外延後90天實施，台股暴漲逾千點創史上最大。00878與0050、0056開盤不久即亮燈漲停，24萬張排隊等買；加上00919、00929，開盤不到一小時38萬張等買，逾百億元想搶進。",
+    "source": "Yahoo奇摩股市",
+    "type": "positive",
+    "intensity": 3,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2025-04-10_09:59:03.720",
+      "url": "https://tw.news.yahoo.com/00878%E3%80%810056%E4%BA%94%E5%A4%A7%E5%A4%A9%E7%8E%8B%E6%BC%B2%E5%81%9C%EF%BC%81%E8%BF%9140%E8%90%AC%E5%BC%B5%E6%8E%92%E9%9A%8A%E7%AD%89%E8%B2%B7-%E9%80%BE%E7%99%BE%E5%84%84%E5%85%83%E8%BF%BD%E5%83%B9-014734380.html",
+      "publish_time_taipei": "2025-04-10 09:47"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0162",
+    "date": "2025-04-10",
+    "headline": "0056配1.07元，月底除息後反而「危險」？專家揭關鍵密碼：高配息總是要還的",
+    "body": "美國對等關稅生效，台灣被課32%，台股9日重挫1068點、跌幅5.79%，收17391.76點。0056將於23日配息1.07元，陳重銘指其過去高配息靠資本利得，股價若跌破25元發行價依規定不能再配發，股利將大減。",
+    "source": "風傳媒",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "0056",
+    "source_ref": {
+      "uid": "backfill_9d5a1fd675b3ff50b950dc75",
+      "url": "https://tw.news.yahoo.com/0056%E9%85%8D1-07%E5%85%83-%E6%9C%88%E5%BA%95%E9%99%A4%E6%81%AF%E5%BE%8C%E5%8F%8D%E8%80%8C-%E5%8D%B1%E9%9A%AA-%E5%B0%88%E5%AE%B6%E6%8F%AD%E9%97%9C%E9%8D%B5%E5%AF%86%E7%A2%BC-015947949.html",
+      "publish_time_taipei": "2025-04-10 09:59"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0163",
+    "date": "2025-04-10",
+    "headline": "國泰金首季EPS 2.17元！子公司獲利強",
+    "body": "國泰金公布今年第一季財報，3月單月稅後純益98.4億元，首季累計獲利321.2億元，EPS 2.17元。國泰人壽首季獲利182.4億元；國泰世華銀行121.8億元，年增17%；產險10.7億元，年增23%；投信7.4億元，年增28%，均創同期或歷史新高。國泰證券獲利小幅下滑至8.8億元。",
+    "source": "今日新聞NOWnews",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2882",
+    "source_ref": {
+      "uid": "2025-04-10_18:07:49.311",
+      "url": "https://tw.news.yahoo.com/%E5%9C%8B%E6%B3%B0%E9%87%91%E9%A6%96%E5%AD%A3eps-2-17%E5%85%83-%E5%AD%90%E5%85%AC%E5%8F%B8%E7%8D%B2%E5%88%A9%E5%BC%B7-093758916.html",
+      "publish_time_taipei": "2025-04-10 18:00"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0164",
+    "date": "2025-04-10",
+    "headline": "史詩級大反攻！台股飆漲1608點重返萬九 台積電等權值股全漲停鎖死",
+    "body": "美國總統川普宣布暫緩對等關稅90天、僅實施10%基準關稅，但對中國稅率增至125%。台股4月10日終場飆漲1608.27點或9.25%，報19000.03點，創史上最大漲點及漲幅；台積電漲停報863元，鴻海、聯發科亦漲停。",
+    "source": "壹蘋新聞網",
+    "type": "positive",
+    "intensity": 3,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_b34c291d7613837e9fdbfdf0",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B2%E8%A9%A9%E7%B4%9A%E5%A4%A7%E5%8F%8D%E6%94%BB-%E5%8F%B0%E8%82%A1%E9%A3%86%E6%BC%B21608%E9%BB%9E%E9%87%8D%E8%BF%94%E8%90%AC%E4%B9%9D-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%AD%89%E6%AC%8A%E5%80%BC%E8%82%A1%E5%85%A8%E6%BC%B2%E5%81%9C%E9%8E%96%E6%AD%BB-103300549.html",
+      "publish_time_taipei": "2025-04-10 18:33"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0165",
+    "date": "2025-04-10",
+    "headline": "大喜之日卻成棄子！亮燈漲停狠遭外資出貨　除了鴻海還有這檔「機器人概念股」...網：大戶下車散戶上車",
+    "body": "美國總統川普宣布關稅暫緩90天，4月10日台股強勁反彈，加權指數收19000.03點、漲9.25%，漲點為史上最大，外資賣超56.7億元。鴻海股價漲停至123.5元，但遭外資賣超1萬5278張、約18.9億元，居外資賣超第二名。",
+    "source": "FTNN新聞網",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "2317",
+    "source_ref": {
+      "uid": "2025-04-10_21:42:59.346",
+      "url": "https://tw.news.yahoo.com/%E5%A4%A7%E5%96%9C%E4%B9%8B%E6%97%A5%E5%8D%BB%E6%88%90%E6%A3%84%E5%AD%90-%E4%BA%AE%E7%87%88%E6%BC%B2%E5%81%9C%E7%8B%A0%E9%81%AD%E5%A4%96%E8%B3%87%E5%87%BA%E8%B2%A8-%E9%99%A4%E4%BA%86%E9%B4%BB%E6%B5%B7%E9%82%84%E6%9C%89%E9%80%99%E6%AA%94-%E6%A9%9F%E5%99%A8%E4%BA%BA%E6%A6%82%E5%BF%B5%E8%82%A1-%E7%B6%B2-123000348.html",
+      "publish_time_taipei": "2025-04-10 20:30"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "V5-0176",
+    "date": "2025-04-15",
+    "headline": "盤前／川普再放話美股回穩　台股開盤這訊號很關鍵！",
+    "body": "美股週一收高，川普釋出可能豁免汽車零組件25%關稅訊號，道瓊漲312點（0.78%），那指、費半分別漲0.64%、0.31%，VIX跌6.67點。台指期夜盤漲7點。加權指數前日收19,513.09點，小跌15.68點，三大法人賣超270億元，其中外資賣超186億元，投信買超約48億元，融資減11.5億元。",
+    "source": "三立新聞網 setn.com",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-15_08:25:00.875",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E5%B7%9D%E6%99%AE%E5%86%8D%E6%94%BE%E8%A9%B1%E7%BE%8E%E8%82%A1%E5%9B%9E%E7%A9%A9-%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E9%80%99%E8%A8%8A%E8%99%9F%E5%BE%88%E9%97%9C%E9%8D%B5-225000609.html",
+      "publish_time_taipei": "2025-04-15 06:50"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0177",
+    "date": "2025-04-15",
+    "headline": "開盤／台股強勢上揚179點　台積電漲12塊",
+    "body": "美股四大指數全數收紅，道瓊漲312.08點，市場認為美中貿易利空漸鈍化；加上輝達、台積電將在美打造AI超級電腦，台股開盤漲179點至19,692.96點，台積電一度漲12元至878元。法人提醒融資籌碼凌亂，勿過度追高。",
+    "source": "三立新聞網 setn.com",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-15_10:03:19.362",
+      "url": "https://tw.news.yahoo.com/%E9%96%8B%E7%9B%A4-%E5%8F%B0%E8%82%A1%E5%BC%B7%E5%8B%A2%E4%B8%8A%E6%8F%9A179%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%BC%B212%E5%A1%8A-011000739.html",
+      "publish_time_taipei": "2025-04-15 09:10"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "V5-0046",
+    "date": "2025-03-08",
+    "headline": "Fed靜待川普政策訊號　道瓊上漲222點收紅42,801點",
+    "body": "關稅不確定性加劇，美股週五早盤波動，盤中聯準會主席鮑爾演說表示不急於降息，靜待川普政策明確訊號，各大指數隨即反彈，終場集體收紅。道瓊上漲222點或0.52%，收42,801點；標普500、那斯達克分別漲0.55%、0.7%，費半指數強彈3.16%，但週線仍收黑。",
+    "source": "民視",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-08_07:53:23.292",
+      "url": "https://tw.news.yahoo.com/fed%E9%9D%9C%E5%BE%85%E5%B7%9D%E6%99%AE%E6%94%BF%E7%AD%96%E8%A8%8A%E8%99%9F-%E9%81%93%E7%93%8A%E4%B8%8A%E6%BC%B2222%E9%BB%9E%E6%94%B6%E7%B4%8542-801%E9%BB%9E-225027744.html",
+      "publish_time_taipei": "2025-03-08 06:50"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0047",
+    "date": "2025-03-08",
+    "headline": "Fed稱美經濟良好 美股道瓊震盪收漲222點、台積電ADR上揚0.71%",
+    "body": "美國2月非農新增就業低於預估17萬人，失業率升至4.1%。美股7日盤中震盪後收漲，道瓊漲222.64點（0.52%），那斯達克漲0.7%，費城半導體指數勁揚3.16%，台積電ADR漲0.71%。Fed主席鮑爾稱經濟良好但不急降息，美股本週仍創數月來最差表現。",
+    "source": "新頭殼",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-08_10:23:14.327",
+      "url": "https://tw.news.yahoo.com/fed%E7%A8%B1%E7%BE%8E%E7%B6%93%E6%BF%9F%E8%89%AF%E5%A5%BD-%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E9%9C%87%E7%9B%AA%E6%94%B6%E6%BC%B2222%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E4%B8%8A%E6%8F%9A0-71-234326919.html",
+      "publish_time_taipei": "2025-03-08 07:43"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

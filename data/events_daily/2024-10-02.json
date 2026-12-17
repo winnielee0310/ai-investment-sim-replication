@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D118",
+    "date": "2024-10-02",
+    "headline": "憂「山陀兒」影響晶圓出貨　台積電官方「淡定回應」震驚外媒",
+    "body": "山陀兒颱風侵台，路透社等外媒關注台積電廠區受影響情況；台積電表示已啟動颱風應對程序，此次颱風不會對營運造成重大影響，外媒對其視為例行公事的態度感到驚訝。",
+    "source": "CTWANT • 1 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-10-02_16:52:19.102",
+      "url": "https://tw.news.yahoo.com/%E6%86%82-%E5%B1%B1%E9%99%80%E5%85%92-%E5%BD%B1%E9%9F%BF%E6%99%B6%E5%9C%93%E5%87%BA%E8%B2%A8-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%AE%98%E6%96%B9-%E6%B7%A1%E5%AE%9A%E5%9B%9E%E6%87%89-074341177.html",
+      "publish_time_taipei": "2024-10-02 15:43"
+    }
+  },
+  {
+    "event_id": "D117",
+    "date": "2024-10-02",
+    "headline": "颱風停班台股休市　法人：留意中東局勢和美港口大罷工變數",
+    "body": "台股2日因颱風休市；伊朗飛彈空襲以色列、美國港口罷工及製造業PMI疲弱，美股週二齊跌，那指跌1.53%，費半大跌2.86%，輝達跌3.8%，法人提醒留意中東與罷工變數。",
+    "source": "中廣新聞網 • 32 分鐘前",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-02_18:37:54.905",
+      "url": "https://tw.news.yahoo.com/%E9%A2%B1%E9%A2%A8%E5%81%9C%E7%8F%AD%E5%8F%B0%E8%82%A1%E4%BC%91%E5%B8%82-%E6%B3%95%E4%BA%BA-%E7%95%99%E6%84%8F%E4%B8%AD%E6%9D%B1%E5%B1%80%E5%8B%A2%E5%92%8C%E7%BE%8E%E6%B8%AF%E5%8F%A3%E5%A4%A7%E7%BD%B7%E5%B7%A5%E8%AE%8A%E6%95%B8-100557203.html",
+      "publish_time_taipei": "2024-10-02 18:05"
+    }
+  },
+  {
+    "event_id": "D119",
+    "date": "2024-10-02",
+    "headline": "颱風山陀兒來襲 證交所：台股3日休市",
+    "body": "受颱風山陀兒影響，全台3日繼續停班停課，證交所宣布10月3日集中交易市場全日休市，當日應屆交割款券順延辦理，台股因此連續2天休市。",
+    "source": "中央社 • 17 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-02_20:45:52.950",
+      "url": "https://tw.news.yahoo.com/%E9%A2%B1%E9%A2%A8%E5%B1%B1%E9%99%80%E5%85%92%E4%BE%86%E8%A5%B2-%E8%AD%89%E4%BA%A4%E6%89%80-%E5%8F%B0%E8%82%A13%E6%97%A5%E4%BC%91%E5%B8%82-122850684.html",
+      "publish_time_taipei": "2024-10-02 20:28"
+    }
+  }
+]

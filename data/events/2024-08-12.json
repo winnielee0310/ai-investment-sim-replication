@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "E048",
+    "date": "2024-08-12",
+    "headline": "股災元凶「日圓利差交易」迅速清理 台股一周僅下跌169點",
+    "body": "引發股災的日圓利差交易平倉潮迅速消化，台股上週僅累計下跌169點。",
+    "source": "CTWANT",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_083e171e63dd9089c628e636",
+      "url": "https://tw.news.yahoo.com/%E8%82%A1%E7%81%BD%E5%85%83%E5%87%B6-%E6%97%A5%E5%9C%93%E5%88%A9%E5%B7%AE%E4%BA%A4%E6%98%93-%E8%BF%85%E9%80%9F%E6%B8%85%E7%90%86-%E5%8F%B0%E8%82%A1-%E5%91%A8%E5%83%85%E4%B8%8B%E8%B7%8C169%E9%BB%9E-034228423.html",
+      "publish_time_taipei": "2024-08-11 11:42"
+    }
+  },
+  {
+    "event_id": "E049",
+    "date": "2024-08-12",
+    "headline": "權值股漲聲響起！加權指數終場上漲304點 台積電收940元",
+    "body": "權值股領漲，台股終場上漲304點，台積電收940元。",
+    "source": "民視",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_cb86fbdc22b724bd75ec8afa",
+      "url": "https://tw.news.yahoo.com/%E6%AC%8A%E5%80%BC%E8%82%A1%E6%BC%B2%E8%81%B2%E9%9F%BF%E8%B5%B7-%E5%8A%A0%E6%AC%8A%E6%8C%87%E6%95%B8%E7%B5%82%E5%A0%B4%E4%B8%8A%E6%BC%B2304%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%94%B6940%E5%85%83-054808592.html",
+      "publish_time_taipei": "2024-08-12 13:48"
+    }
+  },
+  {
+    "event_id": "E050",
+    "date": "2024-08-12",
+    "headline": "前十大「定期定額」ETF 00878居冠、高股息占5檔",
+    "body": "定期定額扣款人數前十大ETF中，00878居冠，高股息ETF占5檔。",
+    "source": "CTWANT",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "backfill_f5b56749bef826d5fe1ede3f",
+      "url": "https://tw.news.yahoo.com/%E5%89%8D%E5%8D%81%E5%A4%A7-%E5%AE%9A%E6%9C%9F%E5%AE%9A%E9%A1%8D-etf-00878%E5%B1%85%E5%86%A0-%E9%AB%98%E8%82%A1%E6%81%AF%E5%8D%A05%E6%AA%94-084904104.html",
+      "publish_time_taipei": "2024-08-12 16:49"
+    }
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0037",
+    "date": "2025-03-05",
+    "headline": "川普關稅戰升級！ 美股道瓊又暴跌670點 台積電ADR強勢反彈逾4％",
+    "body": "美對加墨25%、對中10%關稅生效，中加祭報復，市場憂衰退。美股4日道瓊重挫670點或1.55%，標普500跌1.22%，那斯達克跌0.35%；費城半導體指數逆勢漲0.64%，台積電ADR反彈4.06%至180美元。",
+    "source": "新頭殼",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-05_08:42:01.773",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E9%97%9C%E7%A8%85%E6%88%B0%E5%8D%87%E7%B4%9A-%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E5%8F%88%E6%9A%B4%E8%B7%8C670%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E5%BC%B7%E5%8B%A2%E5%8F%8D%E5%BD%88%E9%80%BE4-234132974.html",
+      "publish_time_taipei": "2025-03-05 07:41"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0038",
+    "date": "2025-03-05",
+    "headline": "美股大跌台積電ADR漲4% 法人：台股關注川普國會演說",
+    "body": "川普對加、墨、中輸美商品課徵新關稅，3國提出報復，市場憂心通膨與衰退，道瓊重挫670.25點或1.55%，標普500跌1.22%，那斯達克跌0.35%；費半逆勢漲0.64%，台積電ADR漲4%。台指期夜盤跌36點，台積電期貨夜盤守住千元，法人關注川普國會演說。",
+    "source": "中央社",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-05_08:39:53.212",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E5%A4%A7%E8%B7%8C%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B24-%E6%B3%95%E4%BA%BA-%E5%8F%B0%E8%82%A1%E9%97%9C%E6%B3%A8%E5%B7%9D%E6%99%AE%E5%9C%8B%E6%9C%83%E6%BC%94%E8%AA%AA-002314566.html",
+      "publish_time_taipei": "2025-03-05 08:23"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0039",
+    "date": "2025-03-05",
+    "headline": "外資連7賣台股 持續調節台積電和鴻海",
+    "body": "台股3月5日在台積電、鴻海等權值股領軍下上漲275.02點，收22871.9點，收復半年線。外資賣超140.69億元、連7賣，當日調節鴻海1178張，連6賣累計12.8萬張；投信則對鴻海連7買，呈土洋對作。",
+    "source": "中央社",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2317",
+    "source_ref": {
+      "uid": "2025-03-05_17:26:34.582",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E9%80%A37%E8%B3%A3%E5%8F%B0%E8%82%A1-%E6%8C%81%E7%BA%8C%E8%AA%BF%E7%AF%80%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%92%8C%E9%B4%BB%E6%B5%B7-084346746.html",
+      "publish_time_taipei": "2025-03-05 16:43"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

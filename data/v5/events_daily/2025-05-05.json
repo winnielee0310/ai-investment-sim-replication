@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0243",
+    "date": "2025-05-05",
+    "headline": "盤前／美股連9紅再現強勢　台股多方還有戲唱？",
+    "body": "美股週五（2日）受非農就業數據強勁及美中貿易緊張可望降溫帶動，標普500漲1.4%、連九紅創20多年最長連勝，道瓊漲564點，那指漲1.5%。台股上週五大漲552點收20,787點，外資買超387億元，台指期夜盤漲158點。",
+    "source": "三立新聞網 setn.com",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-05-05_06:42:46.623",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E7%BE%8E%E8%82%A1%E9%80%A39%E7%B4%85%E5%86%8D%E7%8F%BE%E5%BC%B7%E5%8B%A2-%E5%8F%B0%E8%82%A1%E5%A4%9A%E6%96%B9%E9%82%84%E6%9C%89%E6%88%B2%E5%94%B1-223100288.html",
+      "publish_time_taipei": "2025-05-05 06:31"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0244",
+    "date": "2025-05-05",
+    "headline": "開盤／台股溫和上攻近百點後翻黑 外資回補台積電跌5元",
+    "body": "台股5日開盤上漲97.9點至20,885.54點，隨後一度翻黑，資金湧入資產、營建、AI與520概念股。台積電ADR前夜漲3.8%，美股連9紅、道瓊與標普500創新高。市場關注美國CPI與鮑威爾談話，川普預告5月7日將宣布對中國晶片加徵關稅。",
+    "source": "三立新聞網 setn.com",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_54b3bdf2bdde3d9be7ec0c07",
+      "url": "https://tw.news.yahoo.com/%E9%96%8B%E7%9B%A4-%E5%8F%B0%E8%82%A1%E6%BA%AB%E5%92%8C%E4%B8%8A%E6%94%BB%E8%BF%91%E7%99%BE%E9%BB%9E%E5%BE%8C%E7%BF%BB%E9%BB%91-%E5%A4%96%E8%B3%87%E5%9B%9E%E8%A3%9C%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C5%E5%85%83-011400490.html",
+      "publish_time_taipei": "2025-05-05 09:14"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0245",
+    "date": "2025-05-05",
+    "headline": "熱門股：玖鼎電力、鴻海、彩富、大成、台灣虎航",
+    "body": "財訊快報5月5日熱門股報導指出，新台幣再現暴力升值，市場憂心鴻海（2317）後市獲利受影響，鴻海早盤股價紅翻黑，走跌逾3%。同則報導提及，新台幣大漲之際，內需股大成一度閃見漲停，股價大漲。",
+    "source": "財訊快報",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "2317",
+    "source_ref": {
+      "uid": "2025-05-05_12:04:36.626",
+      "url": "https://tw.news.yahoo.com/%E7%86%B1%E9%96%80%E8%82%A1-%E7%8E%96%E9%BC%8E%E9%9B%BB%E5%8A%9B-%E9%B4%BB%E6%B5%B7-%E5%BD%A9%E5%AF%8C-%E5%A4%A7%E6%88%90-032039088.html",
+      "publish_time_taipei": "2025-05-05 11:20"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

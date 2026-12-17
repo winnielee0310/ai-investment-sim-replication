@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D206",
+    "date": "2024-11-06",
+    "headline": "台股信心回流 放量收漲110點",
+    "body": "美國大選選情逐漸明朗，台股6日盤中一度大漲逾300點，終場漲110點收23217點，全日震幅達404點，成交量約3977億元；台積電漲10元收1060元。",
+    "source": "EBC東森財經新聞 • 30 分鐘前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-06_14:42:18.523",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E4%BF%A1%E5%BF%83%E5%9B%9E%E6%B5%81-%E6%94%BE%E9%87%8F%E6%94%B6%E6%BC%B2110%E9%BB%9E-061200090.html",
+      "publish_time_taipei": "2024-11-06 14:12"
+    }
+  },
+  {
+    "event_id": "D207",
+    "date": "2024-11-06",
+    "headline": "川普回鍋白宮！外資狂倒貨美債ETF 台積電也遭提款82億",
+    "body": "外資6日反手賣超台股38.96億元，大賣美債槓桿ETF近4萬張，並賣超台積電7740張，以收盤價1060元計提款約82億元；高股息ETF 00919、00878亦遭賣超。",
+    "source": "Yahoo奇摩股市 • 16 分鐘前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-11-06_16:43:04.070",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%9B%9E%E9%8D%8B%E7%99%BD%E5%AE%AE%EF%BC%81%E5%A4%96%E8%B3%87%E7%8B%82%E5%80%92%E8%B2%A8%E7%BE%8E%E5%82%B5etf-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%B9%9F%E9%81%AD%E6%8F%90%E6%AC%BE82%E5%84%84-082712071.html",
+      "publish_time_taipei": "2024-11-06 16:27"
+    }
+  },
+  {
+    "event_id": "D208",
+    "date": "2024-11-06",
+    "headline": "美股漲聲慶祝川普當選！ 道指狂飆1300點 台積電ADR逆勢跌2％",
+    "body": "共和黨候選人川普已宣布勝選，美股6日開盤主要指數同步大漲，道瓊工業指數飆漲逾1300點，費城半導體指數漲逾2%，台積電ADR則逆勢下跌逾2%。",
+    "source": "中時財經即時 • 2 小時前",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-07_01:00:46.992",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E6%BC%B2%E8%81%B2%E6%85%B6%E7%A5%9D%E5%B7%9D%E6%99%AE%E7%95%B6%E9%81%B8-%E9%81%93%E6%8C%87%E7%8B%82%E9%A3%861300%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E9%80%86%E5%8B%A2%E8%B7%8C2-144801812.html",
+      "publish_time_taipei": "2024-11-06 22:48"
+    }
+  }
+]

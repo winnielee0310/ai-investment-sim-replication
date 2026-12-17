@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D212",
+    "date": "2024-11-08",
+    "headline": "聯準會降息1碼！標普那指創新高、台積電ADR漲回200美元",
+    "body": "美國聯準會一致決議降息1碼，利率區間降至4.50%～4.75%符合預期；標普500與那指收盤再創新高，台積電ADR大漲4.12%收201.19美元，重回200美元。",
+    "source": "中時財經即時 • 2 小時前",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-08_07:59:51.972",
+      "url": "https://tw.news.yahoo.com/%E8%81%AF%E6%BA%96%E6%9C%83%E9%99%8D%E6%81%AF1%E7%A2%BC-%E6%A8%99%E6%99%AE%E9%82%A3%E6%8C%87%E5%89%B5%E6%96%B0%E9%AB%98-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B2%E5%9B%9E200%E7%BE%8E%E5%85%83-220513673.html",
+      "publish_time_taipei": "2024-11-08 06:05"
+    }
+  },
+  {
+    "event_id": "D211",
+    "date": "2024-11-08",
+    "headline": "台積電演一個人的武林！台股終場漲145點",
+    "body": "台股8日盤中一度漲逾290點，終場漲145.07點收23553.89點，本週累計漲773.81點；台積電收1090元漲25元，貢獻指數約199點，櫃買指數則小跌0.39%。",
+    "source": "今日新聞NOWnews • 1 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-08_16:20:11.630",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%BC%94-%E5%80%8B%E4%BA%BA%E7%9A%84%E6%AD%A6%E6%9E%97-%E5%8F%B0%E8%82%A1%E7%B5%82%E5%A0%B4%E6%BC%B2145%E9%BB%9E-063852100.html",
+      "publish_time_taipei": "2024-11-08 15:31"
+    }
+  },
+  {
+    "event_id": "D213",
+    "date": "2024-11-08",
+    "headline": "00878配0.55元「無縮水沒降息」…存股族用新台幣熱情支持！ 五天規模暴增百億",
+    "body": "00878第四季配息0.55元、年化配息率逾9%，吸引存股族買進，近一週規模增加133億元至3473.79億元，股價自22.88元升至23.21元，成交量居ETF前列。",
+    "source": "聯合新聞網 • 1 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2024-11-08_22:25:40.491",
+      "url": "https://tw.news.yahoo.com/00878%E9%85%8D0-55%E5%85%83-%E7%84%A1%E7%B8%AE%E6%B0%B4%E6%B2%92%E9%99%8D%E6%81%AF-%E5%AD%98%E8%82%A1%E6%97%8F%E7%94%A8%E6%96%B0%E5%8F%B0%E5%B9%A3%E7%86%B1%E6%83%85%E6%94%AF%E6%8C%81-%E4%BA%94%E5%A4%A9%E8%A6%8F%E6%A8%A1%E6%9A%B4%E5%A2%9E%E7%99%BE%E5%84%84-130943044.html",
+      "publish_time_taipei": "2024-11-08 21:09"
+    }
+  }
+]

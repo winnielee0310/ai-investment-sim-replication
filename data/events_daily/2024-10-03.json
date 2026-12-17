@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D121",
+    "date": "2024-10-03",
+    "headline": "搶救台股大兵！ 國家隊1865億活水伺機入市 無懼美股10月開門黑",
+    "body": "台股因山陀兒颱風連休2天，美股10月首日受中東局勢拖累收黑，投資人憂心復市後補跌；報導指政府基金委外代操活水達1865億元，可伺機進場護盤。",
+    "source": "中時財經即時 • 3 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-03_09:07:29.007",
+      "url": "https://tw.news.yahoo.com/%E6%90%B6%E6%95%91%E5%8F%B0%E8%82%A1%E5%A4%A7%E5%85%B5-%E5%9C%8B%E5%AE%B6%E9%9A%8A1865%E5%84%84%E6%B4%BB%E6%B0%B4%E4%BC%BA%E6%A9%9F%E5%85%A5%E5%B8%82-%E7%84%A1%E6%87%BC%E7%BE%8E%E8%82%A110%E6%9C%88%E9%96%8B%E9%96%80%E9%BB%91-223509423.html",
+      "publish_time_taipei": "2024-10-03 06:35"
+    }
+  },
+  {
+    "event_id": "D120",
+    "date": "2024-10-03",
+    "headline": "中東緊張局勢升溫　美股震盪小幅收高、台積電ADR漲2.17％",
+    "body": "中東局勢緊張，美股2日開低震盪，終場四大指數均小漲，道瓊收42196點；美國9月ADP民間就業增14.3萬人優於預期，台積電ADR漲2.17%，輝達漲1.58%。",
+    "source": "中廣新聞網 • 2 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-10-03_09:05:02.459",
+      "url": "https://tw.news.yahoo.com/%E4%B8%AD%E6%9D%B1%E7%B7%8A%E5%BC%B5%E5%B1%80%E5%8B%A2%E5%8D%87%E6%BA%AB-%E7%BE%8E%E8%82%A1%E9%9C%87%E7%9B%AA%E5%B0%8F%E5%B9%85%E6%94%B6%E9%AB%98-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B22-17-230304062.html",
+      "publish_time_taipei": "2024-10-03 07:03"
+    }
+  }
+]

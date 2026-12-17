@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0019",
+    "date": "2025-02-27",
+    "headline": "美股漲跌互見 台股開盤上漲43點",
+    "body": "川普確認對加墨關稅4月2日生效，並威脅對歐盟課25%關稅；美股漲跌互見，道瓊跌0.43%，費半漲2.09%，台積電ADR漲2.77%。台股27日開盤漲43點至23446.46點，台積電平盤1060元開出，鴻海、聯發科開低。",
+    "source": "今日新聞NOWNEWS",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_a0a4d7c7c38d90c50c62bddf",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E6%BC%B2%E8%B7%8C%E4%BA%92%E8%A6%8B-%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E4%B8%8A%E6%BC%B243%E9%BB%9E-010430933.html",
+      "publish_time_taipei": "2025-02-27 09:04"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0020",
+    "date": "2025-02-27",
+    "headline": "美股震盪收紅 資金觀望氣氛濃、台股震盪翻紅守住5日線",
+    "body": "美股週二三大指數尾盤全數翻紅，道瓊漲10.26點收44,556.34點，標普500漲0.24%創收盤新高，費半漲1.68%。市場預期聯準會可能推遲降息。川普加碼關稅制裁，台股週三觀望氣氛加劇，台積電震盪走低，加權指數一度跌逾百點後盤中翻紅，預估成交量約3700億元。",
+    "source": "行銷人",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-02-27_12:38:24.655",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E9%9C%87%E7%9B%AA%E6%94%B6%E7%B4%85-%E8%B3%87%E9%87%91%E8%A7%80%E6%9C%9B%E6%B0%A3%E6%B0%9B%E6%BF%83-%E5%8F%B0%E8%82%A1%E9%9C%87%E7%9B%AA%E7%BF%BB%E7%B4%85%E5%AE%88%E4%BD%8F5%E6%97%A5%E7%B7%9A-040148669.html",
+      "publish_time_taipei": "2025-02-27 12:01"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0021",
+    "date": "2025-02-27",
+    "headline": "MCSI生效爆量下殺！台股重挫349點 台積電收跌20元",
+    "body": "MSCI季度調整27日生效，台股開高走低，終場重挫349點或1.49%，收在最低點23053點，失守季線，成交量5229億元。台積電帶頭下跌，最後一單灌進24842張，收1040元，跌20元、跌幅1.89%。三大法人賣超599.94億元，其中外資及陸資賣超451.09億元。",
+    "source": "中廣新聞網",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_29be6620c4711e2bd7d57a6f",
+      "url": "https://tw.news.yahoo.com/mcsi%E7%94%9F%E6%95%88%E7%88%86%E9%87%8F%E4%B8%8B%E6%AE%BA-%E5%8F%B0%E8%82%A1%E9%87%8D%E6%8C%AB349%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%94%B6%E8%B7%8C20%E5%85%83-075838684.html",
+      "publish_time_taipei": "2025-02-27 15:58"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0087",
+    "date": "2025-03-19",
+    "headline": "台積電秒填息 台股連二紅…成交量連三縮",
+    "body": "台積電3月18日季配息4.5元除息，除息參考價965元，開盤以976元開出秒填息，為第18度除息當日填息，終場收971元、漲6元。外資賣超台積電3,614張，連四賣。台股終場漲153點收22,271點，成交量2,828億元連三縮。",
+    "source": "聯合新聞網",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2025-03-19_08:34:29.722",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%A7%92%E5%A1%AB%E6%81%AF-%E5%8F%B0%E8%82%A1%E9%80%A3%E4%BA%8C%E7%B4%85-%E6%88%90%E4%BA%A4%E9%87%8F%E9%80%A3%E4%B8%89%E7%B8%AE-230332370.html",
+      "publish_time_taipei": "2025-03-19 07:03"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0085",
+    "date": "2025-03-19",
+    "headline": "《美股》FOMC前夕輝達、特斯拉遭拋 費半回跌",
+    "body": "美股3月18日全面收低，道瓊跌0.62%、那斯達克跌1.71%、標普500跌1.07%，費半跌1.61%。輝達GTC發表新品仍跌3.43%，台積電ADR跌1.38%，特斯拉重挫5.34%。FOMC將公布決議，美銀調查顯示美股配置降幅史上最大。",
+    "source": "Moneydj理財網",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-19_08:34:29.493",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1-fomc%E5%89%8D%E5%A4%95%E8%BC%9D%E9%81%94-%E7%89%B9%E6%96%AF%E6%8B%89%E9%81%AD%E6%8B%8B-%E8%B2%BB%E5%8D%8A%E5%9B%9E%E8%B7%8C-230700533.html",
+      "publish_time_taipei": "2025-03-19 07:07"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0086",
+    "date": "2025-03-19",
+    "headline": "台股重挫+市場觀望 新台幣再貶破33元、續創兩個月低點",
+    "body": "新台幣兌美元3月19日收33.043元、貶4.6分，創今年1月15日以來兩個月新低，盤中最低33.056元。受Fed決策前觀望、美股大跌影響，台股下挫310.84點，三大法人賣超390.83億元，其中外資賣超341.41億元、連17賣。",
+    "source": "太報",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-19_18:25:17.978",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%87%8D%E6%8C%AB-%E5%B8%82%E5%A0%B4%E8%A7%80%E6%9C%9B-%E6%96%B0%E5%8F%B0%E5%B9%A3%E5%86%8D%E8%B2%B6%E7%A0%B433%E5%85%83-%E7%BA%8C%E5%89%B5%E5%85%A9%E5%80%8B%E6%9C%88%E4%BD%8E%E9%BB%9E-094458251.html",
+      "publish_time_taipei": "2025-03-19 17:44"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

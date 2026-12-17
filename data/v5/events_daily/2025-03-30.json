@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "V5-0120",
+    "date": "2025-03-30",
+    "headline": "關稅、通膨狙擊 道瓊狂殺715點",
+    "body": "美股3月28日重挫，道瓊跌715點或1.7%收41,583.9點，標普500跌2%，那斯達克跌2.7%。核心PCE年增2.8%高於預期，密大消費者信心跌至2022年11月來最低，科技股領跌，台積電ADR跌1.8%。川普4月2日將宣布對等關稅。",
+    "source": "工商時報",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-30_07:18:38.862",
+      "url": "https://tw.news.yahoo.com/%E9%97%9C%E7%A8%85-%E9%80%9A%E8%86%A8%E7%8B%99%E6%93%8A-%E9%81%93%E7%93%8A%E7%8B%82%E6%AE%BA715%E9%BB%9E-201000919.html",
+      "publish_time_taipei": "2025-03-30 04:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0121",
+    "date": "2025-03-30",
+    "headline": "川普對等關稅待確認美股重挫 台股清明前觀望氣氛濃",
+    "body": "川普將於4月2日實施對等關稅，結果未定前市場觀望。美股28日重挫，那斯達克跌2.70%，費城半導體跌2.95%。台股28日下跌348.87點，收21602.89點，創半年新低，3月以來重挫1450.29點。外資上週賣超777.45億元，年初迄今累計賣超6443.45億元。",
+    "source": "中央社",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_9c978634533e9d426f4f6d85",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%B0%8D%E7%AD%89%E9%97%9C%E7%A8%85%E5%BE%85%E7%A2%BA%E8%AA%8D%E7%BE%8E%E8%82%A1%E9%87%8D%E6%8C%AB-%E5%8F%B0%E8%82%A1%E6%B8%85%E6%98%8E%E5%89%8D%E8%A7%80%E6%9C%9B%E6%B0%A3%E6%B0%9B%E6%BF%83-050057753.html",
+      "publish_time_taipei": "2025-03-30 13:00"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

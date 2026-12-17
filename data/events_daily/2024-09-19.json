@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D081",
+    "date": "2024-09-19",
+    "headline": "聯準會降息2碼出乎意料激進　經濟隱憂美股下跌",
+    "body": "Fed宣布降息2碼，為四年來首度降息，並預估今年至少再降0.5個百分點；市場解讀反映經濟隱憂，道瓊回吐漲幅收跌103點，標普跌0.29%，那指跌0.31%。",
+    "source": "太報 • 44 分鐘前",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-19_05:21:28.883",
+      "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E8%81%AF%E6%BA%96%E6%9C%83%E9%99%8D%E6%81%AF2%E7%A2%BC-%E5%87%BA%E4%B9%8E%E6%84%8F%E6%96%99%E6%BF%80%E9%80%B2-180923825.html",
+      "publish_time_taipei": "2024-09-19 04:37"
+    }
+  },
+  {
+    "event_id": "D082",
+    "date": "2024-09-19",
+    "headline": "台股收盤》指數收紅大漲363點 哲哲老師：降息2碼、先殺後拉",
+    "body": "Fed降息2碼後，台股19日電子股翻紅、金控強彈，加權指數大漲363點收22042點，收復月線；三大法人合計買超353億元，外資買超271億元，台積電漲19元收960元。",
+    "source": "新頭殼 • 35 分鐘前",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-19_16:31:19.971",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E7%9B%A4-%E6%8C%87%E6%95%B8%E6%94%B6%E7%B4%85%E5%A4%A7%E6%BC%B2363%E9%BB%9E-%E5%93%B2%E5%93%B2%E8%80%81%E5%B8%AB-%E9%99%8D%E6%81%AF2%E7%A2%BC-%E5%85%88%E6%AE%BA%E5%BE%8C%E6%8B%89-075548911.html",
+      "publish_time_taipei": "2024-09-19 15:55"
+    }
+  },
+  {
+    "event_id": "D083",
+    "date": "2024-09-19",
+    "headline": "降息大禮包來了！ 道瓊狂飆500點 台積電ADR漲逾4％",
+    "body": "Fed降息2碼後，美國初領失業金人數降至4個月新低，美股19日開盤大漲，道瓊一度漲逾500點創盤中新高，那指漲近2.8%，費半與台積電ADR均大漲逾4%。",
+    "source": "中時財經即時 • 6 小時前",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-09-20_03:27:35.043",
+      "url": "https://tw.news.yahoo.com/%E9%99%8D%E6%81%AF%E5%A4%A7%E7%A6%AE%E5%8C%85%E4%BE%86%E4%BA%86-%E9%81%93%E7%93%8A%E7%8B%82%E9%A3%86500%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B2%E9%80%BE4-133824246.html",
+      "publish_time_taipei": "2024-09-19 21:38"
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D177",
+    "date": "2024-10-25",
+    "headline": "特斯拉飆21%拉抬美股　道瓊跌140點、台積電ADR跌1.46％",
+    "body": "特斯拉財報優於預期、股價大漲21.92%，推升那指漲0.76%；道瓊受IBM等財報拖累下跌140.59點收42374.36點，費半漲0.51%，台積電ADR跌1.46%。",
+    "source": "中廣新聞網 • 40 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-25_08:14:03.608",
+      "url": "https://tw.news.yahoo.com/%E7%89%B9%E6%96%AF%E6%8B%89%E9%A3%8621-%E6%8B%89%E6%8A%AC%E7%BE%8E%E8%82%A1-%E9%81%93%E7%93%8A%E8%B7%8C140%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C1-46-233355335.html",
+      "publish_time_taipei": "2024-10-25 07:33"
+    }
+  },
+  {
+    "event_id": "D175",
+    "date": "2024-10-25",
+    "headline": "星宇掛牌飆漲逾53％！　台股終場上漲155點",
+    "body": "台股25日開高震盪，終場上漲155.93點收23348.45點，成交3004.72億元；台積電漲5元收1065元，聯發科漲45元，當日掛牌的星宇航空大漲53.75%收30.75元。",
+    "source": "民視 • 30 分鐘前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-25_14:26:11.049",
+      "url": "https://tw.news.yahoo.com/%E6%98%9F%E5%AE%87%E6%8E%9B%E7%89%8C%E9%A3%86%E6%BC%B2%E9%80%BE53-%E5%8F%B0%E8%82%A1%E7%B5%82%E5%A0%B4%E4%B8%8A%E6%BC%B2155%E9%BB%9E-055612919.html",
+      "publish_time_taipei": "2024-10-25 13:56"
+    }
+  },
+  {
+    "event_id": "D176",
+    "date": "2024-10-25",
+    "headline": "大逆轉！台積電美國廠「晶片良率輾壓台灣」美媒high喊一句",
+    "body": "美媒報導台積電美國分部總裁表示，亞利桑那州鳳凰城一廠的可用晶片比例較台灣同類型廠高約4個百分點；該廠採N4製程，預計2025年初正式量產。",
+    "source": "中時財經即時 • 40 分鐘前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-10-25_16:27:52.791",
+      "url": "https://tw.news.yahoo.com/%E5%A4%A7%E9%80%86%E8%BD%89-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%BE%8E%E5%9C%8B%E5%BB%A0-%E6%99%B6%E7%89%87%E8%89%AF%E7%8E%87%E8%BC%BE%E5%A3%93%E5%8F%B0%E7%81%A3-%E7%BE%8E%E5%AA%92high%E5%96%8A-%E5%8F%A5-074723855.html",
+      "publish_time_taipei": "2024-10-25 15:47"
+    }
+  }
+]

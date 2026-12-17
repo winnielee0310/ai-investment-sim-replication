@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D037",
+    "date": "2024-09-03",
+    "headline": "台股量縮創2月以來低量 下跌142點回測月線支撐",
+    "body": "台積電尾盤下挫，重電、金融股回檔，台股跌142.89點，收最低22092.21點，回測月線約22022點；成交值2897億元，創今年2月以來單日最低量。",
+    "source": "中央社",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_e0b8ddcc41682defee98bc99",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%87%8F%E7%B8%AE%E5%89%B52%E6%9C%88%E4%BB%A5%E4%BE%86%E4%BD%8E%E9%87%8F-%E4%B8%8B%E8%B7%8C142%E9%BB%9E%E5%9B%9E%E6%B8%AC%E6%9C%88%E7%B7%9A%E6%94%AF%E6%92%90-063005626.html",
+      "publish_time_taipei": "2024-09-03 14:30"
+    }
+  },
+  {
+    "event_id": "D038",
+    "date": "2024-09-03",
+    "headline": "外資連9賣達850億！台股由紅翻黑失守五日線",
+    "body": "外資2日賣超127.9億元、已連9賣，成交量萎縮至2949億元；台股3日盤中由紅翻黑，台積電轉跌，指數失守5日線與10日線，法人預期非農數據前橫盤整理。",
+    "source": "引新聞",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_f27f7609c7d593ae30b72a06",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E9%80%A39%E8%B3%A3%E9%81%94850%E5%84%84-%E5%8F%B0%E8%82%A1%E7%94%B1%E7%B4%85%E7%BF%BB%E9%BB%91%E5%A4%B1%E5%AE%88%E4%BA%94%E6%97%A5%E7%B7%9A-063232358.html",
+      "publish_time_taipei": "2024-09-03 14:32"
+    }
+  },
+  {
+    "event_id": "D039",
+    "date": "2024-09-03",
+    "headline": "美股道瓊早盤摔400點！輝達挫5％領跌科技股",
+    "body": "美股勞動節後首個交易日開低，道瓊早盤跌逾480點，那斯達克跌2.35%，費半跌5.75%；輝達一度下跌5.88%，台積電ADR早盤一度跌5.10%。",
+    "source": "今日新聞NOWNEWS",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_4f7cd317b78667feae177fe2",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E6%97%A9%E7%9B%A4%E6%91%94400%E9%BB%9E-%E8%BC%9D%E9%81%94%E6%8C%AB5-%E9%A0%98%E8%B7%8C%E7%A7%91%E6%8A%80%E8%82%A1-145850775.html",
+      "publish_time_taipei": "2024-09-03 22:58"
+    }
+  }
+]

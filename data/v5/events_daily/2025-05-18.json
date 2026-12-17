@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0288",
+    "date": "2025-05-18",
+    "headline": "貿易戰休兵 高盛估Fed降息延至12月",
+    "body": "中美互降關稅90天、貿易戰降溫，Fed理事庫格勒稱降息必要性降低。高盛將Fed今年降息時點由7月延至12月，調降美國衰退預測，並將標普500年底目標自5,900點升至6,100點；花旗將首次降息由6月延至7月。",
+    "source": "工商時報",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-05-18_07:35:12.046",
+      "url": "https://tw.news.yahoo.com/%E8%B2%BF%E6%98%93%E6%88%B0%E4%BC%91%E5%85%B5-%E9%AB%98%E7%9B%9B%E4%BC%B0fed%E9%99%8D%E6%81%AF%E5%BB%B6%E8%87%B312%E6%9C%88-201000098.html",
+      "publish_time_taipei": "2025-05-18 04:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0289",
+    "date": "2025-05-18",
+    "headline": "貿易戰和緩 道瓊收復今年失土",
+    "body": "中美貿易戰降溫，美股一周大漲，道瓊周漲3.4%、今年報酬率由負轉正，標普漲5.3%、那指漲7.2%。川普允許沙烏地與阿聯購買AI晶片，輝達周漲逾16%、台積電ADR漲逾一成。惟穆迪調降美債評級，美財政部匯率操縱報告可能公布。",
+    "source": "工商時報",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-05-18_09:22:46.593",
+      "url": "https://tw.news.yahoo.com/%E8%B2%BF%E6%98%93%E6%88%B0%E5%92%8C%E7%B7%A9-%E9%81%93%E7%93%8A%E6%94%B6%E5%BE%A9%E4%BB%8A%E5%B9%B4%E5%A4%B1%E5%9C%9F-201000546.html",
+      "publish_time_taipei": "2025-05-18 04:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0290",
+    "date": "2025-05-18",
+    "headline": "國泰金 子公司獲利旺",
+    "body": "國泰金前四月累計稅後純益334.1億元，EPS 2.28元，國泰世華銀行、國泰產險及國泰投信累計獲利續創歷史新高。今年將配發股利3.5元，與2022年並列史上最高。16日股價收63.0元，漲5.7%，整周漲14.13%，三大法人周買超80,301張，其中外資買超71,447張。",
+    "source": "工商時報",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2882",
+    "source_ref": {
+      "uid": "2025-05-18_09:24:52.493",
+      "url": "https://tw.news.yahoo.com/%E5%9C%8B%E6%B3%B0%E9%87%91-%E5%AD%90%E5%85%AC%E5%8F%B8%E7%8D%B2%E5%88%A9%E6%97%BA-201000170.html",
+      "publish_time_taipei": "2025-05-18 04:10"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

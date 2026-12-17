@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D142",
+    "date": "2024-10-11",
+    "headline": "美CPI、就業數據不盡理想　美股收跌、台積電ADR跌0.73%",
+    "body": "美國9月CPI年增2.4%略高於預期，初領失業金人數增至25.8萬人，美股10日自高點回落，道瓊跌57.88點、費半跌0.53%，台積電ADR跌0.73%。",
+    "source": "中廣新聞網 • 26 分鐘前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-11_08:15:49.803",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8Ecpi-%E5%B0%B1%E6%A5%AD%E6%95%B8%E6%93%9A%E4%B8%8D%E7%9B%A1%E7%90%86%E6%83%B3-%E7%BE%8E%E8%82%A1%E6%94%B6%E8%B7%8C-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C0-73-234956604.html",
+      "publish_time_taipei": "2024-10-11 07:49"
+    }
+  },
+  {
+    "event_id": "D141",
+    "date": "2024-10-11",
+    "headline": "外資續買台積電逾萬張 台股下週聚焦法說會行情",
+    "body": "外資回補權值股，台股11日漲242.56點收22901.64點，本週累計上漲598.93點；外資買超219.88億元，其中台積電1萬4870張，法人指下週聚焦台積電法說會。",
+    "source": "中央社 • 1 小時前",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-11_19:39:23.262",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E7%BA%8C%E8%B2%B7%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%80%BE%E8%90%AC%E5%BC%B5-%E5%8F%B0%E8%82%A1%E4%B8%8B%E9%80%B1%E8%81%9A%E7%84%A6%E6%B3%95%E8%AA%AA%E6%9C%83%E8%A1%8C%E6%83%85-104153317.html",
+      "publish_time_taipei": "2024-10-11 18:41"
+    }
+  }
+]

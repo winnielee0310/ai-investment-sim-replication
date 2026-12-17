@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D187",
+    "date": "2024-10-29",
+    "headline": "美股超級財報週道瓊漲逾273點 川普勝算升高台積電ADR重挫逾4％",
+    "body": "美股28日道瓊漲逾273點，但台積電ADR重挫4.31%；報導指受華為透過白手套取得晶片影響，以及川普重提台灣偷走晶片生意、要求保護費並抨擊晶片法案。",
+    "source": "新頭殼 • 1 小時前",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-10-29_09:45:00.164",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E8%B6%85%E7%B4%9A%E8%B2%A1%E5%A0%B1%E9%80%B1%E9%81%93%E7%93%8A%E6%BC%B2%E9%80%BE273%E9%BB%9E-%E5%B7%9D%E6%99%AE%E5%8B%9D%E7%AE%97%E5%8D%87%E9%AB%98%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E9%87%8D%E6%8C%AB%E9%80%BE4-005042671.html",
+      "publish_time_taipei": "2024-10-29 08:50"
+    }
+  },
+  {
+    "event_id": "D186",
+    "date": "2024-10-29",
+    "headline": "外資反手調節291億元　台股跌271點、失月線",
+    "body": "台股29日受台積電走低拖累，盤中一度重挫486點，終場跌271.48點收22926.59點、跌破月線；外資由買轉賣、賣超291.69億元，台積電跌10元收1040元。",
+    "source": "今日新聞NOWnews • 16 分鐘前",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-29_15:29:04.348",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E5%8F%8D%E6%89%8B%E8%AA%BF%E7%AF%80291%E5%84%84%E5%85%83-%E5%8F%B0%E8%82%A1%E8%B7%8C271%E9%BB%9E-%E5%A4%B1%E6%9C%88%E7%B7%9A-071234078.html",
+      "publish_time_taipei": "2024-10-29 15:12"
+    }
+  }
+]

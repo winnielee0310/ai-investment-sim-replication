@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D128",
+    "date": "2024-10-06",
+    "headline": "就業熱 Fed下月降息2碼無望",
+    "body": "美國9月非農就業大增25.4萬人，失業率降至4.1%，美債殖利率週線升幅為兩年來最大，2年期升至3.929%；期貨交易員認為Fed下月再降息2碼的機率已降至近乎0%。",
+    "source": "聯合新聞網 • 14 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-06_06:44:13.157",
+      "url": "https://tw.news.yahoo.com/%E5%B0%B1%E6%A5%AD%E7%86%B1-fed%E4%B8%8B%E6%9C%88%E9%99%8D%E6%81%AF2%E7%A2%BC%E7%84%A1%E6%9C%9B-223008751.html",
+      "publish_time_taipei": "2024-10-06 06:30"
+    }
+  },
+  {
+    "event_id": "D127",
+    "date": "2024-10-06",
+    "headline": "法人：台股本週需突破短壓 市場關注台積電營收表現",
+    "body": "台股4日收22302點，守住季線；上週外資賣超719.67億元、三大法人合計賣超871.89億元。法人指本週關注9日台積電公布9月營收及新新併股東臨時會，短線恐回測半年線。",
+    "source": "中央社 • 22 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-06_11:46:02.585",
+      "url": "https://tw.news.yahoo.com/%E6%B3%95%E4%BA%BA-%E5%8F%B0%E8%82%A1%E6%9C%AC%E9%80%B1%E9%9C%80%E7%AA%81%E7%A0%B4%E7%9F%AD%E5%A3%93-%E5%B8%82%E5%A0%B4%E9%97%9C%E6%B3%A8%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%87%9F%E6%94%B6%E8%A1%A8%E7%8F%BE-032404659.html",
+      "publish_time_taipei": "2024-10-06 11:24"
+    }
+  },
+  {
+    "event_id": "D129",
+    "date": "2024-10-06",
+    "headline": "槓上小資族？「外資無情倒貨這檔高息ETF」另有3檔也列賣超清單",
+    "body": "證交所統計，上週外資賣超ETF以群益台灣精選高息00919居首，00929減碼7.8萬張、00940賣超6.3萬張居次；國泰永續高股息00878遭賣超2.8萬張，名列第九。",
+    "source": "中時財經即時 • 1 小時前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2024-10-06_14:47:14.186",
+      "url": "https://tw.news.yahoo.com/%E6%A7%93%E4%B8%8A%E5%B0%8F%E8%B3%87%E6%97%8F-%E5%A4%96%E8%B3%87%E7%84%A1%E6%83%85%E5%80%92%E8%B2%A8%E9%80%99%E6%AA%94%E9%AB%98%E6%81%AFetf-%E5%8F%A6%E6%9C%893%E6%AA%94%E4%B9%9F%E5%88%97%E8%B3%A3%E8%B6%85%E6%B8%85%E5%96%AE-052021397.html",
+      "publish_time_taipei": "2024-10-06 13:20"
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D101",
+    "date": "2024-09-26",
+    "headline": "美股道瓊指數回檔下挫293點！輝達漲2.1％連三紅 中概股又躺平",
+    "body": "市場等待美國PCE數據，美股25日震盪，道瓊創高後回落跌293點，終止連四紅，標普小跌，那指尾盤翻漲；輝達漲2.18%連三紅，台積電ADR小漲0.21%。",
+    "source": "新頭殼 • 1 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-26_08:40:01.105",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E6%8C%87%E6%95%B8%E5%9B%9E%E6%AA%94%E4%B8%8B%E6%8C%AB293%E9%BB%9E-%E8%BC%9D%E9%81%94%E6%BC%B22-1-%E9%80%A3%E4%B8%89%E7%B4%85-%E4%B8%AD%E6%A6%82%E8%82%A1%E5%8F%88%E8%BA%BA%E5%B9%B3-233730512.html",
+      "publish_time_taipei": "2024-09-26 07:37"
+    }
+  },
+  {
+    "event_id": "D102",
+    "date": "2024-09-26",
+    "headline": "三大法人昨買台積電1.2萬張　ADR連3日收漲",
+    "body": "台股25日大漲330點收22761點，台積電收1005元站上千元；外資連5日加碼台積電，25日買超9857張，三大法人合計加碼1.2萬張，台積電ADR連3日收漲。",
+    "source": "今日新聞NOWnews • 24 分鐘前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-09-26_08:37:25.882",
+      "url": "https://tw.news.yahoo.com/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E6%98%A8%E8%B2%B7%E5%8F%B0%E7%A9%8D%E9%9B%BB1-2%E8%90%AC%E5%BC%B5-adr%E9%80%A33%E6%97%A5%E6%94%B6%E6%BC%B2-001254029.html",
+      "publish_time_taipei": "2024-09-26 08:12"
+    }
+  },
+  {
+    "event_id": "D103",
+    "date": "2024-09-26",
+    "headline": "台積電領軍！台股收盤漲97點收22858點　叩關兩萬三只差臨門一腳",
+    "body": "台股26日開高，盤中最高至22961點創2個月新高，終場漲97點收22858點，距23000點僅一步之遙；台積電漲10元收1015元，市值達26.32兆元，台股15千金再現。",
+    "source": "太報 • 1 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-26_14:50:29.190",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%A0%98%E8%BB%8D-%E5%8F%B0%E8%82%A1%E6%94%B6%E7%9B%A4%E6%BC%B297%E9%BB%9E%E6%94%B622858%E9%BB%9E-%E5%8F%A9%E9%97%9C%E5%85%A9%E8%90%AC%E4%B8%89%E5%8F%AA%E5%B7%AE%E8%87%A8%E9%96%80-%E8%85%B3-060423988.html",
+      "publish_time_taipei": "2024-09-26 14:04"
+    }
+  }
+]

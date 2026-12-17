@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "E084",
+    "date": "2024-08-28",
+    "headline": "台股終場上漲185點 台積電收在最高價964元",
+    "body": "台股開高走低後V轉，終場上漲185點收22370點，台積電收在最高價964元。",
+    "source": "今日新聞NOWNEWS",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_cd15542afe7dd63fd2c539c0",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%B5%82%E5%A0%B4%E4%B8%8A%E6%BC%B2185%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%94%B6%E5%9C%A8%E6%9C%80%E9%AB%98%E5%83%B9964%E5%85%83-060510017.html",
+      "publish_time_taipei": "2024-08-28 15:25"
+    }
+  },
+  {
+    "event_id": "E085",
+    "date": "2024-08-28",
+    "headline": "台積電宣布買下群創5.5代廠，FOPLP竄出頭？一文解析IC封裝市場：CoWoS穩居主流，13檔概念股一次看",
+    "body": "台積電宣布買下群創5.5代面板廠，市場關注先進封裝（FOPLP）布局。",
+    "source": "今周刊",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_58473d6b2e2c6293281f9ffb",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%AE%A3%E5%B8%83%E8%B2%B7%E4%B8%8B%E7%BE%A4%E5%89%B55-5%E4%BB%A3%E5%BB%A0-foplp%E7%AB%84%E5%87%BA%E9%A0%AD-%E6%96%87%E8%A7%A3%E6%9E%90ic%E5%B0%81%E8%A3%9D%E5%B8%82%E5%A0%B4-cowos%E7%A9%A9%E5%B1%85%E4%B8%BB%E6%B5%81-033841827.html",
+      "publish_time_taipei": "2024-08-28 11:38"
+    }
+  },
+  {
+    "event_id": "E086",
+    "date": "2024-08-28",
+    "headline": "ETF穩定配息規模新高 7檔闖進千億元俱樂部",
+    "body": "穩定配息型ETF規模創新高，已有7檔ETF規模突破千億元。",
+    "source": "卡優新聞網",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "0050",
+    "source_ref": {
+      "uid": "backfill_c0a0a5928ab0e94a2ab38a6b",
+      "url": "https://tw.news.yahoo.com/etf%E7%A9%A9%E5%AE%9A%E9%85%8D%E6%81%AF%E8%A6%8F%E6%A8%A1%E6%96%B0%E9%AB%98-7%E6%AA%94%E9%97%96%E9%80%B2%E5%8D%83%E5%84%84%E5%85%83%E4%BF%B1%E6%A8%82%E9%83%A8-205914847.html",
+      "publish_time_taipei": "2024-08-28 04:59"
+    }
+  }
+]

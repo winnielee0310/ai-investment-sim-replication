@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D140",
+    "date": "2024-10-10",
+    "headline": "護國神山市值占台股比重36.577％ 刷新高",
+    "body": "台積電9日收1020元、連三日守穩千元，占台股總市值比重升至36.577%創新高；法人認為AI產業才剛起飛，2025年占比有機會衝上四成。",
+    "source": "工商時報 • 3 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-10-10_07:22:22.778",
+      "url": "https://tw.news.yahoo.com/%E8%AD%B7%E5%9C%8B%E7%A5%9E%E5%B1%B1%E5%B8%82%E5%80%BC%E5%8D%A0%E5%8F%B0%E8%82%A1%E6%AF%94%E9%87%8D36-577-%E5%88%B7%E6%96%B0%E9%AB%98-201000413.html",
+      "publish_time_taipei": "2024-10-10 04:10"
+    }
+  },
+  {
+    "event_id": "D138",
+    "date": "2024-10-10",
+    "headline": "Fed會議紀要增降息期望！道瓊飆431點創新高 台積電ADR漲0.59％",
+    "body": "聯準會9月會議紀要顯示絕大多數與會者贊成降息2碼，美股9日上漲，道瓊漲431.63點收42512點，與標普500雙創收盤新高，台積電ADR漲0.59%。",
+    "source": "新頭殼 • 1 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-10_11:34:00.381",
+      "url": "https://tw.news.yahoo.com/fed%E6%9C%83%E8%AD%B0%E7%B4%80%E8%A6%81%E5%A2%9E%E9%99%8D%E6%81%AF%E6%9C%9F%E6%9C%9B-%E9%81%93%E7%93%8A%E9%A3%86431%E9%BB%9E%E5%89%B5%E6%96%B0%E9%AB%98-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B20-59-023358876.html",
+      "publish_time_taipei": "2024-10-10 10:33"
+    }
+  },
+  {
+    "event_id": "D139",
+    "date": "2024-10-10",
+    "headline": "美國9月CPI年增2.4％ 高於市場預期",
+    "body": "美國9月CPI年增2.4%，為2021年2月以來最低，但高於市場預期的2.3%；核心CPI年增3.3%亦高於預期，通膨仍高於聯準會2%目標。",
+    "source": "中時財經即時 • 1 小時前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-10_21:40:44.551",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%9C%8B9%E6%9C%88cpi%E5%B9%B4%E5%A2%9E2-4-%E9%AB%98%E6%96%BC%E5%B8%82%E5%A0%B4%E9%A0%90%E6%9C%9F-124910604.html",
+      "publish_time_taipei": "2024-10-10 20:49"
+    }
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D017",
+    "date": "2024-08-10",
+    "headline": "美股收紅！道瓊小漲0.13% 台積電ADR續漲逾1.5%、輝達跌0.21％",
+    "body": "美股9日收紅，道瓊漲51.05點收39497.54點，那斯達克漲0.51%，台積電ADR漲1.56%，輝達跌0.21%；道瓊週線跌0.6%，市場等待下週CPI數據。",
+    "source": "Newtalk新聞",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_86af354b6ee4a64689169904",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E6%94%B6%E7%B4%85-%E9%81%93%E7%93%8A%E6%94%B6%E6%BC%B20-13-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E7%BA%8C%E6%BC%B2%E9%80%BE1-5-024434229.html",
+      "publish_time_taipei": "2024-08-10 13:52"
+    }
+  },
+  {
+    "event_id": "D018",
+    "date": "2024-08-10",
+    "headline": "新台幣單週狂漲3.77角 專家：止貶訊號浮現",
+    "body": "新台幣本週僅1日小貶，單週升值3.77角，創今年最大單週漲幅；台新銀行陳有忠認為止貶訊號已浮現，但後續關鍵在外資對台股的動向。",
+    "source": "中央社",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_1ff44cd5a648fb0252d8495c",
+      "url": "https://tw.news.yahoo.com/%E6%96%B0%E5%8F%B0%E5%B9%A3%E5%96%AE%E9%80%B1%E7%8B%82%E6%BC%B23-77%E8%A7%92-%E5%B0%88%E5%AE%B6-%E6%AD%A2%E8%B2%B6%E8%A8%8A%E8%99%9F%E6%B5%AE%E7%8F%BE-065152789.html",
+      "publish_time_taipei": "2024-08-10 14:51"
+    }
+  }
+]

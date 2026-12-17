@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0043",
+    "date": "2025-03-07",
+    "headline": "關稅反覆美股不穩 台股遭外資連8賣台積電陷千元保衛戰",
+    "body": "美國關稅政策消息反覆，美股6日收黑，費城半導體指數大跌4.53%。台股6日跌156.47點，收22715.43點，失守半年線；外資賣超261.22億元，連八賣。7日開低後一度跌逾百點，台積電10點左右跌5元至1000元。",
+    "source": "CTWANT",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_f272a9fd87d37a2803b4dbd8",
+      "url": "https://tw.news.yahoo.com/%E9%97%9C%E7%A8%85%E5%8F%8D%E8%A6%86%E7%BE%8E%E8%82%A1%E4%B8%8D%E7%A9%A9-%E5%8F%B0%E8%82%A1%E9%81%AD%E5%A4%96%E8%B3%87%E9%80%A38%E8%B3%A3%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%99%B7%E5%8D%83%E5%85%83%E4%BF%9D%E8%A1%9B%E6%88%B0-022040575.html",
+      "publish_time_taipei": "2025-03-07 10:20"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0045",
+    "date": "2025-03-07",
+    "headline": "外資再賣295億》連9日減碼台積電逾12萬張 陸行之：台積電千元大關成為市場指標",
+    "body": "台積電7日收1005元平盤，成交量4.07萬張，市值守住26兆元；前一日ADR大跌4.57%。外資當日賣超台積電8197張，自2月24日起連9日累計賣超12萬4548張。台積電宣布對美再投資至少1000億美元，陸行之稱千元關卡為市場指標。",
+    "source": "信傳媒",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_40de75b96b50e23bf9156f1a",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E5%86%8D%E8%B3%A3295%E5%84%84-%E9%80%A39%E6%97%A5%E6%B8%9B%E7%A2%BC%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%80%BE12%E8%90%AC%E5%BC%B5-%E9%99%B8%E8%A1%8C%E4%B9%8B-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8D%83%E5%85%83%E5%A4%A7%E9%97%9C%E6%88%90%E7%82%BA%E5%B8%82%E5%A0%B4%E6%8C%87%E6%A8%99-092720990.html",
+      "publish_time_taipei": "2025-03-07 17:27"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0044",
+    "date": "2025-03-07",
+    "headline": "美非農低預期、失業率上升 台指期夜盤波動擴大",
+    "body": "台股3月7日震盪收黑，終場跌破半年線，美國關稅籠罩下觀望賣壓持續。美國2月非農新增15.1萬人，低於預期的15.9萬人，失業率升至4.1%，創去年11月以來新高。台指期夜盤數據公布瞬間跌至22,340點後拉升，暫報22,462點，跌61點。",
+    "source": "中時財經即時",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-08_00:45:43.155",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E9%9D%9E%E8%BE%B2%E4%BD%8E%E9%A0%90%E6%9C%9F-%E5%A4%B1%E6%A5%AD%E7%8E%87%E4%B8%8A%E5%8D%87-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E6%B3%A2%E5%8B%95%E6%93%B4%E5%A4%A7-143430411.html",
+      "publish_time_taipei": "2025-03-07 22:34"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

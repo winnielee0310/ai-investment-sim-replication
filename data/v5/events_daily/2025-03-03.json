@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "V5-0031",
+    "date": "2025-03-03",
+    "headline": "台股崩跌開盤重挫4百點　摜破半年線！台積電閃崩40元",
+    "body": "台股3日開盤崩跌，加權指數一度重挫逾400點、最低22615點，跌幅逾1.7%，跌破半年線。台積電早盤跌40元至1000元，市值蒸發逾1兆元。上週五美股四大指數重挫，台股上週三大法人合計賣超逾1500億元。",
+    "source": "三立新聞網 setn.com",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-03_10:51:36.974",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B4%A9%E8%B7%8C%E9%96%8B%E7%9B%A4%E9%87%8D%E6%8C%AB4%E7%99%BE%E9%BB%9E-%E6%91%9C%E7%A0%B4%E5%8D%8A%E5%B9%B4%E7%B7%9A-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%96%83%E5%B4%A940%E5%85%83-013100001.html",
+      "publish_time_taipei": "2025-03-03 09:31"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0032",
+    "date": "2025-03-03",
+    "headline": "靜待本周川普國會演說 台指期夜盤續回檔",
+    "body": "美國總統川普4日將於國會聯席會議演說，攸關關稅政策是否升級，6日褐皮書、7日2月非農數據亦受關注。台指期夜盤續跌44點報22,680點，台積電夜盤跌5元報1,015元；美股四大指數期貨走揚。永豐期貨指台股已跌破半年線。",
+    "source": "中時財經即時",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-03_22:57:40.240",
+      "url": "https://tw.news.yahoo.com/%E9%9D%9C%E5%BE%85%E6%9C%AC%E5%91%A8%E5%B7%9D%E6%99%AE%E5%9C%8B%E6%9C%83%E6%BC%94%E8%AA%AA-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E7%BA%8C%E5%9B%9E%E6%AA%94-135733498.html",
+      "publish_time_taipei": "2025-03-03 21:57"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

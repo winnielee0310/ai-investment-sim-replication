@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D218",
+    "date": "2024-11-10",
+    "headline": "美國大選落幕 法人：台股回歸基本面、旺季行情可期",
+    "body": "美國大選落幕，台股上週漲773.81點；外資上週買超110.17億元，投信連23週站在買方、買超179.67億元。法人認為市場將回歸基本面，第4季旺季行情可期。",
+    "source": "中央社 • 2 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-10_12:13:54.553",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%9C%8B%E5%A4%A7%E9%81%B8%E8%90%BD%E5%B9%95-%E6%B3%95%E4%BA%BA-%E5%8F%B0%E8%82%A1%E5%9B%9E%E6%AD%B8%E5%9F%BA%E6%9C%AC%E9%9D%A2-%E6%97%BA%E5%AD%A3%E8%A1%8C%E6%83%85%E5%8F%AF%E6%9C%9F-023033323.html",
+      "publish_time_taipei": "2024-11-10 10:30"
+    }
+  },
+  {
+    "event_id": "D217",
+    "date": "2024-11-10",
+    "headline": "美國商務部「通知」台積電！11日起暫停供應中國AI專用先進晶片",
+    "body": "路透報導，美國商務部以正式函件通知台積電，自11日起停止向中國客戶供應7奈米或更先進的AI加速器及GPU晶片；台積電表示一向遵守出口管制等法規。",
+    "source": "新頭殼 • 19 分鐘前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-11-10_15:40:00.836",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%9C%8B%E5%95%86%E5%8B%99%E9%83%A8-%E9%80%9A%E7%9F%A5-%E5%8F%B0%E7%A9%8D%E9%9B%BB-11%E6%97%A5%E8%B5%B7%E6%9A%AB%E5%81%9C%E4%BE%9B%E6%87%89%E4%B8%AD%E5%9C%8Bai%E5%B0%88%E7%94%A8%E5%85%88%E9%80%B2%E6%99%B6%E7%89%87-072113700.html",
+      "publish_time_taipei": "2024-11-10 15:21"
+    }
+  }
+]

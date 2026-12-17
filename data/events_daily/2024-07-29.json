@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "E019",
+    "date": "2024-07-29",
+    "headline": "台積電獨撐收漲20元 創意殺跌停衝擊千金股 台股開高走低 終場小漲45點 失守季線",
+    "body": "台股開高走低，終場僅小漲45點，再度失守季線；台積電收漲20元至944元。",
+    "source": "太報",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_3f3d1594b41378910253aee5",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%8D%A8%E6%92%90%E6%94%B6%E6%BC%B220%E5%85%83-%E5%89%B5%E6%84%8F%E6%AE%BA%E8%B7%8C%E5%81%9C%E8%A1%9D%E6%93%8A%E5%8D%83%E9%87%91%E8%82%A1-%E5%8F%B0%E8%82%A1%E9%96%8B%E9%AB%98%E8%B5%B0%E4%BD%8E-%E7%B5%82%E5%A0%B4%E5%B0%8F%E6%BC%B245%E9%BB%9E-%E5%A4%B1%E5%AE%88%E5%AD%A3%E7%B7%9A-062922129.html",
+      "publish_time_taipei": "2024-07-29 14:29"
+    }
+  },
+  {
+    "event_id": "E020",
+    "date": "2024-07-29",
+    "headline": "還沒降息，川普先端「關稅10%」政策殺市場！ 美股專家：恐重新點燃通膨問題",
+    "body": "川普提出全面課徵10%關稅的政策構想，專家憂恐重新點燃通膨。",
+    "source": "今周刊",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_4df592c09b2fba5a5602d837",
+      "url": "https://tw.news.yahoo.com/%E9%82%84%E6%B2%92%E9%99%8D%E6%81%AF-%E5%B7%9D%E6%99%AE%E5%85%88%E7%AB%AF-%E9%97%9C%E7%A8%8510-%E6%94%BF%E7%AD%96%E6%AE%BA%E5%B8%82%E5%A0%B4-%E7%BE%8E%E8%82%A1%E5%B0%88%E5%AE%B6-100710203.html",
+      "publish_time_taipei": "2024-07-29 18:07"
+    }
+  }
+]

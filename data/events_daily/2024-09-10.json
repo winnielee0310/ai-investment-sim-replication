@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D058",
+    "date": "2024-09-10",
+    "headline": "美股4大指數全收高 道瓊反彈近500點、台積電ADR漲3.8%",
+    "body": "美股週一止住連4日跌勢，道瓊漲484點收40829點，那指、標普皆漲1.16%，費半漲2.15%；輝達漲3.54%、台積電ADR漲3.8%，市場等待本週通膨數據與Fed決策。",
+    "source": "中廣新聞網",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_a961fe8fbb4ebc1ac2dda37a",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A14%E5%A4%A7%E6%8C%87%E6%95%B8%E5%85%A8%E6%94%B6%E9%AB%98-%E9%81%93%E7%93%8A%E5%8F%8D%E5%BD%88%E8%BF%91500%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B23-8-234756557.html",
+      "publish_time_taipei": "2024-09-10 07:47"
+    }
+  },
+  {
+    "event_id": "D060",
+    "date": "2024-09-10",
+    "headline": "蘋果新機效應失靈 法人：AI題材熄火 台股提防拉回",
+    "body": "蘋果iPhone 16發表後台股開高走低，群益投顧范振鴻指美國投資圈形成「AI投資暫時難以變現」共識，輝達自高點回檔逾2成，以科技股為主的台股須提防跟著拉回。",
+    "source": "中央社",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_a3a06fa24a07903af369750b",
+      "url": "https://tw.news.yahoo.com/%E8%98%8B%E6%9E%9C%E6%96%B0%E6%A9%9F%E6%95%88%E6%87%89%E5%A4%B1%E9%9D%88-%E6%B3%95%E4%BA%BA-ai%E9%A1%8C%E6%9D%90%E7%86%84%E7%81%AB-%E5%8F%B0%E8%82%A1%E6%8F%90%E9%98%B2%E6%8B%89%E5%9B%9E-074642842.html",
+      "publish_time_taipei": "2024-09-10 15:46"
+    }
+  },
+  {
+    "event_id": "D059",
+    "date": "2024-09-10",
+    "headline": "台股震盪下跌80.36點 外資賣超270億元大砍ETF",
+    "body": "台股10日開高走低，終場跌80.36點收21064點，成交值3287億元；外資賣超270億元，賣超前十名多為ETF，其中國泰永續高股息00878遭賣超1.2萬張居第7。",
+    "source": "中央社",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_15d7d72ec30740065ae4597c",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%9C%87%E7%9B%AA%E4%B8%8B%E8%B7%8C80-36%E9%BB%9E-%E5%A4%96%E8%B3%87%E8%B3%A3%E8%B6%85270%E5%84%84%E5%85%83%E5%A4%A7%E7%A0%8Detf-091446389.html",
+      "publish_time_taipei": "2024-09-10 17:14"
+    }
+  }
+]

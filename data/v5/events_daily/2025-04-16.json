@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "V5-0178",
+    "date": "2025-04-16",
+    "headline": "投顧：關稅不確定性未除 台積電法說牽動台股走勢",
+    "body": "美股15日多數收低，道瓊跌155.83點至40368.96點，費半漲0.47%。台股15日反彈344.58點收19857.67點，成交值縮至2959.36億元，三大法人合計賣超48.25億元。投顧指關稅談判不確定性未除，台積電17日法說及美國半導體關稅政策將牽動大盤。",
+    "source": "中央社",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_96955ffdfbf83a9e246613d6",
+      "url": "https://tw.news.yahoo.com/%E6%8A%95%E9%A1%A7-%E9%97%9C%E7%A8%85%E4%B8%8D%E7%A2%BA%E5%AE%9A%E6%80%A7%E6%9C%AA%E9%99%A4-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%B3%95%E8%AA%AA%E7%89%BD%E5%8B%95%E5%8F%B0%E8%82%A1%E8%B5%B0%E5%8B%A2-001825162.html",
+      "publish_time_taipei": "2025-04-16 08:18"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0179",
+    "date": "2025-04-16",
+    "headline": "川普對中又喊出245%關稅！美股四大指數大跳水...道瓊挫270點　輝達跌5.69%、台積電跌ADR3.99%",
+    "body": "美國15日宣布對中國進口商品加徵最高達245%關稅。美股16日開盤21分鐘四大指數皆跌，道瓊跌270.36點或0.67%、標普500跌1.26%、那斯達克跌2.09%、費城半導體指數跌3.81%；輝達跌5.69%、台積電ADR跌3.99%。",
+    "source": "FTNN新聞網",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-16_23:58:44.887",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%B0%8D%E4%B8%AD%E5%8F%88%E5%96%8A%E5%87%BA245-%E9%97%9C%E7%A8%85-%E7%BE%8E%E8%82%A1%E5%9B%9B%E5%A4%A7%E6%8C%87%E6%95%B8%E5%A4%A7%E8%B7%B3%E6%B0%B4-%E9%81%93%E7%93%8A%E6%8C%AB270%E9%BB%9E-%E8%BC%9D%E9%81%94%E8%B7%8C5-140300677.html",
+      "publish_time_taipei": "2025-04-16 22:03"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D090",
+    "date": "2024-09-22",
+    "headline": "美降息後經濟軟著陸？摩通CEO抱持懷疑",
+    "body": "摩根大通執行長戴蒙表示，儘管Fed四年多來首度降息，他對美國經濟能否軟著陸比他人更抱持懷疑，並認為通膨問題不會輕易消失，降息1碼或2碼影響都有限。",
+    "source": "中時財經即時 • 8 小時前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-23_05:44:12.725",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E9%99%8D%E6%81%AF%E5%BE%8C%E7%B6%93%E6%BF%9F%E8%BB%9F%E8%91%97%E9%99%B8-%E6%91%A9%E9%80%9Aceo%E6%8A%B1%E6%8C%81%E6%87%B7%E7%96%91-134815310.html",
+      "publish_time_taipei": "2024-09-22 21:48"
+    }
+  },
+  {
+    "event_id": "D089",
+    "date": "2024-09-22",
+    "headline": "整週份的西瓜！三大法人上週爆買破30萬張「這檔」　台積電也進貨上萬張",
+    "body": "台股上週漲399.77點收22159點，三大法人合計買超313億元，其中外資買超329億元、投信買超132億元、自營商賣超148億元；個股以新光金獲買超31萬張居冠。",
+    "source": "FTNN新聞網 • 8 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-23_05:44:12.556",
+      "url": "https://tw.news.yahoo.com/%E6%95%B4%E9%80%B1%E4%BB%BD%E7%9A%84%E8%A5%BF%E7%93%9C-%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E4%B8%8A%E9%80%B1%E7%88%86%E8%B2%B7%E7%A0%B430%E8%90%AC%E5%BC%B5-%E9%80%99%E6%AA%94-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%B9%9F%E9%80%B2%E8%B2%A8%E4%B8%8A%E8%90%AC%E5%BC%B5-135000503.html",
+      "publish_time_taipei": "2024-09-22 21:50"
+    }
+  },
+  {
+    "event_id": "D091",
+    "date": "2024-09-22",
+    "headline": "本週操盤筆記：已開發經濟體PMI、聯準會官員談話、美國PCE數據",
+    "body": "本週市場焦點包括美國8月核心PCE通膨數據、鮑爾談話、各國PMI初值與美國第二季GDP，企業方面則以美光財報最受關注；7月核心PCE為2.6%，仍高於2%目標。",
+    "source": "鉅亨網 • 8 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-23_05:44:12.537",
+      "url": "https://tw.news.yahoo.com/%E6%9C%AC%E9%80%B1%E6%93%8D%E7%9B%A4%E7%AD%86%E8%A8%98-%E5%B7%B2%E9%96%8B%E7%99%BC%E7%B6%93%E6%BF%9F%E9%AB%94pmi-%E8%81%AF%E6%BA%96%E6%9C%83%E5%AE%98%E5%93%A1%E8%AB%87%E8%A9%B1-%E7%BE%8E%E5%9C%8Bpce%E6%95%B8%E6%93%9A-135002324.html",
+      "publish_time_taipei": "2024-09-22 21:50"
+    }
+  }
+]

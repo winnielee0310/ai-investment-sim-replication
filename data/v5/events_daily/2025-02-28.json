@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0022",
+    "date": "2025-02-28",
+    "headline": "〈美股盤後〉川普關稅威脅再起 輝達暴跌超8% 費半血崩逾6%",
+    "body": "川普表示對墨西哥、加拿大關稅將於3月4日生效，同日對中國加徵10%關稅；美國去年第四季GDP季增年率放緩至2.3%，初領失業金升至24.2萬人。美股27日收黑，那斯達克跌2.78%，費半暴跌6.09%，輝達重挫8.48%，台積電ADR跌6.95%。",
+    "source": "鉅亨網",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-02-28_07:18:11.502",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%BE%8C-%E5%B7%9D%E6%99%AE%E9%97%9C%E7%A8%85%E5%A8%81%E8%84%85%E5%86%8D%E8%B5%B7-%E8%BC%9D%E9%81%94%E6%9A%B4%E8%B7%8C%E8%B6%858-%E8%B2%BB%E5%8D%8A%E8%A1%80%E5%B4%A9%E9%80%BE6-215212503.html",
+      "publish_time_taipei": "2025-02-28 05:52"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0024",
+    "date": "2025-02-28",
+    "headline": "「這檔」奪債券ETF人氣王！八大公股買破萬張　再進貨上千張00878、0056",
+    "body": "台股2月27日加權指數下跌349.37點，收23053.18點，跌幅1.49%。據證交所籌碼資料，八大官股銀行當日買超ETF第一名為群益優選非投等債（00953B）1萬1441張，國泰永續高股息（00878）買超7789張居第二，元大高股息（0056）買超4527張居第三。",
+    "source": "FTNN新聞網",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2025-02-28_09:41:28.984",
+      "url": "https://tw.news.yahoo.com/%E9%80%99%E6%AA%94-%E5%A5%AA%E5%82%B5%E5%88%B8etf%E4%BA%BA%E6%B0%A3%E7%8E%8B-%E5%85%AB%E5%A4%A7%E5%85%AC%E8%82%A1%E8%B2%B7%E7%A0%B4%E8%90%AC%E5%BC%B5-%E5%86%8D%E9%80%B2%E8%B2%A8%E4%B8%8A%E5%8D%83%E5%BC%B500878-0056-231500611.html",
+      "publish_time_taipei": "2025-02-28 07:15"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0023",
+    "date": "2025-02-28",
+    "headline": "川普關稅砍美股！輝達重挫8.5%創最差單日表現　股民哀號：台股下周等著開殺",
+    "body": "川普宣布對加拿大、墨西哥的新增關稅將如期於3月4日生效，同日對中國再加徵10%關稅。27日美股全面收跌，那斯達克跌2.78%，費城半導體指數重挫6.09%，輝達收跌8.5%，創1月DeepSeek事件以來最差單日表現。",
+    "source": "FTNN新聞網",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-02-28_09:36:32.786",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E9%97%9C%E7%A8%85%E7%A0%8D%E7%BE%8E%E8%82%A1-%E8%BC%9D%E9%81%94%E9%87%8D%E6%8C%AB8-5-%E5%89%B5%E6%9C%80%E5%B7%AE%E5%96%AE%E6%97%A5%E8%A1%A8%E7%8F%BE-%E8%82%A1%E6%B0%91%E5%93%80%E8%99%9F-003000703.html",
+      "publish_time_taipei": "2025-02-28 08:30"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

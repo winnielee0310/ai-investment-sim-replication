@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "V5-0077",
+    "date": "2025-03-16",
+    "headline": "美股「驚貓反彈」 聚焦輝達GTC大會與Fed決策",
+    "body": "標普500陷入技術性修正後，上周五大漲2.1%，那斯達克漲2.6%，均為去年大選隔日來最大單日漲幅；費城半導體漲3.3%，台積電ADR漲1.5%，周線仍跌。主因政府停擺疑慮降溫。分析師對是否觸底看法分歧，本周聚焦輝達GTC大會與Fed決策。",
+    "source": "聯合新聞網",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-16_07:32:16.306",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1-%E9%A9%9A%E8%B2%93%E5%8F%8D%E5%BD%88-%E8%81%9A%E7%84%A6%E8%BC%9D%E9%81%94gtc%E5%A4%A7%E6%9C%83%E8%88%87fed%E6%B1%BA%E7%AD%96-222013568.html",
+      "publish_time_taipei": "2025-03-16 06:20"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0078",
+    "date": "2025-03-16",
+    "headline": "台股跌落年線 法人：聚焦輝達GTC大會盼AI族群止穩",
+    "body": "台股14日收21968.05點，微漲6.37點，但已連2天位於年線之下，上週下跌608.02點，3月以來累計回檔逾千點。外資上週賣超1260.51億元，連3週單週賣超逾千億元；三大法人合計賣超1495.88億元。法人關注3月17日至21日輝達GTC大會。",
+    "source": "中央社",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-16_11:56:14.009",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%B7%8C%E8%90%BD%E5%B9%B4%E7%B7%9A-%E6%B3%95%E4%BA%BA-%E8%81%9A%E7%84%A6%E8%BC%9D%E9%81%94gtc%E5%A4%A7%E6%9C%83%E7%9B%BCai%E6%97%8F%E7%BE%A4%E6%AD%A2%E7%A9%A9-021311090.html",
+      "publish_time_taipei": "2025-03-16 10:13"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

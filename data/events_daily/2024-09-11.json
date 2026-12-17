@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D062",
+    "date": "2024-09-11",
+    "headline": "表）00878、00881股利今入袋 171萬股民領錢！ 兩檔ETF大比較",
+    "body": "國泰永續高股息00878與國泰台灣5G+ 00881於11日發放股利，集保統計00878受益人已逾142萬人、00881約28.9萬人，合計約171萬股民入帳。",
+    "source": "Newtalk新聞",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "backfill_376e69caf3a648f796f0fc55",
+      "url": "https://tw.news.yahoo.com/00878-00881%E8%82%A1%E5%88%A9%E4%BB%8A%E5%85%A5%E8%A2%8B-171%E8%90%AC%E8%82%A1%E6%B0%91%E9%A0%98%E9%8C%A2-%E5%85%A9%E6%AA%94%E5%9C%8B%E6%B3%B0etf%E5%A4%A7%E6%AF%94%E8%BC%83-021740578.html",
+      "publish_time_taipei": "2024-09-11 11:21"
+    }
+  },
+  {
+    "event_id": "D061",
+    "date": "2024-09-11",
+    "headline": "市場觀望美大選辯論後續 台股量縮震盪創今年次低量",
+    "body": "市場觀望美國總統大選辯論，台股11日量縮震盪，終場跌33點收21031點，成交值僅2348億元創今年次低量；台積電跌3元收901元，守住900元關卡。",
+    "source": "中央社",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_9f9ba80e16a611968479cf53",
+      "url": "https://tw.news.yahoo.com/%E5%B8%82%E5%A0%B4%E8%A7%80%E6%9C%9B%E7%BE%8E%E5%A4%A7%E9%81%B8%E8%BE%AF%E8%AB%96%E5%BE%8C%E7%BA%8C-%E5%8F%B0%E8%82%A1%E9%87%8F%E7%B8%AE%E9%9C%87%E7%9B%AA%E5%89%B5%E4%BB%8A%E5%B9%B4%E6%AC%A1%E4%BD%8E%E9%87%8F-062629132.html",
+      "publish_time_taipei": "2024-09-11 14:26"
+    }
+  },
+  {
+    "event_id": "D063",
+    "date": "2024-09-11",
+    "headline": "台股指數明天蒸發34.15點 台積電除息就佔32.67點！",
+    "body": "台積電等6家上市公司12日除權息，預估台股加權指數將蒸發34.15點；其中台積電除息使發行市值減少約1037億元，單檔即影響指數約32.67點。",
+    "source": "品觀點",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_61dc5b76e20da1f19e55405d",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%8C%87%E6%95%B8%E6%98%8E%E5%A4%A9%E8%92%B8%E7%99%BC34-15%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%99%A4%E6%81%AF%E5%B0%B1%E4%BD%9432-67%E9%BB%9E-101006183.html",
+      "publish_time_taipei": "2024-09-11 18:10"
+    }
+  }
+]

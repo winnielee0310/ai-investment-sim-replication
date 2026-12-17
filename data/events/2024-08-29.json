@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "E087",
+    "date": "2024-08-29",
+    "headline": "美股收黑 美超微狂瀉近20％、輝達公布財報盤後暴跌逾5％",
+    "body": "輝達財報雖優於預期，但財測未達市場高標，盤後股價暴跌逾5%，美股收黑。",
+    "source": "中廣新聞網",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_00d0f161c1a5fb02b598d916",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E6%94%B6%E9%BB%91-%E7%BE%8E%E8%B6%85%E5%BE%AE%E7%8B%82%E7%80%89%E8%BF%9120-%E8%BC%9D%E9%81%94%E5%85%AC%E5%B8%83%E8%B2%A1%E5%A0%B1%E7%9B%A4%E5%BE%8C%E6%9A%B4%E8%B7%8C%E9%80%BE5-001802374.html",
+      "publish_time_taipei": "2024-08-29 08:18"
+    }
+  },
+  {
+    "event_id": "E088",
+    "date": "2024-08-29",
+    "headline": "輝達財測未如預期！台股挫跌168點收22201點 台積電跌至943元3線失守",
+    "body": "輝達財報行情失靈，台股下跌168點收22201點，台積電跌至943元。",
+    "source": "太報",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_da4d0e00e06d6b9a79256a75",
+      "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E8%B2%A1%E6%B8%AC%E6%9C%AA%E5%A6%82%E9%A0%90%E6%9C%9F-%E5%8F%B0%E8%82%A1%E6%8C%AB%E8%B7%8C168%E9%BB%9E%E6%94%B622201%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C%E8%87%B3943%E5%85%833%E7%B7%9A%E5%A4%B1%E5%AE%88-054011795.html",
+      "publish_time_taipei": "2024-08-29 13:40"
+    }
+  },
+  {
+    "event_id": "E089",
+    "date": "2024-08-29",
+    "headline": "外資賣超241億元 砍中信金5萬張最多",
+    "body": "外資賣超台股241億元。",
+    "source": "中央社",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_304c43a83fd3d0e630d3a8e6",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E8%B3%A3%E8%B6%85241%E5%84%84%E5%85%83-%E7%A0%8D%E4%B8%AD%E4%BF%A1%E9%87%915%E8%90%AC%E5%BC%B5%E6%9C%80%E5%A4%9A-085657173.html",
+      "publish_time_taipei": "2024-08-29 16:56"
+    }
+  }
+]

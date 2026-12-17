@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "E024",
+    "date": "2024-07-31",
+    "headline": "美股費半重挫3.88％！ 輝達暴跌7%、台積電ADR下跌逾3％",
+    "body": "聯準會決議前科技股遭賣壓，費半重挫3.88%，輝達暴跌7%，台積電ADR跌逾3%。",
+    "source": "中廣新聞網",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_71722e7bfdb79296e4496470",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E8%B2%BB%E5%8D%8A%E9%87%8D%E6%8C%AB3-88-%E8%BC%9D%E9%81%94%E6%9A%B4%E8%B7%8C7-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E4%B8%8B%E8%B7%8C%E9%80%BE3-232440442.html",
+      "publish_time_taipei": "2024-07-31 07:24"
+    }
+  },
+  {
+    "event_id": "E026",
+    "date": "2024-07-31",
+    "headline": "00878擬配息0.55元創高 年化配息率逾9%",
+    "body": "國泰永續高股息00878擬每單位配息0.55元，創成立以來新高，年化配息率逾9%。",
+    "source": "今日新聞NOWNEWS",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "backfill_39c8b4e9c7eb5b715e97cdee",
+      "url": "https://tw.news.yahoo.com/00878%E6%93%AC%E9%85%8D%E6%81%AF0-55%E5%85%83%E5%89%B5%E9%AB%98-%E5%B9%B4%E5%8C%96%E9%85%8D%E6%81%AF%E7%8E%87%E9%80%BE9-075528328.html",
+      "publish_time_taipei": "2024-07-31 17:09"
+    }
+  },
+  {
+    "event_id": "E025",
+    "date": "2024-07-31",
+    "headline": "台股收盤》大盤小跌收 分析師：7月台股跌832點 終止月K連5紅",
+    "body": "台股小跌24點，7月累計下跌832點，終止月K棒連5紅。",
+    "source": "Newtalk新聞",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_118dbd3ab13e99c2bee5384b",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E7%9B%A4-%E5%A4%A7%E7%9B%A4%E5%B0%8F%E8%B7%8C%E6%94%B6-%E5%88%86%E6%9E%90%E5%B8%AB-7%E6%9C%88%E5%8F%B0%E8%82%A1%E8%B7%8C832%E9%BB%9E-%E7%B5%82%E6%AD%A2%E6%9C%88k%E9%80%A35%E7%B4%85-093013064.html",
+      "publish_time_taipei": "2024-07-31 17:30"
+    }
+  }
+]

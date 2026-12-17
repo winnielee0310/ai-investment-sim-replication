@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D194",
+    "date": "2024-11-01",
+    "headline": "Meta、微軟財報不佳！美股道瓊跌378點、那指重挫512點",
+    "body": "Meta與微軟財報令人失望並示警AI成本攀升，美股10月31日道瓊跌378.08點、那指重挫2.76%、費半大跌4.01%；輝達跌4.72%，台積電ADR跌2.03%。",
+    "source": "中時財經即時 • 1 小時前",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-01_06:45:56.233",
+      "url": "https://tw.news.yahoo.com/meta-%E5%BE%AE%E8%BB%9F%E8%B2%A1%E5%A0%B1%E4%B8%8D%E4%BD%B3-%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E8%B7%8C378%E9%BB%9E-%E9%82%A3%E6%8C%87%E9%87%8D%E6%8C%AB512%E9%BB%9E-212105389.html",
+      "publish_time_taipei": "2024-11-01 05:21"
+    }
+  },
+  {
+    "event_id": "D193",
+    "date": "2024-11-01",
+    "headline": "美股財報拖下水？外資連3賣 今再砍台股213億元",
+    "body": "台股1日開低走高，終場跌40點收22780點；三大法人合計賣超223.54億元，其中外資連三賣、賣超213.37億元，投信連三買；台積電跌0.49%，航運、營建相對堅挺。",
+    "source": "Yahoo奇摩股市 • 11 分鐘前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-01_15:11:27.770",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E8%B2%A1%E5%A0%B1%E6%8B%96%E4%B8%8B%E6%B0%B4%EF%BC%9F%E5%A4%96%E8%B3%87%E9%80%A33%E8%B3%A3-%E4%BB%8A%E5%86%8D%E7%A0%8D%E5%8F%B0%E8%82%A1213%E5%84%84%E5%85%83-070006905.html",
+      "publish_time_taipei": "2024-11-01 15:00"
+    }
+  },
+  {
+    "event_id": "D195",
+    "date": "2024-11-01",
+    "headline": "國泰永續高股息(00878)、國泰10Y+金融債(00933B)訂11/18為除息交易日",
+    "body": "國泰投信公告00878本次預計配息0.55元，以1日收盤價22.77元計算年化配息率約9.7%，11月18日除息、12月12日發放；00878受益人數已突破144萬人。",
+    "source": "財訊快報 • 1 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2024-11-01_17:10:11.079",
+      "url": "https://tw.news.yahoo.com/%E5%9C%8B%E6%B3%B0%E6%B0%B8%E7%BA%8C%E9%AB%98%E8%82%A1%E6%81%AF-00878-%E5%9C%8B%E6%B3%B010y-%E9%87%91%E8%9E%8D%E5%82%B5-00933b-082056605.html",
+      "publish_time_taipei": "2024-11-01 16:20"
+    }
+  }
+]

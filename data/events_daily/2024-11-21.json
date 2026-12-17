@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D248",
+    "date": "2024-11-21",
+    "headline": "輝達財報第3季出爐！　美股漲跌互見、台積電ADR跌0.69％",
+    "body": "輝達盤後公布第三季財報，營收持續飆升，本季財測約375億美元優於預期；美股20日漲跌互見，道瓊漲139.53點，費半跌0.71%，台積電ADR跌0.69%。",
+    "source": "中廣新聞網 • 1 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-21_08:52:14.992",
+      "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E8%B2%A1%E5%A0%B1%E7%AC%AC3%E5%AD%A3%E5%87%BA%E7%88%90-%E7%BE%8E%E8%82%A1%E6%BC%B2%E8%B7%8C%E4%BA%92%E8%A6%8B-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C0-69-235913809.html",
+      "publish_time_taipei": "2024-11-21 07:59"
+    }
+  },
+  {
+    "event_id": "D247",
+    "date": "2024-11-21",
+    "headline": "台積電下跌15元 台股跌132點力守季線",
+    "body": "權值股表現弱勢，台股21日一度跌近200點，終場跌132.7點收22555.66點，守住季線；台積電跌15元收1010元，跌幅1.46%，貨櫃三雄逆勢勁揚。",
+    "source": "中央社 • 29 分鐘前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-21_14:27:57.486",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%B8%8B%E8%B7%8C15%E5%85%83-%E5%8F%B0%E8%82%A1%E8%B7%8C132%E9%BB%9E%E5%8A%9B%E5%AE%88%E5%AD%A3%E7%B7%9A-055831720.html",
+      "publish_time_taipei": "2024-11-21 13:58"
+    }
+  }
+]

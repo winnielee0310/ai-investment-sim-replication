@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D130",
+    "date": "2024-10-07",
+    "headline": "輝達GB200準備出貨 台積電重回千元 台股收漲399點",
+    "body": "美國就業數據優於預期、美股全面收紅，台股7日上漲399.85點收22702.56點，成交3769億元；台積電漲28元收1005元重登千元，新台幣則走貶。",
+    "source": "太報 • 1 小時前",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-07_14:57:47.607",
+      "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94gb200%E6%BA%96%E5%82%99%E5%87%BA%E8%B2%A8-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%87%8D%E5%9B%9E%E5%8D%83%E5%85%83-%E5%8F%B0%E8%82%A1%E6%94%B6%E6%BC%B2399%E9%BB%9E-060522942.html",
+      "publish_time_taipei": "2024-10-07 14:05"
+    }
+  },
+  {
+    "event_id": "D131",
+    "date": "2024-10-07",
+    "headline": "全球最大封裝服務廠即將上線！外資喊台積電目標價1,600元",
+    "body": "研究機構ALETHEIA看好台積電先進封裝明年起飛，將合理股價調升至1600元，海通國際亦上調至1300元；台積電7日獲外資買超約1.1萬張，收1005元。",
+    "source": "中時財經即時 • 3 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-10-08_01:23:57.521",
+      "url": "https://tw.news.yahoo.com/%E5%85%A8%E7%90%83%E6%9C%80%E5%A4%A7%E5%B0%81%E8%A3%9D%E6%9C%8D%E5%8B%99%E5%BB%A0%E5%8D%B3%E5%B0%87%E4%B8%8A%E7%B7%9A-%E5%A4%96%E8%B3%87%E5%96%8A%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%9B%AE%E6%A8%99%E5%83%B91-600%E5%85%83-144556751.html",
+      "publish_time_taipei": "2024-10-07 22:45"
+    }
+  }
+]

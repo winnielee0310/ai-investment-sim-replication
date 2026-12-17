@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D049",
+    "date": "2024-09-07",
+    "headline": "美8月就業成長疲弱 道瓊下跌410點、台積電ADR重挫4.2％",
+    "body": "美國8月非農就業新增14.2萬人低於預期，失業率降至4.2%；美股6日下跌，道瓊跌410.34點，那斯達克跌2.55%，費半重挫4.52%，台積電ADR跌4.2%。",
+    "source": "中廣新聞網",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_0342a5a3fff436880904d11e",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E8%E6%9C%88%E5%B0%B1%E6%A5%AD%E6%88%90%E9%95%B7%E7%96%B2%E5%BC%B1-%E9%81%93%E7%93%8A%E4%B8%8B%E8%B7%8C410%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E9%87%8D%E6%8C%AB4-2-000918459.html",
+      "publish_time_taipei": "2024-09-07 08:09"
+    }
+  },
+  {
+    "event_id": "D051",
+    "date": "2024-09-07",
+    "headline": "亞利桑那州廠良率傳與南科廠相當 台積電：進展良好",
+    "body": "彭博報導台積電亞利桑那州首座晶圓廠4月起以4奈米製程生產工程晶圓，良率已與南科廠相當；台積電表示專案照計畫進行且進展良好，預計2025年上半年量產。",
+    "source": "中央社",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_508a041b39f8d49d11bc99c7",
+      "url": "https://tw.news.yahoo.com/%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E5%B7%9E%E5%BB%A0%E8%89%AF%E7%8E%87%E5%82%B3%E8%88%87%E5%8D%97%E7%A7%91%E5%BB%A0%E7%9B%B8%E7%95%B6-%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E9%80%B2%E5%B1%95%E8%89%AF%E5%A5%BD-041703338.html",
+      "publish_time_taipei": "2024-09-07 12:17"
+    }
+  },
+  {
+    "event_id": "D050",
+    "date": "2024-09-07",
+    "headline": "美股大跌台指期夜盤重挫 法人：提防台股下週震盪",
+    "body": "美國非農數據低於預期，美股大跌拖累台指期夜盤重挫；法人指數據為聯準會降息兩碼鋪路，但市場擔憂經濟狀況，加上AI主流股退位，須提防下週台股震盪。",
+    "source": "中央社",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_0911592116880763fc3df3b5",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E5%A4%A7%E8%B7%8C%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E9%87%8D%E6%8C%AB-%E6%B3%95%E4%BA%BA-%E6%8F%90%E9%98%B2%E5%8F%B0%E8%82%A1%E4%B8%8B%E9%80%B1%E9%9C%87%E7%9B%AA-084933784.html",
+      "publish_time_taipei": "2024-09-07 16:49"
+    }
+  }
+]

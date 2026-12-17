@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "V5-0099",
+    "date": "2025-03-23",
+    "headline": "川普稱關稅「具彈性」　台股3月遭外資提款逾3千億、年線保衛戰陷膠著",
+    "body": "台股上周五收22209.1點，跌168.16點（0.75%），再度跌破年線；全周漲241.05點、周漲1.1%。外資連4周賣超，上周減持447.73億元，3月以來累計賣超逾3500億元。市場靜待4月對等關稅。",
+    "source": "太報",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-23_07:39:06.106",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E7%A8%B1%E9%97%9C%E7%A8%85-%E5%85%B7%E5%BD%88%E6%80%A7-%E5%8F%B0%E8%82%A13%E6%9C%88%E9%81%AD%E5%A4%96%E8%B3%87%E6%8F%90%E6%AC%BE%E9%80%BE3%E5%8D%83%E5%84%84-%E5%B9%B4%E7%B7%9A%E4%BF%9D%E8%A1%9B%E6%88%B0%E9%99%B7%E8%86%A0%E8%91%97-220000193.html",
+      "publish_time_taipei": "2025-03-23 06:00"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0100",
+    "date": "2025-03-23",
+    "headline": "央行揭外資「一動作」轉賣超台積電 台股未來取決3大方向",
+    "body": "央行報告指出，台積電市值占集中市場比重升至38%，主導台股走勢。今年以來外資賣超台積電2097億元、賣超台股5218億元（截至3月14日），今年台股跌4.6%、電子股跌7.7%。央行稱未來動向取決於川普2.0、地緣政治及AI發展。",
+    "source": "太報",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-23_09:10:18.045",
+      "url": "https://tw.news.yahoo.com/%E5%A4%AE%E8%A1%8C%E6%8F%AD%E5%A4%96%E8%B3%87-%E5%8B%95%E4%BD%9C-%E8%BD%89%E8%B3%A3%E8%B6%85%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%8F%B0%E8%82%A1%E6%9C%AA%E4%BE%86%E5%8F%96%E6%B1%BA3%E5%A4%A7%E6%96%B9%E5%90%91-232000754.html",
+      "publish_time_taipei": "2025-03-23 07:20"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

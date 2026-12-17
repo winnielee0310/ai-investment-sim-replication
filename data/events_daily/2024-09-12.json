@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D064",
+    "date": "2024-09-12",
+    "headline": "美股收紅輝達大漲逾8% 聚焦台積電除息與AI股走勢",
+    "body": "美國8月CPI年增2.5%降幅超預期，市場預估Fed下週降息1碼；黃仁勳稱晶片需求太旺，輝達大漲逾8%，費半漲4.9%，台積電今日除息配4元，法人關注表現。",
+    "source": "中央社",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_50a8ba85ada295cb9a4a4270",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E6%94%B6%E7%B4%85%E8%BC%9D%E9%81%94%E5%A4%A7%E6%BC%B2%E9%80%BE8-%E8%81%9A%E7%84%A6%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%99%A4%E6%81%AF%E8%88%87ai%E8%82%A1%E8%B5%B0%E5%8B%A2-003404083.html",
+      "publish_time_taipei": "2024-09-12 08:34"
+    }
+  },
+  {
+    "event_id": "D066",
+    "date": "2024-09-12",
+    "headline": "台積電開盤秒填息 台股早盤飆漲475點重返21500點",
+    "body": "美國通膨降溫、輝達飆漲逾8%帶動費半大漲4.9%，台積電12日除息4元後開盤即漲39元至936元，當日秒填息；台股早盤漲逾475點重返21500點。",
+    "source": "民視",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_0e18cdc8a9cc02e25c55eef5",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%96%8B%E7%9B%A4%E7%A7%92%E5%A1%AB%E6%81%AF-%E5%8F%B0%E8%82%A1%E6%97%A9%E7%9B%A4%E9%A3%86%E6%BC%B2475%E9%BB%9E%E9%87%8D%E8%BF%9421500%E9%BB%9E-011526657.html",
+      "publish_time_taipei": "2024-09-12 09:15"
+    }
+  },
+  {
+    "event_id": "D065",
+    "date": "2024-09-12",
+    "headline": "台股漲逾600點 外資買超台積電、鴻海各逾2.1萬張",
+    "body": "輝達大漲帶動美股走強，台股12日大漲622.25點收21653點，創史上第4大漲點；外資買超逾363億元，三大法人合計買超482億元，外資買超台積電、鴻海各逾2.1萬張。",
+    "source": "中央社",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_d2b8a5a03482579c5a4fed2e",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%BC%B2%E9%80%BE600%E9%BB%9E-%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E9%B4%BB%E6%B5%B7%E5%90%84%E9%80%BE2-1%E8%90%AC%E5%BC%B5-104922126.html",
+      "publish_time_taipei": "2024-09-12 18:49"
+    }
+  }
+]

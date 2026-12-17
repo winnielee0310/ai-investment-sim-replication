@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0238",
+    "date": "2025-05-03",
+    "headline": "股匯雙升 台股拚回補川普缺口",
+    "body": "受中美關稅談判緩解及新台幣升值帶動，加權指數5月2日大漲552點收20,787點，日K連五紅，成交量3,395億元，周線漲4.6%。新台幣狂升9.53角至31.064元，外資買超387.73億元，台積電漲42元收950元，貢獻大盤356點。",
+    "source": "工商時報",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-05-03_05:47:43.613",
+      "url": "https://tw.news.yahoo.com/%E8%82%A1%E5%8C%AF%E9%9B%99%E5%8D%87-%E5%8F%B0%E8%82%A1%E6%8B%9A%E5%9B%9E%E8%A3%9C%E5%B7%9D%E6%99%AE%E7%BC%BA%E5%8F%A3-201000593.html",
+      "publish_time_taipei": "2025-05-03 04:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0239",
+    "date": "2025-05-03",
+    "headline": "就業亮眼激勵美股! 道瓊漲564點、費半漲3.52% 台積電ADR漲3.8％",
+    "body": "美國4月非農就業新增17.7萬人，優於預期的13.8萬人，失業率4.2%符合預期，加上美中可能展開貿易談判，美股2日收高。道瓊漲564點或1.39%，標普500漲1.47%、連9日收高，那斯達克漲1.51%，費城半導體指數漲3.52%，台積電ADR漲3.80%。",
+    "source": "新頭殼",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-05-03_09:06:40.516",
+      "url": "https://tw.news.yahoo.com/%E5%B0%B1%E6%A5%AD%E4%BA%AE%E7%9C%BC%E6%BF%80%E5%8B%B5%E7%BE%8E%E8%82%A1-%E9%81%93%E7%93%8A%E6%BC%B2564%E9%BB%9E-%E8%B2%BB%E5%8D%8A%E6%BC%B23-52-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B23-001206533.html",
+      "publish_time_taipei": "2025-05-03 08:12"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0240",
+    "date": "2025-05-03",
+    "headline": "00878配息連2季下滑！外資收回3.2億週拋1.5萬張　這檔週摔4%遭重砍",
+    "body": "國泰永續高股息（00878）公告本季配息0.47元，預計5月19日除息、6月13日入帳，較第一季0.50元減少，配息連續2季縮水。本週遭外資賣超1萬5952張、失血3.27億元，為被賣超張數最多的高股息ETF。",
+    "source": "FTNN新聞網",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2025-05-03_18:54:49.706",
+      "url": "https://tw.news.yahoo.com/00878%E9%85%8D%E6%81%AF%E9%80%A32%E5%AD%A3%E4%B8%8B%E6%BB%91-%E5%A4%96%E8%B3%87%E6%94%B6%E5%9B%9E3-2%E5%84%84%E9%80%B1%E6%8B%8B1-5%E8%90%AC%E5%BC%B5-%E9%80%99%E6%AA%94%E9%80%B1%E6%91%944-103000474.html",
+      "publish_time_taipei": "2025-05-03 18:30"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

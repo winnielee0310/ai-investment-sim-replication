@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D246",
+    "date": "2024-11-20",
+    "headline": "華爾街擺脫俄烏戰況陰霾聚焦輝達財報 美股多收高",
+    "body": "華爾街擺脫俄烏戰況升溫陰霾，聚焦輝達財報，美股19日多收高；道瓊跌120.66點收43268.94點，標普漲0.40%，那指漲1.04%，費半漲0.62%。",
+    "source": "中央社 • 28 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-20_06:13:27.269",
+      "url": "https://tw.news.yahoo.com/%E8%8F%AF%E7%88%BE%E8%A1%97%E6%93%BA%E8%84%AB%E4%BF%84%E7%83%8F%E6%88%B0%E6%B3%81%E9%99%B0%E9%9C%BE%E8%81%9A%E7%84%A6%E8%BC%9D%E9%81%94%E8%B2%A1%E5%A0%B1-%E7%BE%8E%E8%82%A1%E5%A4%9A%E6%94%B6%E9%AB%98-214447731.html",
+      "publish_time_taipei": "2024-11-20 05:44"
+    }
+  },
+  {
+    "event_id": "D244",
+    "date": "2024-11-20",
+    "headline": "外資調節321億元！台股跌160點、失守5日線",
+    "body": "台股20日開高後權值股熄火，加上台指期結算尾盤賣壓，終場跌160.44點收22688.36點，失守5日線；外資由買轉賣、賣超321.6億元，投信買超52.18億元。",
+    "source": "今日新聞NOWnews • 28 分鐘前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-20_15:50:43.572",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E8%AA%BF%E7%AF%80321%E5%84%84%E5%85%83-%E5%8F%B0%E8%82%A1%E8%B7%8C160%E9%BB%9E-%E5%A4%B1%E5%AE%885%E6%97%A5%E7%B7%9A-072230051.html",
+      "publish_time_taipei": "2024-11-20 15:22"
+    }
+  },
+  {
+    "event_id": "D245",
+    "date": "2024-11-20",
+    "headline": "小資族最愛「0050」慘被外資連12拋　「這檔」ETF將迎來除息！遭倒貨逾5千張",
+    "body": "外資20日賣超321.6億元，ETF中以元大台灣50（0050）遭賣超6742張最多，已連續12日遭外資賣超；00953B、00878分別賣超5283張、4751張居次。",
+    "source": "FTNN新聞網 • 1 小時前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "0050",
+    "source_ref": {
+      "uid": "2024-11-20_19:29:47.209",
+      "url": "https://tw.news.yahoo.com/%E5%B0%8F%E8%B3%87%E6%97%8F%E6%9C%80%E6%84%9B-0050-%E6%85%98%E8%A2%AB%E5%A4%96%E8%B3%87%E9%80%A312%E6%8B%8B-%E9%80%99%E6%AA%94-etf%E5%B0%87%E8%BF%8E%E4%BE%86%E9%99%A4%E6%81%AF-104000465.html",
+      "publish_time_taipei": "2024-11-20 18:40"
+    }
+  }
+]

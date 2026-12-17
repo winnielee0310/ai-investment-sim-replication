@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D243",
+    "date": "2024-11-19",
+    "headline": "美股小跌等「輝達財報」　美超微勁揚15％、台積電ADR收漲",
+    "body": "市場等待輝達財報，美股18日多數收紅，道瓊跌55.39點；特斯拉漲逾5%、美超微漲逾13%，輝達傳伺服器過熱問題跌1.29%，台積電ADR漲0.79%收187.48美元。",
+    "source": "中廣新聞網 • 1 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-19_07:54:52.145",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E5%B0%8F%E8%B7%8C%E7%AD%89-%E8%BC%9D%E9%81%94%E8%B2%A1%E5%A0%B1-%E7%BE%8E%E8%B6%85%E5%BE%AE%E5%8B%81%E6%8F%9A15-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%94%B6%E6%BC%B2-225100496.html",
+      "publish_time_taipei": "2024-11-19 06:51"
+    }
+  },
+  {
+    "event_id": "D241",
+    "date": "2024-11-19",
+    "headline": "三大法人買195億　台股終場大漲302點",
+    "body": "台股19日終止連5黑，盤中電金傳齊揚，終場大漲302.26點或1.34%收22848.8點，成交量3551.74億元；三大法人合計買超195.39億元，外資買超106.52億元。",
+    "source": "今日新聞NOWnews • 31 分鐘前",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-19_15:55:20.949",
+      "url": "https://tw.news.yahoo.com/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B2%B7195%E5%84%84-%E5%8F%B0%E8%82%A1%E7%B5%82%E5%A0%B4%E5%A4%A7%E6%BC%B2302%E9%BB%9E-072413817.html",
+      "publish_time_taipei": "2024-11-19 15:24"
+    }
+  },
+  {
+    "event_id": "D242",
+    "date": "2024-11-19",
+    "headline": "估台股明年攀26500點　群益：台積電「這價位」有機會",
+    "body": "群益金融集團發布2025年展望，預估台股高點挑戰26500點、低點21500點；並以台積電2026年每股盈餘約70元推算，台積電明年有機會挑戰1380元。",
+    "source": "中廣新聞網 • 13 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-11-19_19:40:51.598",
+      "url": "https://tw.news.yahoo.com/%E4%BC%B0%E5%8F%B0%E8%82%A1%E6%98%8E%E5%B9%B4%E6%94%8026500%E9%BB%9E-%E7%BE%A4%E7%9B%8A-%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E9%80%99%E5%83%B9%E4%BD%8D-%E6%9C%89%E6%A9%9F%E6%9C%83-112752789.html",
+      "publish_time_taipei": "2024-11-19 19:27"
+    }
+  }
+]

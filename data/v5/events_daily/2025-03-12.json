@@ -1,0 +1,98 @@
+[
+  {
+    "event_id": "V5-0059",
+    "date": "2025-03-12",
+    "headline": "美股挫台積電ADR小漲 法人：台股關注川普關稅變數",
+    "body": "川普關稅變數增添不確定性，美股4大指數收黑，道瓊跌1.14%，台積電ADR小漲0.19%。台股11日下跌388.06點收22071.09點，失守年線；外資連11日賣超累計逾3700億元，台指期淨空單增至4萬5697口。",
+    "source": "中央社",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-12_09:40:52.004",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E6%8C%AB%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E5%B0%8F%E6%BC%B2-%E6%B3%95%E4%BA%BA-%E5%8F%B0%E8%82%A1%E9%97%9C%E6%B3%A8%E5%B7%9D%E6%99%AE%E9%97%9C%E7%A8%85%E8%AE%8A%E6%95%B8-003057461.html",
+      "publish_time_taipei": "2025-03-12 08:30"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0061",
+    "date": "2025-03-12",
+    "headline": "0056最佳買點怎麼挑？　股民建議「這時候」：錯過就沒了",
+    "body": "FTNN報導，元大高股息（0056）為季配型高股息ETF，因配息穩定、持股多元化受不少投資人青睞，近期股價約36元。有網友在股市社團詢問買點，認為現價偏高；留言多表示「現在就是買點」、「有到36就可以買」，也有人分享均價35.68元、最高買在39元。",
+    "source": "FTNN新聞網",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "0056",
+    "source_ref": {
+      "uid": "2025-03-12_14:24:00.240",
+      "url": "https://tw.news.yahoo.com/0056%E6%9C%80%E4%BD%B3%E8%B2%B7%E9%BB%9E%E6%80%8E%E9%BA%BC%E6%8C%91-%E8%82%A1%E6%B0%91%E5%BB%BA%E8%AD%B0-%E9%80%99%E6%99%82%E5%80%99-%E9%8C%AF%E9%81%8E%E5%B0%B1%E6%B2%92%E4%BA%86-053500385.html",
+      "publish_time_taipei": "2025-03-12 13:35"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0060",
+    "date": "2025-03-12",
+    "headline": "外資連12賣! 今賣超台股172億元 台股展現反彈氣勢 收漲207點",
+    "body": "美股四大指數11日全數收黑，台股12日仍強勁反彈，盤中漲逾300點、收復年線，收盤漲207.27點至22278.36點，成交值3391.91億元；台積電漲17元收988元。外資賣超172.1億元，連12日賣超，三大法人合計賣超178.69億元。",
+    "source": "太報",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-12_15:51:27.163",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%8F%8D%E5%BD%88%E5%8B%81%E6%8F%9A%E9%80%BE300%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%9B%9E%E7%A5%9E%E4%B8%8A%E6%94%BB995%E5%85%83-%E6%B3%95%E4%BA%BA-%E7%AB%99%E7%A9%A9%E5%B9%B4%E7%B7%9A%E6%88%90%E9%97%9C%E9%8D%B5-031737491.html",
+      "publish_time_taipei": "2025-03-12 15:19"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0062",
+    "date": "2025-03-12",
+    "headline": "苦吞53億呆帳！華碩摔跌8%爆117億殺量　0056、00878被波及...這檔ETF最慘",
+    "body": "華碩因印度CSP伺服器客戶延遲付款，提列53.51億元呆帳，去年第4季稅後淨利16.38億元、季減87%，3月12日股價重跌8.26%收600元，成交金額117億元。00878持有華碩，當日收平盤；同日台股上漲0.94%，多數ETF止跌回漲。",
+    "source": "FTNN新聞網",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2025-03-12_15:48:47.791",
+      "url": "https://tw.news.yahoo.com/%E8%8B%A6%E5%90%9E53%E5%84%84%E5%91%86%E5%B8%B3-%E8%8F%AF%E7%A2%A9%E6%91%94%E8%B7%8C8-%E7%88%86117%E5%84%84%E6%AE%BA%E9%87%8F-0056-00878%E8%A2%AB%E6%B3%A2%E5%8F%8A-073000307.html",
+      "publish_time_taipei": "2025-03-12 15:30"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0063",
+    "date": "2025-03-12",
+    "headline": "川普關稅狙擊台積電 國泰金程淑芬：看看墨西哥！好好答覆據理力爭",
+    "body": "川普關稅劍指半導體，台積電赴美擴大投資。國泰金投資長程淑芬表示，台灣應參考墨西哥回應方式「好好答覆，據理力爭」，企業須思考產業升級。教授徐士勛指出，台積電今年國內投資約400億元，上下游赴美設廠是否影響國內投資為下半年觀察重點。",
+    "source": "太報",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2882",
+    "source_ref": {
+      "uid": "backfill_12781829540673f3e0cdfda8",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E9%97%9C%E7%A8%85%E7%8B%99%E6%93%8A%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%9C%8B%E6%B3%B0%E9%87%91%E7%A8%8B%E6%B7%91%E8%8A%AC-%E7%90%86%E8%A7%A3%E7%BE%8E%E5%9C%8B%E9%86%89%E7%BF%81%E4%B9%8B%E6%84%8F-%E7%9C%8B%E7%9C%8B%E5%A2%A8%E8%A5%BF%E5%93%A5%E5%A5%BD%E5%A5%BD%E7%AD%94%E8%A6%86-073010175.html",
+      "publish_time_taipei": "2025-03-12 15:30"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0064",
+    "date": "2025-03-12",
+    "headline": "外資反手轉買台積電　聯發科、廣達、台達電土洋激烈交鋒　外資要終結賣超了嗎？",
+    "body": "外資在連續11天賣超台積電後，3月12日首度轉為買超773張，台積電上漲17元，收988元，帶動加權指數上漲207.27點，收22278.68點。外資當日仍賣超台股172.1億元，呈連12賣；台積電個股期貨空方未平倉約2萬5千多口。",
+    "source": "信傳媒",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2025-03-12_18:55:09.533",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E5%8F%8D%E6%89%8B%E8%BD%89%E8%B2%B7%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E8%81%AF%E7%99%BC%E7%A7%91-%E5%BB%A3%E9%81%94-%E5%8F%B0%E9%81%94%E9%9B%BB%E5%9C%9F%E6%B4%8B%E6%BF%80%E7%83%88%E4%BA%A4%E9%8B%92-%E5%A4%96%E8%B3%87%E8%A6%81%E7%B5%82%E7%B5%90%E8%B3%A3%E8%B6%85%E4%BA%86%E5%97%8E-104740505.html",
+      "publish_time_taipei": "2025-03-12 18:47"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

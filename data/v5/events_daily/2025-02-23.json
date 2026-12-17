@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "V5-0007",
+    "date": "2025-02-23",
+    "headline": "美股重挫台指期夜盤跌 法人：台股關注輝達財報",
+    "body": "美股21日重挫，道瓊跌1.69%、那斯達克跌2.20%，費半挫3.28%，輝達跌4%；台指期夜盤跌255點，台積電期貨夜盤跌15元收1080元。台股21日漲242.79點收23730.25點，外資買超176.85億元。法人指本週關注川普關稅進展與輝達財報。",
+    "source": "中央社",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-02-23_14:43:06.530",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E9%87%8D%E6%8C%AB%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E8%B7%8C-%E6%B3%95%E4%BA%BA-%E5%8F%B0%E8%82%A1%E9%97%9C%E6%B3%A8%E8%BC%9D%E9%81%94%E8%B2%A1%E5%A0%B1-053016699.html",
+      "publish_time_taipei": "2025-02-23 13:30"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0008",
+    "date": "2025-02-23",
+    "headline": "美股關稅風暴狂燒台股恐跟跌？專家曝3關鍵「三月有望挑戰新高」",
+    "body": "受美國總統川普關稅政策影響，美股四大指數21日全面下跌，道瓊大跌近750點，費半指數重挫3.28%，輝達跌逾4%，台積電ADR跌破200美元。台股上週加權指數站上23700點。法人提醒本週關注關稅政策、輝達26日Q4財報及MSCI季度調整。",
+    "source": "台視新聞網",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-02-23_22:35:36.821",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E9%97%9C%E7%A8%85%E9%A2%A8%E6%9A%B4%E7%8B%82%E7%87%92%E5%8F%B0%E8%82%A1%E6%81%90%E8%B7%9F%E8%B7%8C-%E5%B0%88%E5%AE%B6%E6%9B%9D3%E9%97%9C%E9%8D%B5-%E4%B8%89%E6%9C%88%E6%9C%89%E6%9C%9B%E6%8C%91%E6%88%B0%E6%96%B0%E9%AB%98-125643797.html",
+      "publish_time_taipei": "2025-02-23 20:56"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

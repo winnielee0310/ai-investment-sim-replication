@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D107",
+    "date": "2024-09-28",
+    "headline": "美通膨持續降溫　道指續寫新高、台積電ADR重摔近5%",
+    "body": "美國8月核心PCE年增2.7%符合預期，市場押注Fed 11月降息2碼機率達54.1%；道瓊27日漲137點再創新高，台積電ADR則重挫4.74%收177.97美元。",
+    "source": "CTWANT • 1 小時前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-09-28_13:39:07.778",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E9%80%9A%E8%86%A8%E6%8C%81%E7%BA%8C%E9%99%8D%E6%BA%AB-%E9%81%93%E6%8C%87%E7%BA%8C%E5%AF%AB%E6%96%B0%E9%AB%98-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E9%87%8D%E6%91%94%E8%BF%915-044713718.html",
+      "publish_time_taipei": "2024-09-28 12:47"
+    }
+  },
+  {
+    "event_id": "D108",
+    "date": "2024-09-28",
+    "headline": "台股週線連3紅　專家：傳產加入多頭行列",
+    "body": "台股本週上漲663點、漲幅2.99%，週線連3紅，27日收22822點；三大法人本週合計買超1383億元，其中外資回補1027億元，為今年單週第2高、台股史上第4大。",
+    "source": "今日新聞NOWnews • 17 分鐘前",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-28_13:35:29.753",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%80%B1%E7%B7%9A%E9%80%A33%E7%B4%85-%E5%B0%88%E5%AE%B6-%E5%82%B3%E7%94%A2%E5%8A%A0%E5%85%A5%E5%A4%9A%E9%A0%AD%E8%A1%8C%E5%88%97-051840414.html",
+      "publish_time_taipei": "2024-09-28 13:18"
+    }
+  }
+]

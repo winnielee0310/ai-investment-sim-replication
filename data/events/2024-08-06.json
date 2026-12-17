@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "E036",
+    "date": "2024-08-06",
+    "headline": "美股道瓊暴跌逾千點 輝達重挫6％死守百元、台積電ADR續跌1.27％",
+    "body": "衰退恐慌延續，美股道瓊暴跌逾千點，輝達重挫6%。",
+    "source": "Newtalk新聞",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_f925c010e9e8aac27f92eada",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E6%9A%B4%E8%B7%8C%E9%80%BE%E5%8D%83%E9%BB%9E-%E8%BC%9D%E9%81%94%E9%87%8D%E6%8C%AB6-%E6%AD%BB%E5%AE%88%E7%99%BE%E5%85%83-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E7%BA%8C%E8%B7%8C1-27-225021270.html",
+      "publish_time_taipei": "2024-08-06 06:50"
+    }
+  },
+  {
+    "event_id": "E037",
+    "date": "2024-08-06",
+    "headline": "台股反彈…台積電、聯發科漲8%救市 終場漲670點收20501點",
+    "body": "台股暴跌後強彈，台積電、聯發科大漲約8%，終場漲670點收20501點，重回2萬點。",
+    "source": "CTWANT",
+    "type": "positive",
+    "intensity": 3,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_62612dee2d6f47b5eb8141c0",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%8F%8D%E5%BD%88-%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E8%81%AF%E7%99%BC%E7%A7%91%E6%BC%B28-%E6%95%91%E5%B8%82-%E7%B5%82%E5%A0%B4%E6%BC%B2670%E9%BB%9E%E6%94%B620501%E9%BB%9E-062518589.html",
+      "publish_time_taipei": "2024-08-06 14:25"
+    }
+  },
+  {
+    "event_id": "E038",
+    "date": "2024-08-06",
+    "headline": "台股遭血洗高股息ETF洗牌 00878挾殖利率題材超車0056 登規模NO.1",
+    "body": "股災期間高股息ETF洗牌，00878規模超車0056，成為規模最大的高股息ETF。",
+    "source": "太報",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "backfill_9b826bc34d1aa9b7987b9653",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%81%AD%E8%A1%80%E6%B4%97%E9%AB%98%E8%82%A1%E6%81%AFetf%E6%B4%97%E7%89%8C-00878%E6%8C%BE%E6%AE%96%E5%88%A9%E7%8E%87%E9%A1%8C%E6%9D%90%E8%B6%85%E8%BB%8A0056-%E7%99%BB%E8%A6%8F%E6%A8%A1no-1-015755595.html",
+      "publish_time_taipei": "2024-08-06 09:57"
+    }
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D189",
+    "date": "2024-10-30",
+    "headline": "科技巨頭財報揭曉引領大盤走高! 美股多收漲、台積電ADR漲1.16％",
+    "body": "美股29日那指上漲0.78%再創收盤新高，費半勁揚2.31%，道瓊則跌154.52點；Alphabet第三季營收與獲利優於預期，盤後漲逾4%，台積電ADR漲1.16%。",
+    "source": "新頭殼 • 21 分鐘前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-30_09:02:09.492",
+      "url": "https://tw.news.yahoo.com/%E7%A7%91%E6%8A%80%E5%B7%A8%E9%A0%AD%E8%B2%A1%E5%A0%B1%E6%8F%AD%E6%9B%89%E5%BC%95%E9%A0%98%E5%A4%A7%E7%9B%A4%E8%B5%B0%E9%AB%98-%E7%BE%8E%E8%82%A1%E5%A4%9A%E6%94%B6%E6%BC%B2-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B21-16-004109685.html",
+      "publish_time_taipei": "2024-10-30 08:41"
+    }
+  },
+  {
+    "event_id": "D188",
+    "date": "2024-10-30",
+    "headline": "川普一句話連跌3天！台股下挫106點收22820點　台積電失守月線",
+    "body": "川普對台言論籠罩市場，台股30日開高走低，終場跌106.16點收22820.43點，連三日累計下跌528.02點；台積電跌10元收1030元，再度失守月線。",
+    "source": "CTWANT • 32 分鐘前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-30_15:03:47.360",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE-%E5%8F%A5%E8%A9%B1%E9%80%A3%E8%B7%8C3%E5%A4%A9-%E5%8F%B0%E8%82%A1%E4%B8%8B%E6%8C%AB106%E9%BB%9E%E6%94%B622820%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%A4%B1%E5%AE%88%E6%9C%88%E7%B7%9A-063124546.html",
+      "publish_time_taipei": "2024-10-30 14:31"
+    }
+  }
+]

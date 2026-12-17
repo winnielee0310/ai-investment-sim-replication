@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "E051",
+    "date": "2024-08-13",
+    "headline": "以伊緊張、美CPI將公布 道瓊跌140點、台積電ADR漲0.31％",
+    "body": "以色列與伊朗局勢緊張，市場等待美國CPI公布，道瓊小跌140點。",
+    "source": "中廣新聞網",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_076ea96a51ffe94547f6b2bb",
+      "url": "https://tw.news.yahoo.com/%E4%BB%A5%E4%BC%8A%E7%B7%8A%E5%BC%B5-%E7%BE%8Ecpi%E5%B0%87%E5%85%AC%E5%B8%83-%E9%81%93%E7%93%8A%E8%B7%8C140%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B20-31-010757888.html",
+      "publish_time_taipei": "2024-08-13 09:07"
+    }
+  },
+  {
+    "event_id": "E052",
+    "date": "2024-08-13",
+    "headline": "台股震盪小漲23點 外資賣超50億元砍金融股",
+    "body": "台股震盪小漲23點，外資轉為賣超50億元。",
+    "source": "中央社",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_10048a3921e19505eeb93c31",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%9C%87%E7%9B%AA%E5%B0%8F%E6%BC%B223%E9%BB%9E-%E5%A4%96%E8%B3%87%E8%B3%A3%E8%B6%8550%E5%84%84%E5%85%83%E7%A0%8D%E9%87%91%E8%9E%8D%E8%82%A1-085207896.html",
+      "publish_time_taipei": "2024-08-13 16:52"
+    }
+  },
+  {
+    "event_id": "E053",
+    "date": "2024-08-13",
+    "headline": "國泰永續高股息(00878)擠下0056成高股息規模第一！分析00878綜合表現",
+    "body": "00878擠下0056成為高股息ETF規模第一。",
+    "source": "Money 錢",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "backfill_7f151abcfc0491222558af40",
+      "url": "https://tw.news.yahoo.com/%E5%9C%8B%E6%B3%B0%E6%B0%B8%E7%BA%8C%E9%AB%98%E8%82%A1%E6%81%AF-00878-%E6%93%A0%E4%B8%8B0056%E6%88%90%E9%AB%98%E8%82%A1%E6%81%AF%E8%A6%8F%E6%A8%A1%E7%AC%AC-%E5%88%86%E6%9E%9000878%E7%B6%9C%E5%90%88%E8%A1%A8%E7%8F%BE-070800176.html",
+      "publish_time_taipei": "2024-08-13 15:08"
+    }
+  }
+]

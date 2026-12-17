@@ -1,0 +1,98 @@
+[
+  {
+    "event_id": "V5-0182",
+    "date": "2025-04-17",
+    "headline": "不是0056、00878！達人列「2025年必買3檔ETF」，超適合新手穩穩賺",
+    "body": "風傳媒轉載理財達人知美影片，推薦新手2025年必買三檔市值型ETF：0050、006208、00922，標題稱「不是0056、00878」。文中提及2024年台股加權指數大漲5101點，00922單一成分股權重上限30%，並提醒重視資產配置與定期定額紀律。",
+    "source": "風傳媒",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2025-04-17_04:07:45.282",
+      "url": "https://tw.news.yahoo.com/%E4%B8%8D%E6%98%AF0056-00878-%E9%81%94%E4%BA%BA%E5%88%97-2025%E5%B9%B4%E5%BF%85%E8%B2%B73%E6%AA%94etf-%E8%B6%85%E9%81%A9%E5%90%88%E6%96%B0%E6%89%8B%E7%A9%A9%E7%A9%A9%E8%B3%BA-200049497.html",
+      "publish_time_taipei": "2025-04-17 04:00"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0183",
+    "date": "2025-04-17",
+    "headline": "愛息族湧入 0056規模再創高",
+    "body": "受川普關稅亂流影響，台股投資人4月7日至15日進場加碼ETF，0056淨申購221億元居次，僅次於0050的234億元。0056規模逆勢創新高達4,165億元，將於23日除息1.07元，年化配息率約13%，帳上可分配收益4.68元、資本平準金3.36元。",
+    "source": "工商時報",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "0056",
+    "source_ref": {
+      "uid": "2025-04-17_06:35:15.137",
+      "url": "https://tw.news.yahoo.com/%E6%84%9B%E6%81%AF%E6%97%8F%E6%B9%A7%E5%85%A5-0056%E8%A6%8F%E6%A8%A1%E5%86%8D%E5%89%B5%E9%AB%98-201000431.html",
+      "publish_time_taipei": "2025-04-17 04:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0180",
+    "date": "2025-04-17",
+    "headline": "鮑爾暗示延後降息，美四大指數全面下跌，台股盤後聚焦台積電法說",
+    "body": "鮑爾暗示延後降息，美股週三尾盤急殺，道瓊重挫近700點，那斯達克跌逾3%，台積電ADR跌3.6%。台股開低走低，下跌389.67點、1.96%，收19468點，外資賣超210.08億元；台積電今日下午舉辦法說。",
+    "source": "財訊快報",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-17_08:28:13.453",
+      "url": "https://tw.news.yahoo.com/%E9%AE%91%E7%88%BE%E6%9A%97%E7%A4%BA%E5%BB%B6%E5%BE%8C%E9%99%8D%E6%81%AF-%E7%BE%8E%E5%9B%9B%E5%A4%A7%E6%8C%87%E6%95%B8%E5%85%A8%E9%9D%A2%E4%B8%8B%E8%B7%8C-%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%BE%8C%E8%81%9A%E7%84%A6%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%B3%95%E8%AA%AA-234200417.html",
+      "publish_time_taipei": "2025-04-17 07:42"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0181",
+    "date": "2025-04-17",
+    "headline": "美股重挫、費半跌逾4%　台股開盤續跌78點",
+    "body": "鮑爾暗示推遲降息，加上川普關稅政策影響，美股四大指數16日全數走低，費半指數重挫4.10%。台股17日開盤下跌78.48點至19389.52點，權值股全數走低，當日將召開法說會的台積電開盤下跌3元至852元。",
+    "source": "今日新聞NOWnews",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-17_10:04:37.273",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E9%87%8D%E6%8C%AB-%E8%B2%BB%E5%8D%8A%E8%B7%8C%E9%80%BE4-%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E7%BA%8C%E8%B7%8C78%E9%BB%9E-010308387.html",
+      "publish_time_taipei": "2025-04-17 09:03"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0184",
+    "date": "2025-04-17",
+    "headline": "台積電第一季每股賺13.94元 年增逾六成",
+    "body": "台積電公布2025年第一季財報，營收8392.5億元、稅後純益3615.6億元，EPS13.94元；營收年增41.6%、純益年增60.3%，但受淡季影響季減3.4%與3.5%。股價收跌0.94%至847元。",
+    "source": "今日新聞NOWNEWS",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_ce9d6ccccaa484ba1878157d",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%AC%AC-%E5%AD%A3%E6%AF%8F%E8%82%A1%E8%B3%BA13-94%E5%85%83-%E5%B9%B4%E5%A2%9E%E9%80%BE%E5%85%AD%E6%88%90-054542159.html",
+      "publish_time_taipei": "2025-04-17 13:45"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0185",
+    "date": "2025-04-17",
+    "headline": "鴻海被關稅風暴洗臉...劉揚偉說真話「難免受影響」：但我們準備得早！",
+    "body": "鴻海董事長劉揚偉17日出席工業總會會員大會，坦言美國關稅政策「不可能不受影響」，但強調公司4、5年前已預見製造業區域化並提前全球布局，衝擊相對較小。他指客戶最擔心關稅最終如何定案的不確定性。鴻海股價清明連假後曾跌至112.5元近一年新低，17日收134.5元。",
+    "source": "FTNN新聞網",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2317",
+    "source_ref": {
+      "uid": "2025-04-17_21:19:54.182",
+      "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E8%A2%AB%E9%97%9C%E7%A8%85%E9%A2%A8%E6%9A%B4%E6%B4%97%E8%87%89-%E5%8A%89%E6%8F%9A%E5%81%89%E8%AA%AA%E7%9C%9F%E8%A9%B1-%E9%9B%A3%E5%85%8D%E5%8F%97%E5%BD%B1%E9%9F%BF-%E4%BD%86%E6%88%91%E5%80%91%E6%BA%96%E5%82%99%E5%BE%97%E6%97%A9-124400287.html",
+      "publish_time_taipei": "2025-04-17 20:44"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

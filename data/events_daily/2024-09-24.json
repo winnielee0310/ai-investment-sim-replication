@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D096",
+    "date": "2024-09-24",
+    "headline": "永豐期貨：中國央行釋出政策利率，陸股飆漲激勵台股收高",
+    "body": "中國人行宣布降準、降息、調降存量房貸利率與頭期款比例等措施提振經濟，陸股應聲大漲；美國多位Fed官員亦支持年內再降息，激勵台股24日收高。",
+    "source": "財訊快報 • 1 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-24_16:23:50.376",
+      "url": "https://tw.news.yahoo.com/%E6%B0%B8%E8%B1%90%E6%9C%9F%E8%B2%A8-%E4%B8%AD%E5%9C%8B%E5%A4%AE%E8%A1%8C%E9%87%8B%E5%87%BA%E6%94%BF%E7%AD%96%E5%88%A9%E7%8E%87-%E9%99%B8%E8%82%A1%E9%A3%86%E6%BC%B2%E6%BF%80%E5%8B%B5%E5%8F%B0%E8%82%A1%E6%94%B6%E9%AB%98-073139671.html",
+      "publish_time_taipei": "2024-09-24 15:31"
+    }
+  },
+  {
+    "event_id": "D095",
+    "date": "2024-09-24",
+    "headline": "台股站上季線 外資買超105億元搶進金融航運",
+    "body": "台股24日在航運股與台積電、聯發科、鴻海帶動下收22431點，漲146點，站上季線，成交值3448億元；三大法人合計買超134億元，外資買超105億元，以金融與航運股為主。",
+    "source": "中央社 • 1 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-24_18:22:58.221",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%AB%99%E4%B8%8A%E5%AD%A3%E7%B7%9A-%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85105%E5%84%84%E5%85%83%E6%90%B6%E9%80%B2%E9%87%91%E8%9E%8D%E8%88%AA%E9%81%8B-093212401.html",
+      "publish_time_taipei": "2024-09-24 17:32"
+    }
+  },
+  {
+    "event_id": "D097",
+    "date": "2024-09-24",
+    "headline": "大摩：台積電2025年資本支出、CoWoS產能再衝 目標價升至1,280元",
+    "body": "摩根士丹利將台積電2025年資本支出預估由350億美元上調至380億美元，預期2025年底CoWoS月產能達8萬片，目標價由1220元升至1280元；台積電24日漲1%收987元。",
+    "source": "中時財經即時 • 5 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-09-25_03:06:07.148",
+      "url": "https://tw.news.yahoo.com/%E5%A4%A7%E6%91%A9-%E5%8F%B0%E7%A9%8D%E9%9B%BB2025%E5%B9%B4%E8%B3%87%E6%9C%AC%E6%94%AF%E5%87%BA-cowos%E7%94%A2%E8%83%BD%E5%86%8D%E8%A1%9D-%E7%9B%AE%E6%A8%99%E5%83%B9%E5%8D%87%E8%87%B31-280%E5%85%83-141504736.html",
+      "publish_time_taipei": "2024-09-24 22:15"
+    }
+  }
+]

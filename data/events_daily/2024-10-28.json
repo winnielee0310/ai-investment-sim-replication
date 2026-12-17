@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D183",
+    "date": "2024-10-28",
+    "headline": "台積電翻黑 台股開高走低收跌150點失守10日線",
+    "body": "台股28日開高走低，終場跌150.38點收23198.07點、失守10日線，成交3282.75億元；台積電早盤最高1080元，終場收1050元、跌1.41%，櫃買指數跌1.16%。",
+    "source": "中央社 • 27 分鐘前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-28_14:46:32.672",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%BF%BB%E9%BB%91-%E5%8F%B0%E8%82%A1%E9%96%8B%E9%AB%98%E8%B5%B0%E4%BD%8E%E6%94%B6%E8%B7%8C150%E9%BB%9E%E5%A4%B1%E5%AE%8810%E6%97%A5%E7%B7%9A-061946156.html",
+      "publish_time_taipei": "2024-10-28 14:19"
+    }
+  },
+  {
+    "event_id": "D185",
+    "date": "2024-10-28",
+    "headline": "【10月ETF風雲榜】又是「台積電ETF」的武林！　0052打敗0050暫奪第一",
+    "body": "CMoney統計至10月25日，當月績效前十大台股ETF均與台積電、半導體相關，0052單月漲9.43%居冠，0050列第十；分析師提醒美國大選可能使半導體轉弱。",
+    "source": "Yahoo奇摩股市 • 11 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "0050",
+    "source_ref": {
+      "uid": "2024-10-28_14:44:30.463",
+      "url": "https://tw.news.yahoo.com/%E3%80%9010%E6%9C%88etf%E9%A2%A8%E9%9B%B2%E6%A6%9C%E3%80%91%E5%8F%88%E6%98%AF%E3%80%8C%E5%8F%B0%E7%A9%8D%E9%9B%BBetf%E3%80%8D%E7%9A%84%E6%AD%A6%E6%9E%97%EF%BC%81-0052%E6%89%93%E6%95%970050%E6%9A%AB%E5%A5%AA%E7%AC%AC%E4%B8%80-063343469.html",
+      "publish_time_taipei": "2024-10-28 14:33"
+    }
+  },
+  {
+    "event_id": "D184",
+    "date": "2024-10-28",
+    "headline": "川普討錢台積電ADR跌3%　美股早盤靜待財報",
+    "body": "川普再度指控台灣搶走美國晶片產業並要求繳保護費，台積電ADR於28日美股早盤重跌約3%；美股主要指數則小幅上漲，國際油價大跌逾6%。",
+    "source": "今日新聞NOWnews • 1 小時前",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-10-28_23:40:18.218",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E8%A8%8E%E9%8C%A2%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C3-%E7%BE%8E%E8%82%A1%E6%97%A9%E7%9B%A4%E9%9D%9C%E5%BE%85%E8%B2%A1%E5%A0%B1-143535766.html",
+      "publish_time_taipei": "2024-10-28 22:35"
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "E003",
+    "date": "2024-07-18",
+    "headline": "美中晶片戰恐升級、川普批台搶生意 費半瀉近7%台積ADR跌近8%!",
+    "body": "美國傳將加強對中晶片管制，加上川普批評台灣，費城半導體指數重挫近7%，台積電ADR跌近8%。",
+    "source": "Newtalk新聞",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_35a08c22dec9c6e12d6fe7d9",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E4%B8%AD%E6%99%B6%E7%89%87%E6%88%B0%E6%81%90%E5%8D%87%E7%B4%9A-%E5%B7%9D%E6%99%AE%E6%89%B9%E5%8F%B0%E6%90%B6%E7%94%9F%E6%84%8F-%E8%B2%BB%E5%8D%8A%E7%80%89%E8%BF%917-%E5%8F%B0%E7%A9%8Dadr%E8%B7%8C%E8%BF%918-003745007.html",
+      "publish_time_taipei": "2024-07-18 08:37"
+    }
+  },
+  {
+    "event_id": "E004",
+    "date": "2024-07-18",
+    "headline": "台股收盤／台積電跌25元力守千金！指數跌371點至23398點",
+    "body": "台股盤中一度重挫逾600點，終場跌371點收23398點，台積電跌25元，勉強守住千元。",
+    "source": "三立新聞網 setn.com",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_29fa36548a9d97c20fca3194",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E7%9B%A4-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C25%E5%85%83%E5%8A%9B%E5%AE%88%E5%8D%83%E9%87%91-%E6%8C%87%E6%95%B8%E8%B7%8C371%E9%BB%9E%E8%87%B323398%E9%BB%9E-060016473.html",
+      "publish_time_taipei": "2024-07-18 14:10"
+    }
+  },
+  {
+    "event_id": "E005",
+    "date": "2024-07-18",
+    "headline": "台積電法說過關! 投信: 符合預期 跌深反彈機會增 下一個看輝達財報",
+    "body": "台積電法說會結果符合預期，投信認為跌深後反彈機會增加，下一個觀察重點為輝達財報。",
+    "source": "太報",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_81f7567446847dd0eb097df4",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%B3%95%E8%AA%AA%E9%81%8E%E9%97%9C-%E6%8A%95%E4%BF%A1-%E7%AC%A6%E5%90%88%E9%A0%90%E6%9C%9F-%E8%B7%8C%E6%B7%B1%E5%8F%8D%E5%BD%88%E6%A9%9F%E6%9C%83%E5%A2%9E-%E4%B8%8B-093308504.html",
+      "publish_time_taipei": "2024-07-18 17:33"
+    }
+  }
+]

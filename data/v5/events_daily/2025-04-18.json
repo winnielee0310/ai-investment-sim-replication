@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0186",
+    "date": "2025-04-18",
+    "headline": "盤前／川普砲轟鮑威爾美股下殺　台股開盤關鍵看它！",
+    "body": "川普再度砲轟鮑威爾不願降息，道瓊重挫527點、費半跌0.64%。台積電公布優異首季財報，但台積電期貨收平盤，台指期夜盤小跌2點。前一交易日三大法人賣超181.9億元，其中外資賣超136.2億元，期貨淨空單增加近3萬口。",
+    "source": "三立新聞網 setn.com",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-18_06:58:31.729",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E5%B7%9D%E6%99%AE%E7%A0%B2%E8%BD%9F%E9%AE%91%E5%A8%81%E7%88%BE%E7%BE%8E%E8%82%A1%E4%B8%8B%E6%AE%BA-%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E9%97%9C%E9%8D%B5%E7%9C%8B%E5%AE%83-225000469.html",
+      "publish_time_taipei": "2025-04-18 06:50"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0187",
+    "date": "2025-04-18",
+    "headline": "川普痛批Fed主席！美股道瓊跌527點輝達續挫 台積電ADR漲0.05%",
+    "body": "美股4月17日走勢分歧，道瓊指數下跌527.16點或1.33%，收39142.23點，道指與那指均連3天收跌；標普500小漲0.13%，費城半導體指數跌0.64%，輝達續挫2.93%，台積電ADR漲0.05%。川普批評Fed主席鮑爾動作太慢，並稱與日本會談取得重大進展、預計與中國達成貿易協議。",
+    "source": "新頭殼",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-18_08:36:12.744",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E7%97%9B%E6%89%B9fed%E4%B8%BB%E5%B8%AD-%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E8%B7%8C527%E9%BB%9E%E8%BC%9D%E9%81%94%E7%BA%8C%E6%8C%AB-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B20-05-231313000.html",
+      "publish_time_taipei": "2025-04-18 07:13"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0188",
+    "date": "2025-04-18",
+    "headline": "記憶體兩樣情？三大法人狙殺「這檔」1.2萬張　台積電創「最強Q1」仍遭砍61.5億",
+    "body": "台積電17日法說會公布2025年第一季營收約8392.5億元、稅後淨利3615.6億元，創同期新高；預估第二季營收284億至292億美元，季增約11.2%至14.3%，全年資本支出維持380億至420億美元。18日股價漲3元收850元，惟三大法人合計賣超7212張、約61.5億元。",
+    "source": "FTNN新聞網",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2025-04-18_23:24:26.423",
+      "url": "https://tw.news.yahoo.com/%E8%A8%98%E6%86%B6%E9%AB%94%E5%85%A9%E6%A8%A3%E6%83%85-%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E7%8B%99%E6%AE%BA-%E9%80%99%E6%AA%94-1-2%E8%90%AC%E5%BC%B5-134500877.html",
+      "publish_time_taipei": "2025-04-18 21:45"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

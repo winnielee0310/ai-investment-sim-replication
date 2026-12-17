@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D124",
+    "date": "2024-10-05",
+    "headline": "美非農就業報告優預期　道瓊再創新高、台積電ADR漲0.94％",
+    "body": "美國9月非農就業增加25.4萬人，遠超預期的15萬人，失業率降至4.1%；美股4日收高，道瓊漲341點再創新高，那指漲1.22%，費半漲1.59%，台積電ADR漲0.94%。",
+    "source": "中廣新聞網 • 2 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-05_10:34:43.023",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E9%9D%9E%E8%BE%B2%E5%B0%B1%E6%A5%AD%E5%A0%B1%E5%91%8A%E5%84%AA%E9%A0%90%E6%9C%9F-%E9%81%93%E7%93%8A%E5%86%8D%E5%89%B5%E6%96%B0%E9%AB%98-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B20-94-003935696.html",
+      "publish_time_taipei": "2024-10-05 08:39"
+    }
+  },
+  {
+    "event_id": "D126",
+    "date": "2024-10-05",
+    "headline": "航運股重挫9%　台股市值一週蒸發1.5兆",
+    "body": "台股本週僅3個交易日，全週下跌520點、跌幅2.28%，週線連4紅止步，上市總市值蒸發約1.5兆元；航運類指數跌9.07%最多，三大法人本週合計賣超871.89億元。",
+    "source": "今日新聞NOWnews • 27 分鐘前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-05_16:49:45.895",
+      "url": "https://tw.news.yahoo.com/%E8%88%AA%E9%81%8B%E8%82%A1%E9%87%8D%E6%8C%AB9-%E5%8F%B0%E8%82%A1%E5%B8%82%E5%80%BC-%E9%80%B1%E8%92%B8%E7%99%BC1-5%E5%85%86-082303741.html",
+      "publish_time_taipei": "2024-10-05 16:23"
+    }
+  },
+  {
+    "event_id": "D125",
+    "date": "2024-10-05",
+    "headline": "台積電股價回測季線 股東人數回升中止連3週降",
+    "body": "台積電本週一度跌破千元至957元，終場收977元，單週跌23元、市值縮水5964億元；投資人逢低承接，股東人數回升至147萬577人，單週增加1萬6820人，中止連3週下滑。",
+    "source": "中央社 • 29 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-10-05_18:02:34.074",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%82%A1%E5%83%B9%E5%9B%9E%E6%B8%AC%E5%AD%A3%E7%B7%9A-%E8%82%A1%E6%9D%B1%E4%BA%BA%E6%95%B8%E5%9B%9E%E5%8D%87%E4%B8%AD%E6%AD%A2%E9%80%A33%E9%80%B1%E9%99%8D-093341600.html",
+      "publish_time_taipei": "2024-10-05 17:33"
+    }
+  }
+]

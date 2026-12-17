@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "E075",
+    "date": "2024-08-23",
+    "headline": "Fed主席演說前夕美股收黑科技股領跌 台積電ADR跌2.92％",
+    "body": "鮑爾演說前夕科技股領跌，美股收黑，台積電ADR跌2.92%。",
+    "source": "中廣新聞網",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_914cb80119a75918483779be",
+      "url": "https://tw.news.yahoo.com/fed%E4%B8%BB%E5%B8%AD%E6%BC%94%E8%AA%AA%E5%89%8D%E5%A4%95%E7%BE%8E%E8%82%A1%E6%94%B6%E9%BB%91%E7%A7%91%E6%8A%80%E8%82%A1%E9%A0%98%E8%B7%8C-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C2-92-222257043.html",
+      "publish_time_taipei": "2024-08-23 06:22"
+    }
+  },
+  {
+    "event_id": "E076",
+    "date": "2024-08-23",
+    "headline": "盤中下挫逾200點 台股終場回升小漲9點、台積電收949元",
+    "body": "台股盤中一度下挫逾200點，終場回升小漲9點，台積電收949元。",
+    "source": "民視",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_40dbd0a263f7f3f445b179ad",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E4%B8%AD%E4%B8%8B%E6%8C%AB%E9%80%BE200%E9%BB%9E-%E5%8F%B0%E8%82%A1%E7%B5%82%E5%A0%B4%E5%9B%9E%E5%8D%87%E5%B0%8F%E6%BC%B29%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%94%B6949%E5%85%83-054556818.html",
+      "publish_time_taipei": "2024-08-23 13:45"
+    }
+  },
+  {
+    "event_id": "E077",
+    "date": "2024-08-23",
+    "headline": "美聯準會主席稱降息「時機已到」 美股開盤走揚",
+    "body": "聯準會主席鮑爾在傑克森霍爾年會表示「政策調整的時候到了」，美股開盤走揚。",
+    "source": "中央廣播電台",
+    "type": "positive",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_46651b4e35e24e175ebe6aaa",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%81%AF%E6%BA%96%E6%9C%83%E4%B8%BB%E5%B8%AD%E7%A8%B1%E9%99%8D%E6%81%AF-%E6%99%82%E6%A9%9F%E5%B7%B2%E5%88%B0-%E7%BE%8E%E8%82%A1%E9%96%8B%E7%9B%A4%E8%B5%B0%E6%8F%9A-145925114.html",
+      "publish_time_taipei": "2024-08-23 22:59"
+    }
+  }
+]

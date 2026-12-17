@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0270",
+    "date": "2025-05-13",
+    "headline": "開盤／美中休戰 台股強彈漲近5百點 回補川普缺口！台積電噴漲33元",
+    "body": "美中於日內瓦達成協議，美方對中關稅由145%降至30%，中方對美由125%降至10%。美股道瓊漲1,160點、費半漲逾7%。台股13日開盤大漲496.74點至21,626.28點，回補21,298點缺口，台積電一度漲33元至990元；外資前一日買超166億元。",
+    "source": "三立新聞網 setn.com",
+    "type": "positive",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_27e45636bf7d8bdb71235e4d",
+      "url": "https://tw.news.yahoo.com/%E9%96%8B%E7%9B%A4-%E7%BE%8E%E4%B8%AD%E4%BC%91%E6%88%B0-%E5%8F%B0%E8%82%A1%E5%BC%B7%E5%BD%88%E6%BC%B2%E8%BF%915%E7%99%BE%E9%BB%9E-%E5%9B%9E%E8%A3%9C%E5%B7%9D%E6%99%AE%E7%BC%BA%E5%8F%A3-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%99%B4%E6%BC%B233%E5%85%83-011000528.html",
+      "publish_time_taipei": "2025-05-13 09:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0271",
+    "date": "2025-05-13",
+    "headline": "永豐期貨：美中關稅停火90天，台股回補川普缺口",
+    "body": "美中發布聯合聲明互降關稅並停火90天，台股5月13日上漲415.1點，收21330.14點，成交量3981.44億元，封閉川普缺口。三大法人買超189.55億元，外資台指期淨空單增至36513口。",
+    "source": "財訊快報",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-05-13_15:38:08.612",
+      "url": "https://tw.news.yahoo.com/%E6%B0%B8%E8%B1%90%E6%9C%9F%E8%B2%A8-%E7%BE%8E%E4%B8%AD%E9%97%9C%E7%A8%85%E5%81%9C%E7%81%AB90%E5%A4%A9-%E5%8F%B0%E8%82%A1%E5%9B%9E%E8%A3%9C%E5%B7%9D%E6%99%AE%E7%BC%BA%E5%8F%A3-072508259.html",
+      "publish_time_taipei": "2025-05-13 15:25"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0272",
+    "date": "2025-05-13",
+    "headline": "股東嗨翻！　台積電配息「調高至5元」9/16除息",
+    "body": "台積電13日召開董事會，第一季合併營收8392億5千萬元，稅後純益3615億6千萬元，EPS為13.94元。首季每股現金股利由4.5元調高至5元，9月16日除息、10月9日發放。董事會另核准約152億美元資本預算，並宣布出售設備予世界先進，總額上看7300萬美元。13日股價為969元。",
+    "source": "TVBS新聞網",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2025-05-13_22:27:38.183",
+      "url": "https://tw.news.yahoo.com/%E8%82%A1%E6%9D%B1%E5%97%A8%E7%BF%BB-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%85%8D%E6%81%AF-%E8%AA%BF%E9%AB%98%E8%87%B35%E5%85%83-9-16%E9%99%A4%E6%81%AF-132733964.html",
+      "publish_time_taipei": "2025-05-13 21:54"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D114",
+    "date": "2024-10-01",
+    "headline": "市場冷靜看待Fed主席暗示不激進降息 美股多收漲",
+    "body": "Fed主席鮑爾暗示不急於進一步降息，美股30日尾盤反彈，道瓊漲17點收42330點、標普收5762點，雙創收盤新高；那指漲0.38%，費半則跌0.85%。",
+    "source": "中央社 • 31 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-01_06:52:04.020",
+      "url": "https://tw.news.yahoo.com/%E5%B8%82%E5%A0%B4%E5%86%B7%E9%9D%9C%E7%9C%8B%E5%BE%85fed%E4%B8%BB%E5%B8%AD%E6%9A%97%E7%A4%BA%E4%B8%8D%E6%BF%80%E9%80%B2%E9%99%8D%E6%81%AF-%E7%BE%8E%E8%82%A1%E5%A4%9A%E6%94%B6%E6%BC%B2-222053168.html",
+      "publish_time_taipei": "2024-10-01 06:20"
+    }
+  },
+  {
+    "event_id": "D115",
+    "date": "2024-10-01",
+    "headline": "台股重回季線 短線整理關注台積電法說會",
+    "body": "權值股反彈帶動台股1日漲165.85點收22390點，回到季線之上，成交值2864億元；三大法人合計賣超134.9億元，法人認為短線將區間整理，需待台積電10月17日法說會。",
+    "source": "中央社 • 1 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-01_20:27:02.933",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%87%8D%E5%9B%9E%E5%AD%A3%E7%B7%9A-%E7%9F%AD%E7%B7%9A%E6%95%B4%E7%90%86%E9%97%9C%E6%B3%A8%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%B3%95%E8%AA%AA%E6%9C%83-110608843.html",
+      "publish_time_taipei": "2024-10-01 19:06"
+    }
+  },
+  {
+    "event_id": "D116",
+    "date": "2024-10-01",
+    "headline": "山陀兒颱風來襲10/2台北市停班 台股休市、5檔個股除權息順延一天",
+    "body": "強烈颱風山陀兒逼近，全台各縣市宣布10月2日停班停課；證交所表示台股集中市場2日全日休市，期貨與台北外匯市場同步休市，交割與5檔標的除權息皆順延1天。",
+    "source": "新頭殼 • 3 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-02_01:18:43.384",
+      "url": "https://tw.news.yahoo.com/%E5%B1%B1%E9%99%80%E5%85%92%E9%A2%B1%E9%A2%A8%E4%BE%86%E8%A5%B210-2%E5%8F%B0%E5%8C%97%E5%B8%82%E5%81%9C%E7%8F%AD-%E5%8F%B0%E8%82%A1%E4%BC%91%E5%B8%82-5%E6%AA%94%E5%80%8B%E8%82%A1%E9%99%A4%E6%AC%8A%E6%81%AF%E9%A0%86%E5%BB%B6-%E5%A4%A9-140148419.html",
+      "publish_time_taipei": "2024-10-01 22:01"
+    }
+  }
+]

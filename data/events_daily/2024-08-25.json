@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D025",
+    "date": "2024-08-25",
+    "headline": "聯準會降息態度、輝達財報牽動台股情緒",
+    "body": "台股本週回檔191.28點，日均量3277億元；外資本週賣超123.8億元、自營商賣超370.7億元，投信連12週買超110億元，法人稱市場聚焦28日輝達財報。",
+    "source": "今日新聞NOWNEWS",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_1f6d87c20011ea130e9ee125",
+      "url": "https://tw.news.yahoo.com/%E8%81%AF%E6%BA%96%E6%9C%83%E9%99%8D%E6%81%AF%E6%85%8B%E5%BA%A6-%E8%BC%9D%E9%81%94%E8%B2%A1%E5%A0%B1%E7%89%BD%E5%8B%95%E5%8F%B0%E8%82%A1%E6%83%85%E7%B7%92-032643069.html",
+      "publish_time_taipei": "2024-08-25 11:26"
+    }
+  },
+  {
+    "event_id": "D026",
+    "date": "2024-08-25",
+    "headline": "IMF估台灣人均GDP達34430美元超越南韓 外媒：「財富之島」多靠台積電",
+    "body": "IMF預測台灣今年人均GDP達34430美元，超越南韓的34160美元；韓媒指台積電推升台灣薪資、房地產與個人財富，英媒並形容台灣為「財富之島」。",
+    "source": "CTWANT",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_20738764f640ddda775d2d1d",
+      "url": "https://tw.news.yahoo.com/imf%E4%BC%B0%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%9D%87gdp%E9%81%9434430%E7%BE%8E%E5%85%83%E8%B6%85%E8%B6%8A%E5%8D%97%E9%9F%93-%E5%A4%96%E5%AA%92-%E8%B2%A1%E5%AF%8C%E4%B9%8B%E5%B3%B6-%E5%A4%9A%E9%9D%A0%E5%8F%B0%E7%A9%8D%E9%9B%BB-093448486.html",
+      "publish_time_taipei": "2024-08-25 17:34"
+    }
+  }
+]

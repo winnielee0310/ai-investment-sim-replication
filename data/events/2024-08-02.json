@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "E030",
+    "date": "2024-08-02",
+    "headline": "製造業數據疲軟＋初領失業金人數飆 美股四大指數全面收黑",
+    "body": "美國製造業數據疲軟、初領失業金人數攀升，經濟衰退疑慮升溫，美股四大指數全面收黑，費半重挫逾7%。",
+    "source": "民視",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_25ed5610352363c2a907b760",
+      "url": "https://tw.news.yahoo.com/%E8%A3%BD%E9%80%A0%E6%A5%AD%E6%95%B8%E6%93%9A%E7%96%B2%E8%BB%9F-%E5%88%9D%E9%A0%98%E5%A4%B1%E6%A5%AD%E9%87%91%E4%BA%BA%E6%95%B8%E9%A3%86-%E7%BE%8E%E8%82%A1%E5%9B%9B%E5%A4%A7%E6%8C%87%E6%95%B8%E5%85%A8%E9%9D%A2%E6%94%B6%E9%BB%91-224026691.html",
+      "publish_time_taipei": "2024-08-02 06:40"
+    }
+  },
+  {
+    "event_id": "E031",
+    "date": "2024-08-02",
+    "headline": "創收盤最大跌點！台股崩跌1004點收21638點 台積電重摔57元",
+    "body": "台股崩跌1004點收21638點，創當時史上收盤最大跌點，台積電重挫57元。",
+    "source": "台視新聞網",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_e48ce2e258c7ccc8e28b16ff",
+      "url": "https://tw.news.yahoo.com/%E5%89%B5%E6%94%B6%E7%9B%A4%E6%9C%80%E5%A4%A7%E8%B7%8C%E9%BB%9E-%E5%8F%B0%E8%82%A1%E5%B4%A9%E8%B7%8C1004%E9%BB%9E%E6%94%B621638%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%87%8D%E6%91%9457%E5%85%83-063820204.html",
+      "publish_time_taipei": "2024-08-02 14:38"
+    }
+  },
+  {
+    "event_id": "E032",
+    "date": "2024-08-02",
+    "headline": "外資賣超966億元爆史上最大 大賣ETF、鴻海和台積電",
+    "body": "外資單日賣超966億元創歷史新高，大賣ETF、鴻海與台積電。",
+    "source": "中央社",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "0050",
+    "source_ref": {
+      "uid": "backfill_9386cd2bbe942c8905694ad6",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E8%B3%A3%E8%B6%85966%E5%84%84%E5%85%83%E7%88%86%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%A4%A7-%E5%A4%A7%E8%B3%A3etf-%E9%B4%BB%E6%B5%B7%E5%92%8C%E5%8F%B0%E7%A9%8D%E9%9B%BB-100910942.html",
+      "publish_time_taipei": "2024-08-02 18:09"
+    }
+  }
+]

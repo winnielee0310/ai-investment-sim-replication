@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D069",
+    "date": "2024-09-13",
+    "headline": "市場預期聯準會將降息 美股多收紅、台積電ADR上漲1.07％",
+    "body": "市場預期聯準會下週降息1碼，美股12日多收紅，道瓊漲235點收41096點，標普漲0.75%、那指漲1%，費半則小跌0.24%；台積電ADR上漲1.07%。",
+    "source": "民視",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_a47f30b86756688347581df1",
+      "url": "https://tw.news.yahoo.com/%E5%B8%82%E5%A0%B4%E9%A0%90%E6%9C%9F%E8%81%AF%E6%BA%96%E6%9C%83%E5%B0%87%E9%99%8D%E6%81%AF-%E7%BE%8E%E8%82%A1%E5%A4%9A%E6%94%B6%E7%B4%85-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E4%B8%8A%E6%BC%B21-07-224646539.html",
+      "publish_time_taipei": "2024-09-13 06:46"
+    }
+  },
+  {
+    "event_id": "D067",
+    "date": "2024-09-13",
+    "headline": "台積電領軍 台股漲106點",
+    "body": "台股13日開高震盪，傳產等中小型股走強，加權指數終場漲106點收21759點，收復半年線，週線上漲324點；三大法人合計買超32.84億元，台積電漲0.74%收947元。",
+    "source": "中華日報 • 9 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-14_06:13:11.273",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%A0%98%E8%BB%8D-%E5%8F%B0%E8%82%A1%E6%BC%B2106%E9%BB%9E-131347152.html",
+      "publish_time_taipei": "2024-09-13 21:13"
+    }
+  },
+  {
+    "event_id": "D068",
+    "date": "2024-09-13",
+    "headline": "高盛科技峰會／關注台積電「五大重點」潛力十足 目標價上看1230元",
+    "body": "高盛舉辦科技峰會，指市場關注台積電AI需求、產能、定價與長期營收目標等五大重點，看好其AI與HPC長期成長潛力，維持「買進」評等與目標價1230元。",
+    "source": "聯合新聞網 • 6 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-09-14_03:25:30.175",
+      "url": "https://tw.news.yahoo.com/%E9%AB%98%E7%9B%9B%E7%A7%91%E6%8A%80%E5%B3%B0%E6%9C%83-%E9%97%9C%E6%B3%A8%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E4%BA%94%E5%A4%A7%E9%87%8D%E9%BB%9E-%E6%BD%9B%E5%8A%9B%E5%8D%81%E8%B6%B3-%E7%9B%AE%E6%A8%99%E5%83%B9%E4%B8%8A%E7%9C%8B1230%E5%85%83-135353582.html",
+      "publish_time_taipei": "2024-09-13 21:53"
+    }
+  }
+]

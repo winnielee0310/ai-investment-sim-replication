@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "E060",
+    "date": "2024-08-16",
+    "headline": "零售銷售數據亮眼減輕衰退疑慮 美股收紅、費半大漲4.87％",
+    "body": "美國7月零售銷售優於預期，衰退疑慮減輕，美股收紅，費半大漲4.87%。",
+    "source": "民視",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_59c20436698c37649f595846",
+      "url": "https://tw.news.yahoo.com/%E9%9B%B6%E5%94%AE%E9%8A%B7%E5%94%AE%E6%95%B8%E6%93%9A%E4%BA%AE%E7%9C%BC%E6%B8%9B%E8%BC%95%E8%A1%B0%E9%80%80%E7%96%91%E6%85%AE-%E7%BE%8E%E8%82%A1%E6%94%B6%E7%B4%85-%E8%B2%BB%E5%8D%8A%E5%A4%A7%E6%BC%B24-87-221937516.html",
+      "publish_time_taipei": "2024-08-16 06:19"
+    }
+  },
+  {
+    "event_id": "E061",
+    "date": "2024-08-16",
+    "headline": "台積電勁揚收當日最高 台股終場漲454點挺進季線",
+    "body": "台積電收當日最高價，台股大漲454點逼近季線。",
+    "source": "中央社",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_7c41710e75a3eda2a503244f",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8B%81%E6%8F%9A%E6%94%B6%E7%95%B6%E6%97%A5%E6%9C%80%E9%AB%98-%E5%8F%B0%E8%82%A1%E7%B5%82%E5%A0%B4%E6%BC%B2454%E9%BB%9E%E6%8C%BA%E9%80%B2%E5%AD%A3%E7%B7%9A-061138747.html",
+      "publish_time_taipei": "2024-08-16 14:11"
+    }
+  },
+  {
+    "event_id": "E062",
+    "date": "2024-08-16",
+    "headline": "三大法人同步買超541億元 外資回補453億元",
+    "body": "三大法人同步買超541億元，外資回補453億元。",
+    "source": "中央社",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_c7646e4caa781a1443fd3fd8",
+      "url": "https://tw.news.yahoo.com/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%90%8C%E6%AD%A5%E8%B2%B7%E8%B6%85541%E5%84%84%E5%85%83-%E5%A4%96%E8%B3%87%E5%9B%9E%E8%A3%9C453%E5%84%84%E5%85%83-084133670.html",
+      "publish_time_taipei": "2024-08-16 16:41"
+    }
+  }
+]

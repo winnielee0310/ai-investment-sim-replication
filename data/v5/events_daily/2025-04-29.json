@@ -1,0 +1,82 @@
+[
+  {
+    "event_id": "V5-0220",
+    "date": "2025-04-29",
+    "headline": "盤前／輝達下挫成隱憂　台股開盤守2萬大關?",
+    "body": "美國科技巨頭本週密集公布財報，美股高檔震盪，道瓊漲0.28%、那斯達克跌0.1%、費半跌0.38%。輝達受華為昇騰910D晶片消息影響下跌2.05%。台指期夜盤小漲5點，台積電期貨跌2元。台股前日大漲161.68點，收20034.41點，重返2萬點。",
+    "source": "三立新聞網 setn.com",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-29_07:25:02.456",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E8%BC%9D%E9%81%94%E4%B8%8B%E6%8C%AB%E6%88%90%E9%9A%B1%E6%86%82-%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E5%AE%882%E8%90%AC%E5%A4%A7%E9%97%9C-223100475.html",
+      "publish_time_taipei": "2025-04-29 06:31"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0221",
+    "date": "2025-04-29",
+    "headline": "台股權值股小漲待補量，中小型股創高及跌深輪彈",
+    "body": "台股週一跟隨美股彈升，台達電、廣達、鴻海等權值股上漲，跌深的CPO及半導體設備反彈，加權指數收漲161.68點至20034.41點，重返2萬點，成交量2158.92億元。上週週線收紅477.7點，融資餘額降至約2050億元。美股四大指數上週週線全面收高，費半週漲逾10%。",
+    "source": "財訊快報",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-29_09:08:21.881",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%AC%8A%E5%80%BC%E8%82%A1%E5%B0%8F%E6%BC%B2%E5%BE%85%E8%A3%9C%E9%87%8F-%E4%B8%AD%E5%B0%8F%E5%9E%8B%E8%82%A1%E5%89%B5%E9%AB%98%E5%8F%8A%E8%B7%8C%E6%B7%B1%E8%BC%AA%E5%BD%88-230448254.html",
+      "publish_time_taipei": "2025-04-29 07:04"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0222",
+    "date": "2025-04-29",
+    "headline": "【4月台股ETF風雲榜】股災害60檔全倒！ 00878、00713入列「20大受災戶」",
+    "body": "台股4月股災，60檔台股ETF全數下跌。擁有172萬股民的國泰永續高股息（00878）列跌幅第十九名，元大台灣高息低波（00713）列第二十名，前20名幾乎都是高股息ETF。富邦台灣中小（00733）跌幅居首，單月跌幅為00878的兩倍。分析師林友銘主張持續定期定額扣款。",
+    "source": "Yahoo奇摩股市",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2025-04-29_17:42:14.390",
+      "url": "https://tw.news.yahoo.com/%E3%80%904%E6%9C%88%E5%8F%B0%E8%82%A1etf%E9%A2%A8%E9%9B%B2%E6%A6%9C%E3%80%91%E8%82%A1%E7%81%BD%E5%AE%B360%E6%AA%94%E5%85%A8%E5%80%92%EF%BC%81-00878%E3%80%8100713%E5%85%A5%E5%88%97%E3%80%8C20%E5%A4%A7%E5%8F%97%E7%81%BD%E6%88%B6%E3%80%8D-093303466.html",
+      "publish_time_taipei": "2025-04-29 17:33"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0223",
+    "date": "2025-04-29",
+    "headline": "0050、0056今年來淨申購雙破千億 佔全體台股ETF買盤約六成",
+    "body": "台股受美國關稅議題影響修正，證交所統計今年來至4月28日，0056淨申購1,050億元，規模逆勢創新高；與0050合計2,349億元，占全體台股ETF約59.5%。元大投信官網顯示0056帳上可分配收益4.12元、資本平準金3.01元。",
+    "source": "Newtalk新聞",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "0056",
+    "source_ref": {
+      "uid": "backfill_c2d31af6777ebab3a6d1a6c4",
+      "url": "https://tw.news.yahoo.com/0050-0056%E4%BB%8A%E5%B9%B4%E4%BE%86%E6%B7%A8%E7%94%B3%E8%B3%BC%E9%9B%99%E7%A0%B4%E5%8D%83%E5%84%84-%E4%BD%94%E5%85%A8%E9%AB%94%E5%8F%B0%E8%82%A1etf%E8%B2%B7%E7%9B%A4%E7%B4%84%E5%85%AD%E6%88%90-093314908.html",
+      "publish_time_taipei": "2025-04-29 17:33"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0224",
+    "date": "2025-04-29",
+    "headline": "快訊／46萬股東注意！國泰金配息出來了「每單位3.5元」殖利率6.28％",
+    "body": "國泰金（2882）4月29日公布股利政策，每股配發3.5元現金股息，為近3年高點，以當日股價55.7元換算殖利率6.28%。公司另預告6月13日股東會擬辦理現金增資，發行股數不超過150萬張，價格與募資金額未定，擬授權董事會依市況調整。",
+    "source": "FTNN新聞網",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "2882",
+    "source_ref": {
+      "uid": "2025-04-29_19:30:03.723",
+      "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-46%E8%90%AC%E8%82%A1%E6%9D%B1%E6%B3%A8%E6%84%8F-%E5%9C%8B%E6%B3%B0%E9%87%91%E9%85%8D%E6%81%AF%E5%87%BA%E4%BE%86%E4%BA%86-%E6%AF%8F%E5%96%AE%E4%BD%8D3-5%E5%85%83-104600088.html",
+      "publish_time_taipei": "2025-04-29 18:46"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

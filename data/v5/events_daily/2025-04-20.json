@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "V5-0192",
+    "date": "2025-04-20",
+    "headline": "聯發科法說接棒台股Q2可期?　投信：別忘記232條款的調查",
+    "body": "台積電釋出第二季佳音，聯發科30日法說可望跟進，關稅帶動提前拉貨挹注電子業。安聯投信指短線多已反應對等關稅利空，但232條款對半導體與生技製藥的調查結果及川普後續作為影響重大；台股反彈但價漲量縮，短期均線仍有反壓。",
+    "source": "太報",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-20_08:31:45.968",
+      "url": "https://tw.news.yahoo.com/%E8%81%AF%E7%99%BC%E7%A7%91%E6%B3%95%E8%AA%AA%E6%8E%A5%E6%A3%92%E5%8F%B0%E8%82%A1q2%E5%8F%AF%E6%9C%9F-%E6%8A%95%E4%BF%A1-%E5%88%A5%E5%BF%98%E8%A8%98232%E6%A2%9D%E6%AC%BE%E7%9A%84%E8%AA%BF%E6%9F%A5-222000190.html",
+      "publish_time_taipei": "2025-04-20 06:20"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0193",
+    "date": "2025-04-20",
+    "headline": "川普逼降息竟是這原因！Fed恐陷兩難「最慘情境下再釀全球股災」台股接下來可能這樣走",
+    "body": "美國總統川普揚言開除聯準會主席鮑爾，批評其降息「遲到且犯錯」，市場對通膨與經濟停滯的雙重打擊憂心加劇。鮑爾主席任期至2026年5月，財長貝森特曾警告勿解僱鮑爾。克魯曼警告關稅恐引發衰退，干預Fed可能重演1970年代停滯性通膨。",
+    "source": "中時財經即時",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-20_14:34:28.606",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E9%80%BC%E9%99%8D%E6%81%AF%E7%AB%9F%E6%98%AF%E9%80%99%E5%8E%9F%E5%9B%A0-fed%E6%81%90%E9%99%B7%E5%85%A9%E9%9B%A3-%E6%9C%80%E6%85%98%E6%83%85%E5%A2%83%E4%B8%8B%E5%86%8D%E9%87%80%E5%85%A8%E7%90%83%E8%82%A1%E7%81%BD-%E5%8F%B0%E8%82%A1%E6%8E%A5%E4%B8%8B%E4%BE%86%E5%8F%AF%E8%83%BD%E9%80%99%E6%A8%A3%E8%B5%B0-045236403.html",
+      "publish_time_taipei": "2025-04-20 12:52"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

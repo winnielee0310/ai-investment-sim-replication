@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D151",
+    "date": "2024-10-15",
+    "headline": "00878戶數首破30萬戶 小資族最愛 ETF買氣熱爆",
+    "body": "證交所統計，9月00878定期定額投資戶數首度突破30萬戶，達302879戶，單月增加7926戶；台積電仍居個股定期定額首位，但戶數減少2060戶。",
+    "source": "工商時報 • 2 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2024-10-15_05:59:08.054",
+      "url": "https://tw.news.yahoo.com/00878%E6%88%B6%E6%95%B8%E9%A6%96%E7%A0%B430%E8%90%AC%E6%88%B6-%E5%B0%8F%E8%B3%87%E6%97%8F%E6%9C%80%E6%84%9B-etf%E8%B2%B7%E6%B0%A3%E7%86%B1%E7%88%86-201000200.html",
+      "publish_time_taipei": "2024-10-15 04:10"
+    }
+  },
+  {
+    "event_id": "D150",
+    "date": "2024-10-15",
+    "headline": "AI吹響號角台積電鴻海勁揚 台股漲316點坐望23300點",
+    "body": "台積電ADR與輝達股價創高激勵，台股15日上漲316.75點收23292.04點，漲幅1.38%；台積電漲25元收1070元，逼近歷史高價1080元，鴻海大漲4.02%。",
+    "source": "中央社 • 17 分鐘前",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-15_14:49:49.868",
+      "url": "https://tw.news.yahoo.com/ai%E5%90%B9%E9%9F%BF%E8%99%9F%E8%A7%92%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%B4%BB%E6%B5%B7%E5%8B%81%E6%8F%9A-%E5%8F%B0%E8%82%A1%E6%BC%B2316%E9%BB%9E%E5%9D%90%E6%9C%9B23300%E9%BB%9E-063238946.html",
+      "publish_time_taipei": "2024-10-15 14:32"
+    }
+  }
+]

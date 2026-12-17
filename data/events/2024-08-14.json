@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "E054",
+    "date": "2024-08-14",
+    "headline": "PPI數據激勵美股收高 輝達飆漲6.53％、台積電ADR漲近3％",
+    "body": "美國PPI低於預期，通膨壓力減緩，輝達大漲6.53%，台積電ADR漲近3%。",
+    "source": "中廣新聞網",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_184ad5700750d09e3f4c0c7d",
+      "url": "https://tw.news.yahoo.com/ppi%E6%95%B8%E6%93%9A%E6%BF%80%E5%8B%B5%E7%BE%8E%E8%82%A1%E6%94%B6%E9%AB%98-%E8%BC%9D%E9%81%94%E9%A3%86%E6%BC%B26-53-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B2%E8%BF%913-224618040.html",
+      "publish_time_taipei": "2024-08-14 06:46"
+    }
+  },
+  {
+    "event_id": "E055",
+    "date": "2024-08-14",
+    "headline": "輝達漲勢激勵AI族群 台股收漲230.68點",
+    "body": "AI族群走強，台股上漲230點重回22000點。",
+    "source": "中央社",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_5404b4056dacd5336f6831bf",
+      "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E6%BC%B2%E5%8B%A2%E6%BF%80%E5%8B%B5ai%E6%97%8F%E7%BE%A4-%E5%8F%B0%E8%82%A1%E6%94%B6%E6%BC%B2230-68%E9%BB%9E-061713671.html",
+      "publish_time_taipei": "2024-08-14 14:17"
+    }
+  },
+  {
+    "event_id": "E056",
+    "date": "2024-08-14",
+    "headline": "第一大高股息ETF 00878發紅包！總計配74億元股息、平均每人可領5300元",
+    "body": "00878本次配息總額約74億元，平均每位受益人可領約5300元。",
+    "source": "太報",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "backfill_2f49c9e307c8b8470aeb8be7",
+      "url": "https://tw.news.yahoo.com/%E7%AC%AC-%E5%A4%A7%E9%AB%98%E8%82%A1%E6%81%AFetf-00878%E7%99%BC%E7%B4%85%E5%8C%85-%E7%B8%BD%E8%A8%88%E9%85%8D74%E5%84%84%E5%85%83%E8%82%A1%E6%81%AF-%E5%B9%B3%E5%9D%87%E6%AF%8F%E4%BA%BA%E5%8F%AF%E9%A0%985300%E5%85%83-025055947.html",
+      "publish_time_taipei": "2024-08-14 10:50"
+    }
+  }
+]

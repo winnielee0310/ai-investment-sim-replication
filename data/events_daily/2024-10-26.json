@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D179",
+    "date": "2024-10-26",
+    "headline": "外資買超179億元 買最多竟是它…星宇掛牌首日卻遭大賣",
+    "body": "台股25日收23348.45點，外資買超179.15億元，以緯創2萬1165張居冠，長榮航、華航次之，0050亦在買超前十；首日上市的星宇航空遭外資賣超9581張。",
+    "source": "聯合新聞網 • 1 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-26_07:00:35.323",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85179%E5%84%84%E5%85%83-%E8%B2%B7%E6%9C%80%E5%A4%9A%E7%AB%9F%E6%98%AF%E5%AE%83-%E6%98%9F%E5%AE%87%E6%8E%9B%E7%89%8C%E9%A6%96%E6%97%A5%E5%8D%BB%E9%81%AD%E5%A4%A7%E8%B3%A3-215611367.html",
+      "publish_time_taipei": "2024-10-26 05:56"
+    }
+  },
+  {
+    "event_id": "D178",
+    "date": "2024-10-26",
+    "headline": "美股漲跌互現　輝達市值一度超越蘋果、台積電ADR漲2.78%",
+    "body": "美股25日道瓊跌259.96點收42114.4點，那指漲0.56%創新高，費半漲1.07%，台積電ADR反彈2.78%；輝達盤中市值達3.53兆美元，一度超越蘋果居全球第一。",
+    "source": "中廣新聞網 • 30 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-26_09:10:55.962",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E6%BC%B2%E8%B7%8C%E4%BA%92%E7%8F%BE-%E8%BC%9D%E9%81%94%E5%B8%82%E5%80%BC-%E5%BA%A6%E8%B6%85%E8%B6%8A%E8%98%8B%E6%9E%9C-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B22-78-004037646.html",
+      "publish_time_taipei": "2024-10-26 08:40"
+    }
+  },
+  {
+    "event_id": "D180",
+    "date": "2024-10-26",
+    "headline": "台積電運動會撒12億紅包　93歲張忠謀成巨星：最嚴峻挑戰在眼前",
+    "body": "台積電26日舉辦運動會，每人紅包2萬元、總計約12億元；創辦人張忠謀致詞稱今年再創紀錄，但台積電已成兵家必爭之地、全球化已死，最嚴峻挑戰就在眼前。",
+    "source": "CTWANT • 1 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-10-26_13:59:20.947",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%81%8B%E5%8B%95%E6%9C%83%E6%92%9212%E5%84%84%E7%B4%85%E5%8C%85-93%E6%AD%B2%E5%BC%B5%E5%BF%A0%E8%AC%80%E6%88%90%E5%B7%A8%E6%98%9F-%E6%9C%80%E5%9A%B4%E5%B3%BB%E6%8C%91%E6%88%B0%E5%9C%A8%E7%9C%BC%E5%89%8D-034759435.html",
+      "publish_time_taipei": "2024-10-26 14:15"
+    }
+  }
+]

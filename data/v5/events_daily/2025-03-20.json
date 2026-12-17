@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0088",
+    "date": "2025-03-20",
+    "headline": "Fed維持今年降息預測，美股全面收紅，台股年線附近震盪",
+    "body": "聯準會維持利率不變，仍預測今年降息兩次，美股主要指數19日全面收紅，台指期夜盤漲0.69%。台股19日加權指數下跌310.84點、1.4%，收21960.83點，成交量3028.07億元。三大法人賣超390.83億元，其中外資賣超341.42億元，融資餘額連5日下降。",
+    "source": "財訊快報",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-20_08:43:51.773",
+      "url": "https://tw.news.yahoo.com/fed%E7%B6%AD%E6%8C%81%E4%BB%8A%E5%B9%B4%E9%99%8D%E6%81%AF%E9%A0%90%E6%B8%AC-%E7%BE%8E%E8%82%A1%E5%85%A8%E9%9D%A2%E6%94%B6%E7%B4%85-%E5%8F%B0%E8%82%A1%E5%B9%B4%E7%B7%9A%E9%99%84%E8%BF%91%E9%9C%87%E7%9B%AA-231918193.html",
+      "publish_time_taipei": "2025-03-20 07:19"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0089",
+    "date": "2025-03-20",
+    "headline": "Fed維持利率不變！美股齊揚 台股早盤飆漲逾300點 台積電漲至978元",
+    "body": "Fed維持利率不變，預計今年降息2次，鮑爾稱5月不急於降息。美股周三收紅，道瓊漲0.92%、那斯達克漲1.41%。台股3/20開高，最高漲355點至22315點，站上10日線；台積電前日收952元，今早最高漲至978元。",
+    "source": "太報",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_3802b87bc1e70065ce740f55",
+      "url": "https://tw.news.yahoo.com/fed%E7%B6%AD%E6%8C%81%E5%88%A9%E7%8E%87%E4%B8%8D%E8%AE%8A-%E7%BE%8E%E8%82%A1%E9%BD%8A%E6%8F%9A-%E5%8F%B0%E8%82%A1%E6%97%A9%E7%9B%A4%E9%A3%86%E6%BC%B2%E9%80%BE300%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%BC%B2%E8%87%B3978%E5%85%83-022622953.html",
+      "publish_time_taipei": "2025-03-20 10:26"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0090",
+    "date": "2025-03-20",
+    "headline": "GTC概念股反攻！台積電漲33元 台股勁揚416點重返年線",
+    "body": "聯準會維持利率不變並預計今年降息2次，帶動美股上攻，輝達GTC概念股反彈。台積電終場上漲33元、收985元，漲幅3.47%，站回年線約969元，帶動台股勁揚416點、收2萬2377點收復年線，成交值2701億元，外資及陸資買超218.3億元。",
+    "source": "中廣新聞網",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_07f7453957a4b4521e261c27",
+      "url": "https://tw.news.yahoo.com/gtc%E6%A6%82%E5%BF%B5%E8%82%A1%E5%8F%8D%E6%94%BB-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%BC%B233%E5%85%83-%E5%8F%B0%E8%82%A1%E5%8B%81%E6%8F%9A416%E9%BB%9E%E9%87%8D%E8%BF%94%E5%B9%B4%E7%B7%9A-075400429.html",
+      "publish_time_taipei": "2025-03-20 15:54"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D145",
+    "date": "2024-10-13",
+    "headline": "台積電法說會17日登場 法人關注5大重點",
+    "body": "台積電17日舉行法說會為本週台股焦點，法人關注第4季及明年營運動能、CoWoS擴產進度、先進製程漲價、對手外包，以及電價與碳費影響等5大重點。",
+    "source": "中央社 • 1 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-10-13_12:02:15.258",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%B3%95%E8%AA%AA%E6%9C%8317%E6%97%A5%E7%99%BB%E5%A0%B4-%E6%B3%95%E4%BA%BA%E9%97%9C%E6%B3%A85%E5%A4%A7%E9%87%8D%E9%BB%9E-024905308.html",
+      "publish_time_taipei": "2024-10-13 10:49"
+    }
+  },
+  {
+    "event_id": "D146",
+    "date": "2024-10-13",
+    "headline": "台股碎步上漲！市場靜待台積電法說　有望發揮穩盤作用",
+    "body": "台股上週收22901.64點，週漲598.93點、漲幅2.69%；永豐投顧指美國大選選情膠著，外資10月以來賣超上市股票417億元，但回補台積電逾3.2萬張。",
+    "source": "TVBS新聞網 • 34 分鐘前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-13_11:58:42.536",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%A2%8E%E6%AD%A5%E4%B8%8A%E6%BC%B2-%E5%B8%82%E5%A0%B4%E9%9D%9C%E5%BE%85%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%B3%95%E8%AA%AA-%E6%9C%89%E6%9C%9B%E7%99%BC%E6%8F%AE%E7%A9%A9%E7%9B%A4%E4%BD%9C%E7%94%A8-032459014.html",
+      "publish_time_taipei": "2024-10-13 11:24"
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D028",
+    "date": "2024-08-30",
+    "headline": "美股道瓊收漲再創新高！ 輝達重挫逾6％、台積電小跌0.03%",
+    "body": "美國第2季經濟成長優於預期，道瓊29日收漲逾200點再創新高；輝達財報未能消除成長放緩疑慮，股價重挫約6.4%，台積電ADR小跌0.03%收169.15美元。",
+    "source": "中廣新聞網",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_565a3e8818581b8f628eb3bf",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E6%94%B6%E6%BC%B2%E5%86%8D%E5%89%B5%E6%96%B0%E9%AB%98-%E8%BC%9D%E9%81%94%E9%87%8D%E6%8C%AB%E9%80%BE6-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B0%8F%E8%B7%8C0-03-005004749.html",
+      "publish_time_taipei": "2024-08-30 08:50"
+    }
+  },
+  {
+    "event_id": "D029",
+    "date": "2024-08-30",
+    "headline": "MSCI調整尾盤爆量 台股漲66點週線翻紅",
+    "body": "MSCI半年度調整盤後生效，台股尾盤爆出1175億元大量，加權指數漲66.24點收22268.09點，成交值4008億元，週線與月線同步翻紅，台積電收944元。",
+    "source": "中央社",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_121274e2206ec8677c7f0d82",
+      "url": "https://tw.news.yahoo.com/msci%E8%AA%BF%E6%95%B4%E5%B0%BE%E7%9B%A4%E7%88%86%E9%87%8F-%E5%8F%B0%E8%82%A1%E6%BC%B266%E9%BB%9E%E9%80%B1%E7%B7%9A%E7%BF%BB%E7%B4%85-060259983.html",
+      "publish_time_taipei": "2024-08-30 14:02"
+    }
+  },
+  {
+    "event_id": "D030",
+    "date": "2024-08-30",
+    "headline": "美國7月PCE符合預期 幾可確定聯準會下月降息",
+    "body": "美國7月PCE年增2.5%，與前月持平且優於預期的2.6%，更接近聯準會2%目標；英國金融時報指聯準會下月幾乎確定降息，剩下的問題是降息幅度。",
+    "source": "太報",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_07733bc61b041a70156891dc",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%9C%8B7%E6%9C%88pce%E7%AC%A6%E5%90%88%E9%A0%90%E6%9C%9F-%E5%B9%BE%E5%8F%AF%E7%A2%BA%E5%AE%9A%E8%81%AF%E6%BA%96%E6%9C%83%E4%B8%8B%E6%9C%88%E9%99%8D%E6%81%AF-132358319.html",
+      "publish_time_taipei": "2024-08-30 21:23"
+    }
+  }
+]

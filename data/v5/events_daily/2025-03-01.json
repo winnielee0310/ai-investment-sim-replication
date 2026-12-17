@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0025",
+    "date": "2025-03-01",
+    "headline": "川普關稅又來亂 全球股市倒一片",
+    "body": "川普關稅威脅再起，加上美國GDP修正值放緩至2.3％、初領失業救濟人數增幅創4個多月最大，2月27日美股四大指數全倒，費半崩跌6.09％，輝達大跌8.5％、市值跌破3兆美元。2月28日日經跌2.88％、韓股跌3.39％、恒指跌3.28％。",
+    "source": "工商時報",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-01_07:01:18.773",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E9%97%9C%E7%A8%85%E5%8F%88%E4%BE%86%E4%BA%82-%E5%85%A8%E7%90%83%E8%82%A1%E5%B8%82%E5%80%92-%E7%89%87-201000884.html",
+      "publish_time_taipei": "2025-03-01 04:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0026",
+    "date": "2025-03-01",
+    "headline": "川普、澤倫斯基會面衝突！　美股反漲「道瓊收高601點」",
+    "body": "美國1月PCE物價指數年增2.5%符合預期，核心PCE年增2.6%創2023年6月以來新低，強化降息預期。美股四大指數全面上漲逾1%，道瓊漲601點收43,840點，費半漲1.71%，輝達反彈3.87%，台積電ADR收跌0.31%。美烏礦產協議破局，川普與澤倫斯基會面衝突。",
+    "source": "民視",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-01_08:45:57.179",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE-%E6%BE%A4%E5%80%AB%E6%96%AF%E5%9F%BA%E6%9C%83%E9%9D%A2%E8%A1%9D%E7%AA%81-%E7%BE%8E%E8%82%A1%E5%8F%8D%E6%BC%B2-%E9%81%93%E7%93%8A%E6%94%B6%E9%AB%98601%E9%BB%9E-234020809.html",
+      "publish_time_taipei": "2025-03-01 07:40"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0027",
+    "date": "2025-03-01",
+    "headline": "八大公股跟進上週債券ETF人氣王？近5日進貨破3萬張　再買上萬張00878",
+    "body": "台股2/24至2/27加權指數下跌677.07點，收23053.18點，跌幅2.85%。據玩股網統計，八大公股銀行近5日買超上市ETF中，國泰永續高股息（00878）買超1萬1400張，居第三；群益優選非投等債（00953B）以3萬307張居首，期街口布蘭特正2（00715L）1萬2850張次之。",
+    "source": "FTNN新聞網",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2025-03-01_08:45:04.475",
+      "url": "https://tw.news.yahoo.com/%E5%85%AB%E5%A4%A7%E5%85%AC%E8%82%A1%E8%B7%9F%E9%80%B2%E4%B8%8A%E9%80%B1%E5%82%B5%E5%88%B8etf%E4%BA%BA%E6%B0%A3%E7%8E%8B-%E8%BF%915%E6%97%A5%E9%80%B2%E8%B2%A8%E7%A0%B43%E8%90%AC%E5%BC%B5-%E5%86%8D%E8%B2%B7%E4%B8%8A%E8%90%AC%E5%BC%B500878-000000648.html",
+      "publish_time_taipei": "2025-03-01 08:00"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D031",
+    "date": "2024-08-31",
+    "headline": "美國通膨平穩 美股道瓊續創歷史新高、台積電ADR漲1.51％",
+    "body": "美國7月核心PCE年增2.6%略低於預期，通膨平穩激勵美股30日收紅，道瓊再創新高，費半漲逾2%，台積電ADR漲1.51%收171.70美元，輝達漲1.51%。",
+    "source": "中廣新聞網",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_c3a56bef710b5d68ab6eb7bf",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%9C%8B%E9%80%9A%E8%86%A8%E5%B9%B3%E7%A9%A9-%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E7%BA%8C%E5%89%B5%E6%AD%B7%E5%8F%B2%E6%96%B0%E9%AB%98-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B21-51-030906613.html",
+      "publish_time_taipei": "2024-08-31 11:09"
+    }
+  },
+  {
+    "event_id": "D032",
+    "date": "2024-08-31",
+    "headline": "外資台指期淨空單增加 法人：台股短線區間震盪",
+    "body": "台股30日週線及月線翻紅，但外資台指期淨空單增至3.95萬口，現貨連8日賣超，投信連11日買超，土洋對作；法人預估短線在月線與季線間震盪。",
+    "source": "中央社",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_c8fbe04e6cba7530e98bef80",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E5%8F%B0%E6%8C%87%E6%9C%9F%E6%B7%A8%E7%A9%BA%E5%96%AE%E5%A2%9E%E5%8A%A0-%E6%B3%95%E4%BA%BA-%E5%8F%B0%E8%82%A1%E7%9F%AD%E7%B7%9A%E5%8D%80%E9%96%93%E9%9C%87%E7%9B%AA-034424531.html",
+      "publish_time_taipei": "2024-08-31 11:44"
+    }
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "V5-0174",
+    "date": "2025-04-14",
+    "headline": "盤前／美關稅豁免商品清單公布　美股又噴了台股開盤有戲？",
+    "body": "美股上週五（11日）三大指數全面收紅，道瓊漲逾619點、那斯達克漲337點；台指期夜盤小跌16點。三大法人上週五合計買超318億元，其中外資買超305億元；融資餘額一週減845億元。美國海關公布關稅豁免商品清單，惟仍須留意川普可能對半導體課徵關稅。",
+    "source": "三立新聞網 setn.com",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-14_08:15:16.952",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E7%BE%8E%E9%97%9C%E7%A8%85%E8%B1%81%E5%85%8D%E6%B8%85%E5%96%AE%E5%85%AC%E5%B8%83-%E7%BE%8E%E8%82%A1%E5%8F%88%E5%99%B4%E4%BA%86%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E6%9C%89%E6%88%B2-225000732.html",
+      "publish_time_taipei": "2025-04-14 06:50"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0175",
+    "date": "2025-04-14",
+    "headline": "關稅豁免變調 台股翻黑收跌／鴻海爆量逾20萬張人氣最旺／台積失守900元 法說前壓力沉重｜Yahoo財經掃描",
+    "body": "台股14日受美國關稅豁免消息激勵，開盤大漲近500點，一度達20,023點。但川普駁斥豁免傳言並重申將對半導體等電子產品課稅，指數翻黑，終場跌15.68點收19,513.09點。台積電跌24元至865元，三大法人賣超270.29億元。",
+    "source": "Yahoo奇摩財經編輯室",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-14_18:09:07.202",
+      "url": "https://tw.news.yahoo.com/%E9%97%9C%E7%A8%85%E8%B1%81%E5%85%8D%E8%AE%8A%E8%AA%BF-%E5%8F%B0%E8%82%A1%E7%BF%BB%E9%BB%91%E6%94%B6%E8%B7%8C%EF%BC%8F%E9%B4%BB%E6%B5%B7%E7%88%86%E9%87%8F%E9%80%BE20%E8%90%AC%E5%BC%B5%E4%BA%BA%E6%B0%A3%E6%9C%80%E6%97%BA%EF%BC%8F%E5%8F%B0%E7%A9%8D%E5%A4%B1%E5%AE%88900%E5%85%83-%E6%B3%95%E8%AA%AA%E5%89%8D%E5%A3%93%E5%8A%9B%E6%B2%89%E9%87%8D%EF%BD%9Cyahoo%E8%B2%A1%E7%B6%93%E6%8E%83%E6%8F%8F-093325526.html",
+      "publish_time_taipei": "2025-04-14 17:33"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

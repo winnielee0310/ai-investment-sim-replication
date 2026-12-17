@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "E034",
+    "date": "2024-08-03",
+    "headline": "美股費半狂瀉5%、道瓊重挫610點！ 台積電ADR暴跌5.26％",
+    "body": "上週五美股再重挫，費半狂瀉5%、道瓊跌610點，台積電ADR暴跌5.26%。",
+    "source": "中廣新聞網",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_c57a287db0bc0b3139932768",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E8%B2%BB%E5%8D%8A%E7%8B%82%E7%80%895-%E9%81%93%E7%93%8A%E9%87%8D%E6%8C%AB610%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%9A%B4%E8%B7%8C5-26-005819997.html",
+      "publish_time_taipei": "2024-08-03 08:58"
+    }
+  },
+  {
+    "event_id": "E033",
+    "date": "2024-08-03",
+    "headline": "9月降息好消息「股市卻重挫」 美失業率創近三年新高嚇壞投資人",
+    "body": "美國7月失業率升至4.3%、創近三年新高，經濟衰退恐慌擴大。",
+    "source": "CTWANT",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_ca11fd8f8342d6b659e324e7",
+      "url": "https://tw.news.yahoo.com/9%E6%9C%88%E9%99%8D%E6%81%AF%E5%A5%BD%E6%B6%88%E6%81%AF-%E8%82%A1%E5%B8%82%E5%8D%BB%E9%87%8D%E6%8C%AB-%E7%BE%8E%E5%A4%B1%E6%A5%AD%E7%8E%87%E5%89%B5%E8%BF%91%E4%B8%89%E5%B9%B4%E6%96%B0%E9%AB%98%E5%9A%87%E5%A3%9E%E6%8A%95%E8%B3%87%E4%BA%BA-050849800.html",
+      "publish_time_taipei": "2024-08-03 13:08"
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "E069",
+    "date": "2024-08-21",
+    "headline": "美股收黑漲勢結束靜待Fed會議紀錄 台積電ADR下跌1.94％",
+    "body": "美股結束連8漲，等待聯準會會議紀錄，台積電ADR跌1.94%。",
+    "source": "中廣新聞網",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_900a190460a68c38e7bc6ac7",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E6%94%B6%E9%BB%91%E6%BC%B2%E5%8B%A2%E7%B5%90%E6%9D%9F%E9%9D%9C%E5%BE%85fed%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E4%B8%8B%E8%B7%8C1-94-232127713.html",
+      "publish_time_taipei": "2024-08-21 07:21"
+    }
+  },
+  {
+    "event_id": "E070",
+    "date": "2024-08-21",
+    "headline": "台股收盤／台積電跌15元！指數跌191點收22237點",
+    "body": "台股遇季線反壓，下跌191點收22237點，台積電跌15元。",
+    "source": "三立新聞網 setn.com",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_54fc8e8b6c426294b7af0d60",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E7%9B%A4-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C15%E5%85%83-%E6%8C%87%E6%95%B8%E8%B7%8C191%E9%BB%9E%E6%94%B622237%E9%BB%9E-055517720.html",
+      "publish_time_taipei": "2024-08-21 16:55"
+    }
+  },
+  {
+    "event_id": "E071",
+    "date": "2024-08-21",
+    "headline": "台股區間震盪 法人：全球央行年會後較明朗",
+    "body": "法人認為台股將區間震盪，方向待全球央行年會後較明朗。",
+    "source": "中央社",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_cc7c62246bef70b12d25f800",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%8D%80%E9%96%93%E9%9C%87%E7%9B%AA-%E6%B3%95%E4%BA%BA-%E5%85%A8%E7%90%83%E5%A4%AE%E8%A1%8C%E5%B9%B4%E6%9C%83%E5%BE%8C%E8%BC%83%E6%98%8E%E6%9C%97-110549685.html",
+      "publish_time_taipei": "2024-08-21 19:05"
+    }
+  }
+]

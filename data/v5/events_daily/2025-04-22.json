@@ -1,0 +1,66 @@
+[
+  {
+    "event_id": "V5-0197",
+    "date": "2025-04-22",
+    "headline": "盤前／川普砲轟鮑威爾　美股又重挫　台股開盤不妙！",
+    "body": "川普再度公開砲轟聯準會主席鮑威爾，傳出有意開除，加上美日關稅協商破局，美股重挫，道瓊跌971點，標普與那斯達克跌逾2%。台指期夜盤跌229點，台積電期貨盤後跌10元；三大法人前一日合計賣超61.5億元，VIX升至34左右。",
+    "source": "三立新聞網 setn.com",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-22_07:50:47.513",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E5%B7%9D%E6%99%AE%E7%A0%B2%E8%BD%9F%E9%AE%91%E5%A8%81%E7%88%BE-%E7%BE%8E%E8%82%A1%E5%8F%88%E9%87%8D%E6%8C%AB-%E5%8F%B0%E8%82%A1%E9%96%8B%E7%9B%A4%E4%B8%8D%E5%A6%99-223100472.html",
+      "publish_time_taipei": "2025-04-22 06:31"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0198",
+    "date": "2025-04-22",
+    "headline": "開盤／川普再嗆鮑威爾魯蛇！台股跌2百點下探萬九　台積電崩落15元",
+    "body": "川普再嗆聯準會主席鮑威爾是「魯蛇」，並傳有意撤換，美股道瓊跌971點、標普與那斯達克跌逾2%。台股開盤跌222點至18,884.2點，跌破所有短中長期均線，台積電跌15元至820元。三大法人合計賣超61.5億元，融資餘額大減34億元。",
+    "source": "三立新聞網 setn.com",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-22_09:31:07.513",
+      "url": "https://tw.news.yahoo.com/%E9%96%8B%E7%9B%A4-%E5%B7%9D%E6%99%AE%E5%86%8D%E5%97%86%E9%AE%91%E5%A8%81%E7%88%BE%E9%AD%AF%E8%9B%87-%E5%8F%B0%E8%82%A1%E8%B7%8C2%E7%99%BE%E9%BB%9E%E4%B8%8B%E6%8E%A2%E8%90%AC%E4%B9%9D-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B4%A9%E8%90%BD15%E5%85%83-011000855.html",
+      "publish_time_taipei": "2025-04-22 09:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0199",
+    "date": "2025-04-22",
+    "headline": "最後上車剩今日！0056周三除息1.07元、單次殖利率3.3% 估144萬人受惠",
+    "body": "元大高股息（0056）公告第二季每受益單位配發1.07元，4月23日除息，22日為最後買進日。依淨值32.22元計，單次配息率約3.32%，為自去年7月以來連續第4季配1.07元；受益人數達144.7萬人。",
+    "source": "新頭殼",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "0056",
+    "source_ref": {
+      "uid": "2025-04-22_11:07:51.802",
+      "url": "https://tw.news.yahoo.com/%E6%9C%80%E5%BE%8C%E4%B8%8A%E8%BB%8A%E5%89%A9%E4%BB%8A%E6%97%A5-0056%E5%91%A8%E4%B8%89%E9%99%A4%E6%81%AF1-07%E5%85%83-%E5%96%AE%E6%AC%A1%E6%AE%96%E5%88%A9%E7%8E%873-3-023354005.html",
+      "publish_time_taipei": "2025-04-22 10:33"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0200",
+    "date": "2025-04-22",
+    "headline": "三大法人同步賣超台股114億 外資賣金控鴻海台積電",
+    "body": "美股下挫拖累台股，指數終場下跌312.77點、跌幅1.64%，收18793.43點，萬九關卡失守。三大法人同步賣超合計114.13億元，外資反手調節鴻海8557張，並賣超台積電7156張；AI概念股領跌。",
+    "source": "中央社",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "2317",
+    "source_ref": {
+      "uid": "2025-04-22_17:40:13.200",
+      "url": "https://tw.news.yahoo.com/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%90%8C%E6%AD%A5%E8%B3%A3%E8%B6%85%E5%8F%B0%E8%82%A1114%E5%84%84-%E5%A4%96%E8%B3%87%E8%B3%A3%E9%87%91%E6%8E%A7%E9%B4%BB%E6%B5%B7%E5%8F%B0%E7%A9%8D%E9%9B%BB-092052120.html",
+      "publish_time_taipei": "2025-04-22 17:20"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

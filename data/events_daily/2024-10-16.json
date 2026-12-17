@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D152",
+    "date": "2024-10-16",
+    "headline": "ASML財報暴雷重挫逾15％！美股道瓊下殺324點、費半重摔逾5％",
+    "body": "艾司摩爾提前公布財報，第3季淨訂單腰斬至26億歐元、遠低於預期，股價重挫逾15%，費半重摔5.28%，道瓊跌324.80點，台積電ADR收跌2.63%。",
+    "source": "中時財經即時 • 2 小時前",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-16_08:19:35.670",
+      "url": "https://tw.news.yahoo.com/asml%E8%B2%A1%E5%A0%B1%E6%9A%B4%E9%9B%B7%E9%87%8D%E6%8C%AB%E9%80%BE15-%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E4%B8%8B%E6%AE%BA324%E9%BB%9E-%E8%B2%BB%E5%8D%8A%E9%87%8D%E6%91%94%E9%80%BE5-220156107.html",
+      "publish_time_taipei": "2024-10-16 06:01"
+    }
+  },
+  {
+    "event_id": "D153",
+    "date": "2024-10-16",
+    "headline": "台股收盤／台積電跌25元！台股終場跌281點　守住23000大關",
+    "body": "受美國半導體股重挫影響，台股16日開低走低，盤中最低22866點，終場跌281.06點收23010.98點、跌幅1.2%；台積電跌25元收1045元。",
+    "source": "三立新聞網 setn.com • 19 分鐘前",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-16_14:02:52.891",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E7%9B%A4-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C25%E5%85%83-%E5%8F%B0%E8%82%A1%E7%B5%82%E5%A0%B4%E8%B7%8C281%E9%BB%9E-%E5%AE%88%E4%BD%8F23000%E5%A4%A7%E9%97%9C-054400326.html",
+      "publish_time_taipei": "2024-10-16 13:44"
+    }
+  }
+]

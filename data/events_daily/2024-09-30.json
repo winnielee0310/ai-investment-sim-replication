@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D113",
+    "date": "2024-09-30",
+    "headline": "【前三季台股ETF風雲榜】強過0050！「台積電ETF」霸榜　0052漲近5成奪冠",
+    "body": "CMoney統計，今年至9月27日台股ETF含息報酬以富邦科技0052上漲48%居冠，元大台灣50 0050、富邦台50等亦有逾4成報酬，前十名中台積電權重高的ETF占半數。",
+    "source": "Yahoo奇摩股市 • 17 分鐘前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "0050",
+    "source_ref": {
+      "uid": "2024-09-30_13:16:12.701",
+      "url": "https://tw.news.yahoo.com/%E3%80%90%E5%89%8D%E4%B8%89%E5%AD%A3%E5%8F%B0%E8%82%A1etf%E9%A2%A8%E9%9B%B2%E6%A6%9C%E3%80%91%E5%BC%B7%E9%81%8E0050%EF%BC%81%E3%80%8C%E5%8F%B0%E7%A9%8D%E9%9B%BBetf%E3%80%8D%E9%9C%B8%E6%A6%9C-0052%E6%BC%B2%E8%BF%915%E6%88%90%E5%A5%AA%E5%86%A0-045912449.html",
+      "publish_time_taipei": "2024-09-30 12:59"
+    }
+  },
+  {
+    "event_id": "D111",
+    "date": "2024-09-30",
+    "headline": "台積電大跌43元 台股收跌598點 大盤失守季線 九月月線跌43點",
+    "body": "台積電ADR上週五重挫4.7%，市場傳陸企被要求少買輝達晶片，台積電30日跌43元收957元，影響大盤349點；加權指數重挫598點收22224點，失守季線，第3季跌807點。",
+    "source": "太報 • 1 小時前",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-30_15:13:20.731",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%A4%A7%E8%B7%8C43%E5%85%83-%E5%8F%B0%E8%82%A1%E6%94%B6%E8%B7%8C598%E9%BB%9E-%E5%A4%A7%E7%9B%A4%E5%A4%B1%E5%AE%88%E5%AD%A3%E7%B7%9A-%E4%B9%9D%E6%9C%88%E6%9C%88%E7%B7%9A%E8%B7%8C43%E9%BB%9E-060304556.html",
+      "publish_time_taipei": "2024-09-30 14:03"
+    }
+  },
+  {
+    "event_id": "D112",
+    "date": "2024-09-30",
+    "headline": "外資賣超403億元 大砍台積電2萬張提款197億元",
+    "body": "台股30日跌近600點，外資賣超403億元，其中賣超台積電2.02萬張、金額197億元，並大砍高股息與債券ETF，含00878賣超1.26萬張，另買進台灣50反1約15.9萬張。",
+    "source": "鉅亨網 • 44 分鐘前",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-09-30_20:58:53.787",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E8%B3%A3%E8%B6%85403%E5%84%84%E5%85%83-%E5%A4%A7%E7%A0%8D%E5%8F%B0%E7%A9%8D%E9%9B%BB2%E8%90%AC%E5%BC%B5%E6%8F%90%E6%AC%BE197%E5%84%84%E5%85%83-121428746.html",
+      "publish_time_taipei": "2024-09-30 20:14"
+    }
+  }
+]

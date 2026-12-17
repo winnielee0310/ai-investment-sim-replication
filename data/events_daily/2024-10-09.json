@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D137",
+    "date": "2024-10-09",
+    "headline": "美股擺脫頹勢4大指數全收高! 輝達勁揚逾4％、台積電ADR漲0.83％",
+    "body": "美股8日四大指數全數收高，道瓊漲126.13點，那指漲1.45%、費半漲1.33%，輝達大漲逾4%，台積電ADR漲0.83%；國際油價則重挫逾4%。",
+    "source": "新頭殼 • 34 分鐘前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-09_09:37:35.947",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E6%93%BA%E8%84%AB%E9%A0%B9%E5%8B%A24%E5%A4%A7%E6%8C%87%E6%95%B8%E5%85%A8%E6%94%B6%E9%AB%98-%E8%BC%9D%E9%81%94%E5%8B%81%E6%8F%9A%E9%80%BE4-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B20-83-010336630.html",
+      "publish_time_taipei": "2024-10-09 09:03"
+    }
+  },
+  {
+    "event_id": "D135",
+    "date": "2024-10-09",
+    "headline": "台積電領軍電子股撐盤 台股上漲47點收在22659點",
+    "body": "電子權值股走強，台股9日盤中最高達22885點，但傳產類股普遍走弱壓縮漲幅，終場漲47.69點收22659.08點；台積電漲10元收1020元，貢獻大盤81點。",
+    "source": "中央社 • 1 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-09_14:38:39.904",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%A0%98%E8%BB%8D%E9%9B%BB%E5%AD%90%E8%82%A1%E6%92%90%E7%9B%A4-%E5%8F%B0%E8%82%A1%E4%B8%8A%E6%BC%B247%E9%BB%9E%E6%94%B6%E5%9C%A822659%E9%BB%9E-054531089.html",
+      "publish_time_taipei": "2024-10-09 13:45"
+    }
+  },
+  {
+    "event_id": "D136",
+    "date": "2024-10-09",
+    "headline": "台積電第3季營收7596億元 超預期創單季新高",
+    "body": "台積電9月營收2518.73億元、年增39.6%；第3季營收7596.93億元，季增12.8%，超越財測高標並創單季新高，法說會訂於10月17日舉行。",
+    "source": "中央社 • 28 分鐘前",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-10-09_14:31:15.800",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%AC%AC3%E5%AD%A3%E7%87%9F%E6%94%B67596%E5%84%84%E5%85%83-%E8%B6%85%E9%A0%90%E6%9C%9F%E5%89%B5%E5%96%AE%E5%AD%A3%E6%96%B0%E9%AB%98-060309157.html",
+      "publish_time_taipei": "2024-10-09 14:03"
+    }
+  }
+]

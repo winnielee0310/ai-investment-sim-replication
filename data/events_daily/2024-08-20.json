@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "E066",
+    "date": "2024-08-20",
+    "headline": "美股那指、標普連8紅 輝達漲逾4％、台積電ADR上揚0.52％",
+    "body": "美股那指、標普連8紅，輝達漲逾4%。",
+    "source": "中廣新聞網",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_a4cf4a290446719c86fe1324",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E9%82%A3%E6%8C%87-%E6%A8%99%E6%99%AE%E9%80%A38%E7%B4%85-%E8%BC%9D%E9%81%94%E6%BC%B2%E9%80%BE4-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E4%B8%8A%E6%8F%9A0-52-225927844.html",
+      "publish_time_taipei": "2024-08-20 06:59"
+    }
+  },
+  {
+    "event_id": "E067",
+    "date": "2024-08-20",
+    "headline": "台積電德國廠動土沒慶祝行情？綠能股再起 台股小漲收22429點",
+    "body": "台積電德國廠動土，股價平盤作收，台股小漲19點收22429點。",
+    "source": "三立新聞網 setn.com",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_fbbf4adffe6d3389ee72cbed",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%BE%B7%E5%9C%8B%E5%BB%A0%E5%8B%95%E5%9C%9F%E6%B2%92%E6%85%B6%E7%A5%9D%E8%A1%8C%E6%83%85-%E7%B6%A0%E8%83%BD%E8%82%A1%E5%86%8D%E8%B5%B7-%E5%8F%B0%E8%82%A1%E5%B0%8F%E6%BC%B2%E6%94%B622429%E9%BB%9E-060020336.html",
+      "publish_time_taipei": "2024-08-20 16:40"
+    }
+  },
+  {
+    "event_id": "E068",
+    "date": "2024-08-20",
+    "headline": "外資台指期淨空單增 法人：台股觀察美利率動向",
+    "body": "外資台指期淨空單增加，法人提醒關注美國利率動向。",
+    "source": "中央社",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_06ce1d056815a2ae5968e982",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E5%8F%B0%E6%8C%87%E6%9C%9F%E6%B7%A8%E7%A9%BA%E5%96%AE%E5%A2%9E-%E6%B3%95%E4%BA%BA-%E5%8F%B0%E8%82%A1%E8%A7%80%E5%AF%9F%E7%BE%8E%E5%88%A9%E7%8E%87%E5%8B%95%E5%90%91-085802420.html",
+      "publish_time_taipei": "2024-08-20 16:58"
+    }
+  }
+]

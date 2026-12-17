@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D077",
+    "date": "2024-09-17",
+    "headline": "Fed降息2碼預期升溫　美股道瓊創新高、台積電ADR跌1.98％",
+    "body": "市場對Fed降息2碼預期升溫，道瓊16日漲228點收41622點再創新高；但iPhone 16需求傳低於預期，蘋果跌2.78%，費半跌1.41%，台積電ADR跌1.98%。",
+    "source": "中廣新聞網 • 1 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-09-17_09:13:41.293",
+      "url": "https://tw.news.yahoo.com/fed%E9%99%8D%E6%81%AF2%E7%A2%BC%E9%A0%90%E6%9C%9F%E5%8D%87%E6%BA%AB-%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E5%89%B5%E6%96%B0%E9%AB%98-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C1-98-002229769.html",
+      "publish_time_taipei": "2024-09-17 08:22"
+    }
+  },
+  {
+    "event_id": "D078",
+    "date": "2024-09-17",
+    "headline": "台股中秋節後是否變盤 市場對Fed降息解讀成關鍵",
+    "body": "台股中秋節前收21850點，站上月線；法人認為Fed降息後新台幣可望升值，有利外資回補，但仍須提防日圓升值引發利差交易風險，節後走勢取決於市場對降息的解讀。",
+    "source": "中央社 • 1 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-17_12:43:49.293",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E4%B8%AD%E7%A7%8B%E7%AF%80%E5%BE%8C%E6%98%AF%E5%90%A6%E8%AE%8A%E7%9B%A4-%E5%B8%82%E5%A0%B4%E5%B0%8Dfed%E9%99%8D%E6%81%AF%E8%A7%A3%E8%AE%80%E6%88%90%E9%97%9C%E9%8D%B5-034641104.html",
+      "publish_time_taipei": "2024-09-17 11:46"
+    }
+  }
+]

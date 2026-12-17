@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D053",
+    "date": "2024-09-08",
+    "headline": "台積電季配4元創新高！分析師：9/12能否填息市場情緒成關鍵",
+    "body": "台積電9月12日除息，每股配發現金股利4元，總額約1037億元，為改季配息以來新高；股價近日在900元附近震盪，市場關注除息後能否順利填息。",
+    "source": "CTWANT",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_4e3ce26fe60670690c219036",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%AD%A3%E9%85%8D4%E5%85%83%E5%89%B5%E6%96%B0%E9%AB%98-%E5%88%86%E6%9E%90%E5%B8%AB-9-12%E8%83%BD%E5%90%A6%E5%A1%AB%E6%81%AF%E5%B8%82%E5%A0%B4%E6%83%85%E7%B7%92%E6%88%90%E9%97%9C%E9%8D%B5-025711389.html",
+      "publish_time_taipei": "2024-09-08 10:57"
+    }
+  },
+  {
+    "event_id": "D052",
+    "date": "2024-09-08",
+    "headline": "黑色星期五血洗美股 台股週一走勢拉警報",
+    "body": "美國8月非農就業低於預期，美股上週五全面重挫，道瓊跌410點、費半跌4.52%，輝達兩週市值縮水五分之一；分析師指外資布局轉趨保守，台股週一走勢恐受拖累。",
+    "source": "台視新聞網",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_2d3e0a5aff203e8117f3fa78",
+      "url": "https://tw.news.yahoo.com/%E9%BB%91%E8%89%B2%E6%98%9F%E6%9C%9F%E4%BA%94%E8%A1%80%E6%B4%97%E7%BE%8E%E8%82%A1-%E5%8F%B0%E8%82%A1%E9%80%B1-%E8%B5%B0%E5%8B%A2%E6%8B%89%E8%AD%A6%E5%A0%B1-072241827.html",
+      "publish_time_taipei": "2024-09-08 15:22"
+    }
+  },
+  {
+    "event_id": "D054",
+    "date": "2024-09-08",
+    "headline": "外資終結連12日賣超 週掃新光金26萬張居冠",
+    "body": "外資連續12日賣超後，9月6日轉為買超11.96億元，9月首週累計賣超1440億元，台股上週下跌832點；外資週買超個股以新光金26.7萬張居冠。",
+    "source": "CTWANT",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_353438e15dc3025135d982d3",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E7%B5%82%E7%B5%90%E9%80%A312%E6%97%A5%E8%B3%A3%E8%B6%85-%E9%80%B1%E6%8E%83%E6%96%B0%E5%85%89%E9%87%9126%E8%90%AC%E5%BC%B5%E5%B1%85%E5%86%A0-101908531.html",
+      "publish_time_taipei": "2024-09-08 18:19"
+    }
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "V5-0241",
+    "date": "2025-05-04",
+    "headline": "台股留意2萬點壓力區　不宜躁進、汰弱留強",
+    "body": "受美股收高及科技大廠財報優於預期激勵，加上美元走軟提振資產股，台股5月2日大漲552.61點，收20787.64點，成交量3362.06億元，周線收長紅。台股自4月低點17306.97點已漲逾3000點。安聯投信指出，2萬點以上為重疊壓力區，對等關稅與232條款調查仍存不確定性。",
+    "source": "今日新聞NOWnews",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-05-04_09:48:15.204",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%95%99%E6%84%8F2%E8%90%AC%E9%BB%9E%E5%A3%93%E5%8A%9B%E5%8D%80-%E4%B8%8D%E5%AE%9C%E8%BA%81%E9%80%B2-%E6%B1%B0%E5%BC%B1%E7%95%99%E5%BC%B7-012638193.html",
+      "publish_time_taipei": "2025-05-04 09:26"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0242",
+    "date": "2025-05-04",
+    "headline": "台股4月股災後反彈近3千點 力拚收復崩跌缺口",
+    "body": "美中談判見曙光，標普九連漲，台積電ADR漲3.8%。台股上周站回2萬點，收20787.64點，周漲914.91點、漲幅4.6%，4月股災後反彈近3000點，但日均量僅2737.06億元。外資4月賣超6142億元，近兩週回補。",
+    "source": "太報",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_c7a626bc016e1e4474c4a165",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A14%E6%9C%88%E8%82%A1%E7%81%BD%E5%BE%8C%E5%8F%8D%E5%BD%88%E8%BF%913%E5%8D%83%E9%BB%9E-%E5%8A%9B%E6%8B%9A%E6%94%B6%E5%BE%A9%E5%B4%A9%E8%B7%8C%E7%BC%BA%E5%8F%A3-013010679.html",
+      "publish_time_taipei": "2025-05-04 09:30"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

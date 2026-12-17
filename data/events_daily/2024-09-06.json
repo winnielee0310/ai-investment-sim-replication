@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D046",
+    "date": "2024-09-06",
+    "headline": "美股跌多漲少 道瓊跌219點、輝達反彈0.94%、台積電ADR漲1.76％",
+    "body": "美股5日跌多漲少，道瓊跌219.22點收40755.75點，標普連3黑，那斯達克小漲0.25%，費半跌0.6%；台積電ADR漲1.76%，市場等待非農就業報告。",
+    "source": "Newtalk新聞",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_3fcecb359059a446ccb858ee",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E8%B7%8C%E5%A4%9A%E6%BC%B2%E5%B0%91-%E9%81%93%E7%93%8A%E8%B7%8C219%E9%BB%9E-%E8%BC%9D%E9%81%94%E5%8F%8D%E5%BD%880-94-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B21-002300394.html",
+      "publish_time_taipei": "2024-09-06 08:23"
+    }
+  },
+  {
+    "event_id": "D047",
+    "date": "2024-09-06",
+    "headline": "台積電AI概念股領軍反彈 台股量縮收漲247點",
+    "body": "台積電、IC設計及AI族群領軍，台股6日漲247.48點收21435.19點，成交值2682億元創1月以來低量；台積電收最高918元、漲16元，聯發科漲3.15%。",
+    "source": "中央社",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_9caa2e23aea32e17c711994e",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BBai%E6%A6%82%E5%BF%B5%E8%82%A1%E9%A0%98%E8%BB%8D%E5%8F%8D%E5%BD%88-%E5%8F%B0%E8%82%A1%E9%87%8F%E7%B8%AE%E6%94%B6%E6%BC%B2247%E9%BB%9E-061445053.html",
+      "publish_time_taipei": "2024-09-06 14:14"
+    }
+  },
+  {
+    "event_id": "D048",
+    "date": "2024-09-06",
+    "headline": "台灣50指數成分股調整 納入藥華藥刪除南亞科",
+    "body": "台灣50指數定期審核結果出爐，元大台灣50（0050）所追蹤指數新納入藥華藥、刪除南亞科，自23日起生效；台灣高股息指數則剔除新唐。",
+    "source": "中央社",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "0050",
+    "source_ref": {
+      "uid": "backfill_5ecec1fab58f03bb09e3ffc5",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A350%E6%8C%87%E6%95%B8%E6%88%90%E5%88%86%E8%82%A1%E8%AA%BF%E6%95%B4-%E7%B4%8D%E5%85%A5%E8%97%A5%E8%8F%AF%E8%97%A5%E5%88%AA%E9%99%A4%E5%8D%97%E4%BA%9E%E7%A7%91-095640536.html",
+      "publish_time_taipei": "2024-09-06 17:56"
+    }
+  }
+]

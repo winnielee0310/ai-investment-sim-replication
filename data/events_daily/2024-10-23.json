@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "D171",
+    "date": "2024-10-23",
+    "headline": "華為AI晶片昇騰910B拆解發現管制晶片，台積電稱已通報美商務部",
+    "body": "路透報導TechInsights拆解華為昇騰910B發現台積電晶片，台積電已主動通報美國商務部，並稱自2020年9月起未供貨華為；台積電ADR22日跌1.72%。",
+    "source": "財訊快報 • 41 分鐘前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-10-23_08:15:14.708",
+      "url": "https://tw.news.yahoo.com/%E8%8F%AF%E7%82%BAai%E6%99%B6%E7%89%87%E6%98%87%E9%A8%B0910b%E6%8B%86%E8%A7%A3%E7%99%BC%E7%8F%BE%E7%AE%A1%E5%88%B6%E6%99%B6%E7%89%87-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%A8%B1%E5%B7%B2%E9%80%9A%E5%A0%B1%E7%BE%8E%E5%95%86%E5%8B%99%E9%83%A8-233433155.html",
+      "publish_time_taipei": "2024-10-23 07:34"
+    }
+  },
+  {
+    "event_id": "D170",
+    "date": "2024-10-23",
+    "headline": "台股兩樣情！大盤跌200點　櫃買指數漲0.19%",
+    "body": "美股跌多漲少，台股23日在台積電、聯發科拖累下終場跌200.67點收23334.76點、失守5日線；台積電跌15元收1060元，櫃買指數則逆勢小漲0.19%。",
+    "source": "今日新聞NOWnews • 17 分鐘前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-23_14:31:49.818",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%85%A9%E6%A8%A3%E6%83%85-%E5%A4%A7%E7%9B%A4%E8%B7%8C200%E9%BB%9E-%E6%AB%83%E8%B2%B7%E6%8C%87%E6%95%B8%E6%BC%B20-19-061426729.html",
+      "publish_time_taipei": "2024-10-23 14:14"
+    }
+  }
+]

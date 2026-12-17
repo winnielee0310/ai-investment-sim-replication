@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "V5-0097",
+    "date": "2025-03-22",
+    "headline": "市場權衡Fed、川普政策靈活性　美股微收漲",
+    "body": "美股21日逢三巫日，主要指數開低後尾盤回穩。川普稱對等關稅將保持靈活性，大型科技股走揚，道瓊漲0.08%，標普500漲0.08%並結束連4週跌勢，那斯達克漲0.52%，費半跌0.94%。對等關稅將於4月2日上路。",
+    "source": "今日新聞NOWnews",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-22_07:20:47.194",
+      "url": "https://tw.news.yahoo.com/%E5%B8%82%E5%A0%B4%E6%AC%8A%E8%A1%A1fed-%E5%B7%9D%E6%99%AE%E6%94%BF%E7%AD%96%E9%9D%88%E6%B4%BB%E6%80%A7-%E7%BE%8E%E8%82%A1%E5%BE%AE%E6%94%B6%E6%BC%B2-220034345.html",
+      "publish_time_taipei": "2025-03-22 06:00"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0098",
+    "date": "2025-03-22",
+    "headline": "關稅戰陰霾 台股年線得而復失…法人：緊盯川普動向",
+    "body": "聯準會下修經濟成長率至1.7%、調高通膨率至2.8%，美股收黑，加上美國對等關稅將於4月2日宣布，台股21日在台積電領跌下跌168點，收22,209點，年線得而復失。三大法人賣超183億元，外資賣超176.8億元。",
+    "source": "聯合新聞網",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-22_07:19:55.448",
+      "url": "https://tw.news.yahoo.com/%E9%97%9C%E7%A8%85%E6%88%B0%E9%99%B0%E9%9C%BE-%E5%8F%B0%E8%82%A1%E5%B9%B4%E7%B7%9A%E5%BE%97%E8%80%8C%E5%BE%A9%E5%A4%B1-%E6%B3%95%E4%BA%BA-%E7%B7%8A%E7%9B%AF%E5%B7%9D%E6%99%AE%E5%8B%95%E5%90%91-222054956.html",
+      "publish_time_taipei": "2025-03-22 06:20"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

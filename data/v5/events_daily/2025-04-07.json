@@ -1,0 +1,50 @@
+[
+  {
+    "event_id": "V5-0145",
+    "date": "2025-04-07",
+    "headline": "盤前／怎麼辦！美股兩日崩跌10%　台股千點崩盤怎麼做？",
+    "body": "川普宣布對多國課徵34%對等關稅，中國以同等比例報復。美股連兩日重挫，道瓊跌8.8%、標普500跌近10%、費城半導體跌16%，VIX一度破45。富台期指連假重挫約10%，台積電ADR兩日跌逾10%，外資近一月僅買超2天，融資餘額2988億元。",
+    "source": "三立新聞網 setn.com",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-07_08:12:42.039",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E6%80%8E%E9%BA%BC%E8%BE%A6-%E7%BE%8E%E8%82%A1%E5%85%A9%E6%97%A5%E5%B4%A9%E8%B7%8C10-%E5%8F%B0%E8%82%A1%E5%8D%83%E9%BB%9E%E5%B4%A9%E7%9B%A4%E6%80%8E%E9%BA%BC%E5%81%9A-233500355.html",
+      "publish_time_taipei": "2025-04-07 07:35"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0146",
+    "date": "2025-04-07",
+    "headline": "快訊／美股閃崩恐慌蔓延！道瓊期指狂瀉 黃金油銅同時暴跌",
+    "body": "川普掀起新一波關稅攻勢，7日台灣時間清晨道瓊期指一度重挫1,822點、跌幅4.7%，標普500與那斯達克100期指跌逾5%，VIX飆上45。布蘭特原油跌破64美元，銅價重摔8.5%，現貨金一度跌破3,000美元，日圓升至145.22。",
+    "source": "三立新聞網 setn.com",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_99868a637c102ebf2fb2fff5",
+      "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E7%BE%8E%E8%82%A1%E9%96%83%E5%B4%A9%E6%81%90%E6%85%8C%E8%94%93%E5%BB%B6-%E9%81%93%E7%93%8A%E6%9C%9F%E6%8C%87%E7%8B%82%E7%80%89-%E9%BB%83%E9%87%91%E6%B2%B9%E9%8A%85%E5%90%8C%E6%99%82%E6%9A%B4%E8%B7%8C-003300876.html",
+      "publish_time_taipei": "2025-04-07 08:33"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0147",
+    "date": "2025-04-07",
+    "headline": "早晚兩次信心喊話! 證交所: 外資今買超台積電1621張 936檔跌停股明平盤下禁空",
+    "body": "美國對等關稅衝擊全球股市，4月7日台股收19,232.35點，重挫2,065.87點、跌幅9.70%，創史上最大跌點，台積電罕見跳空跌停。證交所指外資買超台積電1,621張，呼籲回歸基本面；936檔跌停股次日禁平盤下放空。",
+    "source": "太報",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2025-04-07_21:33:01.244",
+      "url": "https://tw.news.yahoo.com/%E6%97%A9%E6%99%9A%E5%85%A9%E6%AC%A1%E4%BF%A1%E5%BF%83%E5%96%8A%E8%A9%B1-%E8%AD%89%E4%BA%A4%E6%89%80-%E5%A4%96%E8%B3%87%E4%BB%8A%E8%B2%B7%E8%B6%85%E5%8F%B0%E7%A9%8D%E9%9B%BB1621%E5%BC%B5-%E7%B1%B2%E6%8A%95%E8%B3%87%E4%BA%BA%E7%90%86%E6%80%A7%E8%A9%95%E4%BC%B0-120357618.html",
+      "publish_time_taipei": "2025-04-07 20:03"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

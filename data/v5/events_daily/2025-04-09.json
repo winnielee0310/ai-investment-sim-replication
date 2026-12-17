@@ -1,0 +1,82 @@
+[
+  {
+    "event_id": "V5-0154",
+    "date": "2025-04-09",
+    "headline": "盤前／川普關稅大刀沒收　台股今開盤還要見血！",
+    "body": "美股週二開高走低，道瓊盤中大漲1,461點後終場跌320點，費半重挫3.57%；台指期夜盤由漲逾676點翻黑跌119點，收18,050點。加權指數前日跌772點、收18,459點，三大法人賣超485億元，融資減284億元。美國對中國累計104%關稅週三實施，國安基金已進場護盤。",
+    "source": "三立新聞網 setn.com",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-04-09_08:25:07.874",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E5%B7%9D%E6%99%AE%E9%97%9C%E7%A8%85%E5%A4%A7%E5%88%80%E6%B2%92%E6%94%B6-%E5%8F%B0%E8%82%A1%E4%BB%8A%E9%96%8B%E7%9B%A4%E9%82%84%E8%A6%81%E8%A6%8B%E8%A1%80-000300417.html",
+      "publish_time_taipei": "2025-04-09 08:03"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0155",
+    "date": "2025-04-09",
+    "headline": "國安基金獲授權進場 法人：觀察台股能否拚反彈",
+    "body": "國安基金決議執行市場安定任務，最快9日進場，可運用資金5000億元。美股8日收黑，費半跌3.57%，標普500收4982.77點、近1年首度失守5000點。台股受對等關稅衝擊，近2日累計跌2838點至18459.95點，三大法人8日賣超485.63億元。",
+    "source": "中央社",
+    "type": "neutral",
+    "intensity": 3,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_dcfafd562da39526c7ecf2fc",
+      "url": "https://tw.news.yahoo.com/%E5%9C%8B%E5%AE%89%E5%9F%BA%E9%87%91%E7%8D%B2%E6%8E%88%E6%AC%8A%E9%80%B2%E5%A0%B4-%E6%B3%95%E4%BA%BA-%E8%A7%80%E5%AF%9F%E5%8F%B0%E8%82%A1%E8%83%BD%E5%90%A6%E6%8B%9A%E5%8F%8D%E5%BD%88-002530722.html",
+      "publish_time_taipei": "2025-04-09 08:25"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0156",
+    "date": "2025-04-09",
+    "headline": "鴻海續吞第3根跌停 今年以來市值蒸發9932億元",
+    "body": "川普對等關稅生效，對中國輸美商品關稅擴大至104%，美中關稅戰升級。鴻海連3天跌停，收112.5元，累計跌26.7%，市值蒸發5695億元，成交36.6萬張；今年以來跌38.8%，市值蒸發9932億元。外資今賣超2.89萬張。台股重挫1068.19點。",
+    "source": "中央社",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "2317",
+    "source_ref": {
+      "uid": "2025-04-09_17:12:29.017",
+      "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E7%BA%8C%E5%90%9E%E7%AC%AC3%E6%A0%B9%E8%B7%8C%E5%81%9C-%E4%BB%8A%E5%B9%B4%E4%BB%A5%E4%BE%86%E5%B8%82%E5%80%BC%E8%92%B8%E7%99%BC9932%E5%84%84%E5%85%83-084636296.html",
+      "publish_time_taipei": "2025-04-09 16:46"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0157",
+    "date": "2025-04-09",
+    "headline": "台股自己救！ 0056淨申購102億創新高",
+    "body": "川普對等關稅生效，國安基金啟動護盤機制，元大高股息（0056）淨申購金額達102億元，創歷史新高，0050同步獲55億元淨申購。0056第二季公告配息維持1.07元，預計4月23日除息，以9日收盤價計算年化配息率達15%。",
+    "source": "太報",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "0056",
+    "source_ref": {
+      "uid": "backfill_24e73d8bb4f2525eb8067cdf",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%87%AA%E5%B7%B1%E6%95%91-0056%E6%B7%A8%E7%94%B3%E8%B3%BC102%E5%84%84%E5%89%B5%E6%96%B0%E9%AB%98-093119692.html",
+      "publish_time_taipei": "2025-04-09 17:31"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0158",
+    "date": "2025-04-09",
+    "headline": "台股3天重摔4千點！跌停家數增至898家　外資大賣中鋼、台積電、鴻海和4檔ETF",
+    "body": "台股3天重摔近4千點，4/9創史上第3大跌點，跌停家數達898家。外資賣超357.76億元，賣超台積電3萬3153張。台積電周一跌停、昨跌3.77%、今再挫3.8%，股價從942元跌至785元，3日累計跌17%，市值蒸發4.06兆元。",
+    "source": "太報",
+    "type": "negative",
+    "intensity": 3,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2025-04-09_18:54:11.198",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A13%E5%A4%A9%E9%87%8D%E6%91%944%E5%8D%83%E9%BB%9E-%E8%B7%8C%E5%81%9C%E5%AE%B6%E6%95%B8%E5%A2%9E%E8%87%B3898%E5%AE%B6-%E5%A4%96%E8%B3%87%E5%A4%A7%E8%B3%A3%E4%B8%AD%E9%8B%BC-%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E9%B4%BB%E6%B5%B7%E5%92%8C4%E6%AA%94etf-102800457.html",
+      "publish_time_taipei": "2025-04-09 18:28"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

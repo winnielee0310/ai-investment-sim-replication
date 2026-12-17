@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D149",
+    "date": "2024-10-14",
+    "headline": "輾壓00878！17檔「除息台股ETF」趁機吸股民...0056周增逾萬人奪冠",
+    "body": "10月有17檔台股ETF等待除息，集保統計至10月11日，0056單週新增1.49萬名股民，受益人數達116.8萬人，週增人數勝過00878的六千多人。",
+    "source": "Yahoo奇摩股市 • 43 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2024-10-14_09:13:25.950",
+      "url": "https://tw.news.yahoo.com/%E8%BC%BE%E5%A3%9300878%EF%BC%8117%E6%AA%94%E3%80%8C%E9%99%A4%E6%81%AF%E5%8F%B0%E8%82%A1etf%E3%80%8D%E8%B6%81%E6%A9%9F%E5%90%B8%E8%82%A1%E6%B0%910056%E5%91%A8%E5%A2%9E%E9%80%BE%E8%90%AC%E4%BA%BA%E5%A5%AA%E5%86%A0-003034525.html",
+      "publish_time_taipei": "2024-10-14 08:30"
+    }
+  },
+  {
+    "event_id": "D147",
+    "date": "2024-10-14",
+    "headline": "台股不畏中國軍演！終場上漲73點　台積電以平盤作收",
+    "body": "中國宣布對台軍演，台股14日開高後一度翻黑下殺百點，終場仍上漲73.65點收22975.29點，成交3143.71億元；台積電以平盤1045元作收。",
+    "source": "民視 • 29 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-14_14:18:30.816",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E4%B8%8D%E7%95%8F%E4%B8%AD%E5%9C%8B%E8%BB%8D%E6%BC%94-%E7%B5%82%E5%A0%B4%E4%B8%8A%E6%BC%B273%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BB%A5%E5%B9%B3%E7%9B%A4%E4%BD%9C%E6%94%B6-054949586.html",
+      "publish_time_taipei": "2024-10-14 13:49"
+    }
+  },
+  {
+    "event_id": "D148",
+    "date": "2024-10-14",
+    "headline": "快訊／台積電ADR創歷史新高！盤中沖上194.25美元",
+    "body": "受惠AI晶片與CoWoS先進封裝需求強勁，台積電ADR14日開盤半小時內最高衝上194.25美元，創歷史新高；台股台積電當日收1045元，17日將召開法說會。",
+    "source": "FTNN新聞網 • 1 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-10-14_23:34:57.210",
+      "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E5%89%B5%E6%AD%B7%E5%8F%B2%E6%96%B0%E9%AB%98-%E7%9B%A4%E4%B8%AD%E6%B2%96%E4%B8%8A194-25%E7%BE%8E%E5%85%83-144500752.html",
+      "publish_time_taipei": "2024-10-14 22:45"
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D162",
+    "date": "2024-10-19",
+    "headline": "美調查出貨華為 台積急滅火… 強調一向遵循所有法規",
+    "body": "外媒報導美國商務部正調查台積電是否間接為華為生產AI或手機晶片，若違規恐遭罰款或限制取得美國技術；台積電強調一向遵循所有適用法令與法規。",
+    "source": "聯合新聞網 • 2 小時前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-10-19_08:26:53.282",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%AA%BF%E6%9F%A5%E5%87%BA%E8%B2%A8%E8%8F%AF%E7%82%BA-%E5%8F%B0%E7%A9%8D%E6%80%A5%E6%BB%85%E7%81%AB-%E5%BC%B7%E8%AA%BF-%E5%90%91%E9%81%B5%E5%BE%AA%E6%89%80%E6%9C%89%E6%B3%95%E8%A6%8F-223114061.html",
+      "publish_time_taipei": "2024-10-19 06:31"
+    }
+  },
+  {
+    "event_id": "D161",
+    "date": "2024-10-19",
+    "headline": "趁台積電飆1100元先落袋為安！ 單周再爆3.79萬股民下車",
+    "body": "台積電法說後股價創1100元新高，集保統計截至18日股東人數降至139萬3942人，單週減少3.79萬人；投顧認為短線利多已出盡，下一焦點為輝達財報。",
+    "source": "Yahoo奇摩股市 • 25 分鐘前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-10-19_10:26:55.295",
+      "url": "https://tw.news.yahoo.com/%E8%B6%81%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%A3%861100%E5%85%83%E5%85%88%E8%90%BD%E8%A2%8B%E7%82%BA%E5%AE%89%EF%BC%81-%E5%96%AE%E5%91%A8%E5%86%8D%E7%88%86379%E8%90%AC%E8%82%A1%E6%B0%91%E4%B8%8B%E8%BB%8A-020128525.html",
+      "publish_time_taipei": "2024-10-19 10:01"
+    }
+  },
+  {
+    "event_id": "D160",
+    "date": "2024-10-19",
+    "headline": "法人：美國經濟與AI泡沫疑慮有解 台股拚轉強",
+    "body": "美股道瓊與標普再創新高，台股本週上漲585.63點、週線連二紅；法人認為美國經濟大幅衰退機率降低，台積電樂觀展望有助消除AI泡沫疑慮。",
+    "source": "中央社 • 43 分鐘前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-19_11:28:56.920",
+      "url": "https://tw.news.yahoo.com/%E6%B3%95%E4%BA%BA-%E7%BE%8E%E5%9C%8B%E7%B6%93%E6%BF%9F%E8%88%87ai%E6%B3%A1%E6%B2%AB%E7%96%91%E6%85%AE%E6%9C%89%E8%A7%A3-%E5%8F%B0%E8%82%A1%E6%8B%9A%E8%BD%89%E5%BC%B7-024521371.html",
+      "publish_time_taipei": "2024-10-19 10:45"
+    }
+  }
+]

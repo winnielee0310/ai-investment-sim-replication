@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D173",
+    "date": "2024-10-24",
+    "headline": "美股道瓊大跌409點大型股承壓　台積電ADR逆勢反漲1.20％",
+    "body": "美國10年期公債殖利率升抵三個月高點，美股23日道瓊跌409.94點收42514.95點、那指跌1.6%、費半跌1.14%，蘋果、輝達跌逾2%，台積電ADR逆勢漲1.2%。",
+    "source": "中廣新聞網 • 1 小時前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-24_09:15:18.342",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E5%A4%A7%E8%B7%8C409%E9%BB%9E%E5%A4%A7%E5%9E%8B%E8%82%A1%E6%89%BF%E5%A3%93-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E9%80%86%E5%8B%A2%E5%8F%8D%E6%BC%B21-20-000034560.html",
+      "publish_time_taipei": "2024-10-24 08:00"
+    }
+  },
+  {
+    "event_id": "D174",
+    "date": "2024-10-24",
+    "headline": "台積電晶片出現在華為產品　美眾院嚴正要求解釋",
+    "body": "美國眾議院美中戰略競爭特別委員會主席穆勒納爾要求商務部與台積電就晶片流入華為產品做出解釋；據報台積電已於10月中旬停止對相關客戶出貨。",
+    "source": "CTWANT • 27 分鐘前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-10-24_08:28:57.918",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%99%B6%E7%89%87%E5%87%BA%E7%8F%BE%E5%9C%A8%E8%8F%AF%E7%82%BA%E7%94%A2%E5%93%81-%E7%BE%8E%E7%9C%BE%E9%99%A2%E5%9A%B4%E6%AD%A3%E8%A6%81%E6%B1%82%E8%A7%A3%E9%87%8B-000123605.html",
+      "publish_time_taipei": "2024-10-24 08:01"
+    }
+  },
+  {
+    "event_id": "D172",
+    "date": "2024-10-24",
+    "headline": "台股震盪失守10日線 外資逆勢買超航空雙雄逾5萬張",
+    "body": "美國大選倒數兩週觀望氣氛濃，台股24日跌142.24點收23192.52點，跌破10日線；外資賣超66.85億元、賣超聯電逾2.7萬張，但買超華航、長榮航逾5.4萬張。",
+    "source": "中央社 • 1 小時前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-10-24_19:00:27.485",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%9C%87%E7%9B%AA%E5%A4%B1%E5%AE%8810%E6%97%A5%E7%B7%9A-%E5%A4%96%E8%B3%87%E9%80%86%E5%8B%A2%E8%B2%B7%E8%B6%85%E8%88%AA%E7%A9%BA%E9%9B%99%E9%9B%84%E9%80%BE5%E8%90%AC%E5%BC%B5-100936907.html",
+      "publish_time_taipei": "2024-10-24 18:09"
+    }
+  }
+]

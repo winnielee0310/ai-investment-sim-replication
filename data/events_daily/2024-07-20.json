@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D003",
+    "date": "2024-07-20",
+    "headline": "川普劍指台積電｢股價單週下跌70元｣! 謝金河：撞破瓷器店的灰犀牛",
+    "body": "謝金河指川普主張台灣應付保護費，造成台積電單週下跌70元、跌幅6.73%；費半單週大跌8.8%，台積電ADR一週跌近15%。",
+    "source": "Newtalk新聞",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "backfill_a09120c6f3b161cdceac8840",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%8A%8D%E6%8C%87%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E8%82%A1%E5%83%B9%E5%96%AE%E9%80%B1%E4%B8%8B%E8%B7%8C70%E5%85%83-%E8%AC%9D%E9%87%91%E6%B2%B3-%E6%92%9E%E7%A0%B4%E7%93%B7%E5%99%A8%E5%BA%97%E7%9A%84%E7%81%B0%E7%8A%80%E7%89%9B-015925560.html",
+      "publish_time_taipei": "2024-07-20 09:59"
+    }
+  },
+  {
+    "event_id": "D002",
+    "date": "2024-07-20",
+    "headline": "受益人數逾130萬！上班族最愛ETF 00878滿四周年 去年含息報酬勝大盤",
+    "body": "00878掛牌滿四年，規模逾2900億元、受益人超過130萬人，定期定額逾28萬戶；追蹤指數含息報酬47.8%，高於加權報酬指數的31.5%。",
+    "source": "太報",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "backfill_4c60493b2b3c4e406ac3502f",
+      "url": "https://tw.news.yahoo.com/%E5%8F%97%E7%9B%8A%E4%BA%BA%E6%95%B8%E9%80%BE130%E8%90%AC-%E4%B8%8A%E7%8F%AD%E6%97%8F%E6%9C%80%E6%84%9Betf-00878%E6%BB%BF%E5%9B%9B%E5%91%A8%E5%B9%B4-%E5%8E%BB%E5%B9%B4%E5%90%AB%E6%81%AF%E5%A0%B1%E9%85%AC%E5%8B%9D%E5%A4%A7%E7%9B%A4-063446750.html",
+      "publish_time_taipei": "2024-07-20 14:34"
+    }
+  },
+  {
+    "event_id": "D001",
+    "date": "2024-07-20",
+    "headline": "外資19日狂倒貨644億元！ 台股慘跌529點失守23000點",
+    "body": "受川普「保護費」說與美國可能加強晶片禁令影響，外資19日賣超台股644億元；台積電跌破千元收970元，加權指數重挫529點收22869點，單週下跌1047點。",
+    "source": "CTWANT",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_ea3916011a759f70c6b5439e",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%8719%E6%97%A5%E7%8B%82%E5%80%92%E8%B2%A8644%E5%84%84%E5%85%83-%E5%8F%B0%E8%82%A1%E6%85%98%E8%B7%8C529%E9%BB%9E%E5%A4%B1%E5%AE%8823000%E9%BB%9E-082147802.html",
+      "publish_time_taipei": "2024-07-20 16:21"
+    }
+  }
+]

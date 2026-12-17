@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D071",
+    "date": "2024-09-14",
+    "headline": "英特爾求助美商務部 抱怨美企太依賴台積電",
+    "body": "CNBC報導，英特爾執行長基辛格向美國商務部長雷蒙多表達美企過度依賴台積電的挫折感；雷蒙多隨後會見投資人，以台海風險為由強調在美國製造晶片的重要性。",
+    "source": "聯合新聞網 • 2 小時前",
+    "type": "negative",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-09-14_08:56:49.604",
+      "url": "https://tw.news.yahoo.com/%E8%8B%B1%E7%89%B9%E7%88%BE%E6%B1%82%E5%8A%A9%E7%BE%8E%E5%95%86%E5%8B%99%E9%83%A8-%E6%8A%B1%E6%80%A8%E7%BE%8E%E4%BC%81%E5%A4%AA%E4%BE%9D%E8%B3%B4%E5%8F%B0%E7%A9%8D%E9%9B%BB-223258165.html",
+      "publish_time_taipei": "2024-09-14 06:32"
+    }
+  },
+  {
+    "event_id": "D072",
+    "date": "2024-09-14",
+    "headline": "第六檔千億高息ETF出列 元大台灣高息低波創佳績",
+    "body": "元大台灣高息低波00713規模13日突破千億元，成為第六檔千億高息ETF；規模居首的仍為國泰永續高股息00878，達3175.73億元，今年以來增加約681億元。",
+    "source": "聯合新聞網 • 2 小時前",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "2024-09-14_08:56:14.447",
+      "url": "https://tw.news.yahoo.com/%E7%AC%AC%E5%85%AD%E6%AA%94%E5%8D%83%E5%84%84%E9%AB%98%E6%81%AFetf%E5%87%BA%E5%88%97-%E5%85%83%E5%A4%A7%E5%8F%B0%E7%81%A3%E9%AB%98%E6%81%AF%E4%BD%8E%E6%B3%A2%E5%89%B5%E4%BD%B3%E7%B8%BE-223918109.html",
+      "publish_time_taipei": "2024-09-14 06:39"
+    }
+  },
+  {
+    "event_id": "D070",
+    "date": "2024-09-14",
+    "headline": "重燃降息希望？美股創今年最大單周漲勢 Fed下周決策備受市場關注",
+    "body": "市場重燃Fed下週降息2碼期望，美股週五續漲，那指與標普單週分別漲6%與4%，創今年最大週漲幅；費半週線大漲10%，台積電ADR週漲約10%，降息2碼機率升至47%。",
+    "source": "聯合新聞網 • 1 小時前",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-09-14_20:36:14.954",
+      "url": "https://tw.news.yahoo.com/%E9%87%8D%E7%87%83%E9%99%8D%E6%81%AF%E5%B8%8C%E6%9C%9B-%E7%BE%8E%E8%82%A1%E5%89%B5%E4%BB%8A%E5%B9%B4%E6%9C%80%E5%A4%A7%E5%96%AE%E5%91%A8%E6%BC%B2%E5%8B%A2-fed%E4%B8%8B%E5%91%A8%E6%B1%BA%E7%AD%96%E5%82%99%E5%8F%97%E5%B8%82%E5%A0%B4%E9%97%9C%E6%B3%A8-111442837.html",
+      "publish_time_taipei": "2024-09-14 19:14"
+    }
+  }
+]

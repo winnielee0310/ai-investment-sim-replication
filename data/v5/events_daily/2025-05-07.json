@@ -1,0 +1,66 @@
+[
+  {
+    "event_id": "V5-0249",
+    "date": "2025-05-07",
+    "headline": "關稅威脅回來了？美股4大指數全下殺　道瓊重挫389點、那指跌154點",
+    "body": "美股6日四大指數收黑，市場靜待聯準會週三會議結果，川普擬對海外電影課100%關稅、揚言對藥品加稅。道瓊跌389.83點或0.95%，標普500跌0.77%，那斯達克跌154.58點或0.87%，費城半導體跌1.03%。",
+    "source": "三立新聞網 setn.com",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-05-07_05:52:19.922",
+      "url": "https://tw.news.yahoo.com/%E9%97%9C%E7%A8%85%E5%A8%81%E8%84%85%E5%9B%9E%E4%BE%86%E4%BA%86-%E7%BE%8E%E8%82%A14%E5%A4%A7%E6%8C%87%E6%95%B8%E5%85%A8%E4%B8%8B%E6%AE%BA-%E9%81%93%E7%93%8A%E9%87%8D%E6%8C%AB389%E9%BB%9E-%E9%82%A3%E6%8C%87%E8%B7%8C154%E9%BB%9E-203200015.html",
+      "publish_time_taipei": "2025-05-07 04:32"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0250",
+    "date": "2025-05-07",
+    "headline": "台股盤前／市場靜待Fed利率決議　美股收跌　台股恐續弱開出！",
+    "body": "美股5月6日全面收黑，道瓊跌389.83點收40,829點，標普500與那斯達克跌逾0.7%，費半跌逾1%，主因Fed利率決議前避險及美中貿易談判無新進展。台指期夜盤跌98點，台積電期貨盤後跌7元。台股前日跌10.4點收20,522.59點，外資買超157.5億元。",
+    "source": "三立新聞網 setn.com",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-05-07_07:44:28.332",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%89%8D-%E5%B8%82%E5%A0%B4%E9%9D%9C%E5%BE%85fed%E5%88%A9%E7%8E%87%E6%B1%BA%E8%AD%B0-%E7%BE%8E%E8%82%A1%E6%94%B6%E8%B7%8C-%E5%8F%B0%E8%82%A1%E6%81%90%E7%BA%8C%E5%BC%B1%E9%96%8B%E5%87%BA-223200534.html",
+      "publish_time_taipei": "2025-05-07 06:32"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0251",
+    "date": "2025-05-07",
+    "headline": "88歲伯伯靠00878爽退休 這次入帳56萬",
+    "body": "國泰永續高股息（00878）將於5月19日除息、6月13日入帳，每股配發0.47元，以4月30日收盤價20.31元計算，單次配息率2.31%，年化配息率9.26%。陳重銘分享一位88歲股民以15元發行價買進1200張，此次可領約56.4萬元股息。",
+    "source": "今日新聞NOWNEWS",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "00878",
+    "source_ref": {
+      "uid": "backfill_bcd1d724879b1800992f9463",
+      "url": "https://tw.news.yahoo.com/88%E6%AD%B2%E4%BC%AF%E4%BC%AF%E9%9D%A000878%E7%88%BD%E9%80%80%E4%BC%91-%E9%80%99%E6%AC%A1%E5%85%A5%E5%B8%B356%E8%90%AC-071136878.html",
+      "publish_time_taipei": "2025-05-07 15:11"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0252",
+    "date": "2025-05-07",
+    "headline": "621萬股民注意！00878、0056、0050等5天王配息恐縮水？專家示警",
+    "body": "美中關稅利空未退，市場擔憂高股息ETF配息能力受衝擊。據報導，0056帳上收益平準金約4.11元、季配1.07元，居五大高股息ETF之首；00878收益平準金僅0.35元，低於季配0.47元。投信法人示警穩定季配恐步00929後塵，分析師林漢偉則認為成立較久者已累積資本利得。",
+    "source": "Yahoo奇摩股市",
+    "type": "neutral",
+    "intensity": 1,
+    "related_stock": "0056",
+    "source_ref": {
+      "uid": "2025-05-07_17:02:05.189",
+      "url": "https://tw.news.yahoo.com/621%E8%90%AC%E8%82%A1%E6%B0%91%E6%B3%A8%E6%84%8F%EF%BC%8100878%E3%80%810056%E3%80%810050%E7%AD%895%E5%A4%A9%E7%8E%8B%E9%85%8D%E6%81%AF%E6%81%90%E7%B8%AE%E6%B0%B4%EF%BC%9F%E5%B0%88%E5%AE%B6%E7%A4%BA%E8%AD%A6-082730733.html",
+      "publish_time_taipei": "2025-05-07 17:24"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

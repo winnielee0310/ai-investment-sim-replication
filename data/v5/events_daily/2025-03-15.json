@@ -1,0 +1,82 @@
+[
+  {
+    "event_id": "V5-0072",
+    "date": "2025-03-15",
+    "headline": "川普嗆關稅戰打到底 美股陷震盪",
+    "body": "川普威脅對歐盟酒類課徵200%關稅，強調關稅戰「不會屈服」，對等關稅4月2日生效。美股13日全收黑，標普500跌1.39%至5,521.52點，較高點跌逾10%陷入修正區；那指跌1.96%，道瓊跌1.3%。密大3月消費者信心初值降至57.9。",
+    "source": "工商時報",
+    "type": "negative",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2025-03-15_08:03:55.486",
+      "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%97%86%E9%97%9C%E7%A8%85%E6%88%B0%E6%89%93%E5%88%B0%E5%BA%95-%E7%BE%8E%E8%82%A1%E9%99%B7%E9%9C%87%E7%9B%AA-201000082.html",
+      "publish_time_taipei": "2025-03-15 04:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0074",
+    "date": "2025-03-15",
+    "headline": "反映獲利 國泰金股利將贏去年",
+    "body": "國泰金14日法說會，總經理李長庚表示下月董事會決定股利，將爭取「優於去年的股利」，去年現金股利2元。去年稅後純益1,112億元創歷史次高，財務長預期殖利率比去年更好。國壽已第三年未上繳現金股利，接軌ICS可達190％。",
+    "source": "工商時報",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2882",
+    "source_ref": {
+      "uid": "2025-03-15_06:08:26.395",
+      "url": "https://tw.news.yahoo.com/%E5%8F%8D%E6%98%A0%E7%8D%B2%E5%88%A9-%E5%9C%8B%E6%B3%B0%E9%87%91%E8%82%A1%E5%88%A9%E5%B0%87%E8%B4%8F%E5%8E%BB%E5%B9%B4-201000343.html",
+      "publish_time_taipei": "2025-03-15 04:10"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0075",
+    "date": "2025-03-15",
+    "headline": "誰說高股息不吃香？00919、0056…六檔今年報酬全是「正」它年化12％最兇、下周一是最後買進日",
+    "body": "美國總統川普打亂全球股市節奏，台股震盪，高股息ETF重受青睞。統計6檔規模千億的高股息ETF，近一次年化配息率以00919的12.11%最高，元大高股息（0056）與00713亦達10%以上；近一年實際配息率0056為10.3%，居第二。",
+    "source": "中時財經即時",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "0056",
+    "source_ref": {
+      "uid": "2025-03-15_11:26:26.036",
+      "url": "https://tw.news.yahoo.com/%E8%AA%B0%E8%AA%AA%E9%AB%98%E8%82%A1%E6%81%AF%E4%B8%8D%E5%90%83%E9%A6%99-00919-0056-%E5%85%AD%E6%AA%94%E4%BB%8A%E5%B9%B4%E5%A0%B1%E9%85%AC%E5%85%A8%E6%98%AF-%E6%AD%A3-020309174.html",
+      "publish_time_taipei": "2025-03-15 10:03"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0073",
+    "date": "2025-03-15",
+    "headline": "輝達回神美股止穩 投顧：關注GTC大會與Fed利率決策",
+    "body": "受美國關稅政策拖累，台股本週下挫608.02點、跌幅2.69%，失守年線，外資14日賣超104.85億元。美股週五反彈，費半漲3.27%，輝達漲5.27%。投顧指市場關注下週輝達GTC大會與Fed利率決議。",
+    "source": "中央社",
+    "type": "neutral",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "backfill_d05017bedc87ed0c98cead25",
+      "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E5%9B%9E%E7%A5%9E%E7%BE%8E%E8%82%A1%E6%AD%A2%E7%A9%A9-%E6%8A%95%E9%A1%A7-%E9%97%9C%E6%B3%A8gtc%E5%A4%A7%E6%9C%83%E8%88%87fed%E5%88%A9%E7%8E%87%E6%B1%BA%E7%AD%96-061406202.html",
+      "publish_time_taipei": "2025-03-15 14:14"
+    },
+    "label_model": "claude-opus-5-5"
+  },
+  {
+    "event_id": "V5-0076",
+    "date": "2025-03-15",
+    "headline": "鴻海擬配息5.8元創新高！董座：GB200良率達量產　輝達股價跳漲5%",
+    "body": "鴻海14日法說會公布2024年稅後純益1527.05億元，年增7%，EPS 11.01元創17年新高，擬配息5.8元。董事長劉揚偉表示代工輝達GB200良率已達量產標準，短期訂單無大變動，將關注川普關稅政策；財務長指今年資本支出將增加20%以上。",
+    "source": "CTWANT",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "2317",
+    "source_ref": {
+      "uid": "2025-03-15_20:13:13.692",
+      "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E6%93%AC%E9%85%8D%E6%81%AF5-8%E5%85%83%E5%89%B5%E6%96%B0%E9%AB%98-%E8%91%A3%E5%BA%A7-gb200%E8%89%AF%E7%8E%87%E9%81%94%E9%87%8F%E7%94%A2-%E8%BC%9D%E9%81%94%E8%82%A1%E5%83%B9%E8%B7%B3%E6%BC%B25-103728458.html",
+      "publish_time_taipei": "2025-03-15 18:37"
+    },
+    "label_model": "claude-opus-5-5"
+  }
+]

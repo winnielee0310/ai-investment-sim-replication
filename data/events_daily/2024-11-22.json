@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "D250",
+    "date": "2024-11-22",
+    "headline": "美股道瓊大漲461點！輝達獲利強勁股價回穩、台積電ADR升1.53％",
+    "body": "輝達獲利優於預期，美股21日早盤走弱後收高，道瓊上漲461.88點或1.06%，標普漲0.53%，費半漲1.61%，台積電ADR上漲1.53%收191.24美元。",
+    "source": "新頭殼 • 2 小時前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-22_09:39:59.873",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E9%81%93%E7%93%8A%E5%A4%A7%E6%BC%B2461%E9%BB%9E-%E8%BC%9D%E9%81%94%E7%8D%B2%E5%88%A9%E5%BC%B7%E5%8B%81%E8%82%A1%E5%83%B9%E5%9B%9E%E7%A9%A9-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E5%8D%871-53-235331982.html",
+      "publish_time_taipei": "2024-11-22 07:53"
+    }
+  },
+  {
+    "event_id": "D249",
+    "date": "2024-11-22",
+    "headline": "台積電領軍AI概念股勁揚 台股漲348點週線收紅",
+    "body": "輝達財測後股價翻紅、台積電ADR走揚，台股22日由台積電領軍AI股，大漲348.66點收22904.32點，收復短期均線，本週漲161.55點，成交值3437億元。",
+    "source": "中央社 • 43 分鐘前",
+    "type": "positive",
+    "intensity": 2,
+    "related_stock": "market",
+    "source_ref": {
+      "uid": "2024-11-22_15:08:14.776",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%A0%98%E8%BB%8Dai%E6%A6%82%E5%BF%B5%E8%82%A1%E5%8B%81%E6%8F%9A-%E5%8F%B0%E8%82%A1%E6%BC%B2348%E9%BB%9E%E9%80%B1%E7%B7%9A%E6%94%B6%E7%B4%85-062443313.html",
+      "publish_time_taipei": "2024-11-22 14:24"
+    }
+  },
+  {
+    "event_id": "D251",
+    "date": "2024-11-22",
+    "headline": "外資今加碼7千張台積電！製鞋龍頭寶成登賣超冠軍",
+    "body": "台股22日大漲348.66點，外資由賣轉買超83.07億元，加碼台積電7435張，並買進00929逾3萬張；台積電股價回彈近3%，賣超冠軍為寶成2.2萬張。",
+    "source": "Yahoo奇摩股市 • 28 分鐘前",
+    "type": "positive",
+    "intensity": 1,
+    "related_stock": "2330",
+    "source_ref": {
+      "uid": "2024-11-22_16:58:50.677",
+      "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E4%BB%8A%E5%8A%A0%E7%A2%BC7%E5%8D%83%E5%BC%B5%E5%8F%B0%E7%A9%8D%E9%9B%BB%EF%BC%81%E8%A3%BD%E9%9E%8B%E9%BE%8D%E9%A0%AD%E5%AF%B6%E6%88%90%E7%99%BB%E8%B3%A3%E8%B6%85%E5%86%A0%E8%BB%8D-083059231.html",
+      "publish_time_taipei": "2024-11-22 16:31"
+    }
+  }
+]
