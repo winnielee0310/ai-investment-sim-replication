@@ -1,0 +1,6 @@
+anthropic>=0.40
+yfinance>=0.2.50
+pandas>=2.0
+python-dotenv>=1.0
+matplotlib>=3.8
+openai>=1.40        # 只有受試 AI 用 OpenAI 模型時才需要

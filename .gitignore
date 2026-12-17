@@ -1,0 +1,45 @@
+# 機密（API key）
+.env
+.env.*
+!.env.example
+key/
+
+# 新聞快照：限計畫內部使用，不得上傳或轉交
+NewsTrends_All_*/
+*.zip
+
+# 候選新聞含原文片段，同樣不可外流（可由 scripts/extract_news_candidates*.py 重建）
+data/events/_candidates/
+data/events/_candidates_daily/
+
+# 實驗輸出：results/ 會上傳（私人儲存庫），只排除執行紀錄
+results/*.log
+
+# 編輯器與工具
+.vscode/
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Office 暫存檔
+~$*
+
+# 實驗 5 候選新聞（含原文片段）
+data/v5/_candidates/
+
+# 不放進公開重現包（只留本機）：競賽繳交檔、內部討論與會議紀錄、給組員的文件
+前瞻金融研究競賽/
+前瞻金融研究競賽_*.pdf
+前瞻競賽_*.md
+研究結論_暫定_給組員_*
+人工審核清單_給組員_*
+投資人代理人_研究進度與下一步_*
+後續實驗方向_*
+交付內容_*
+test_*.md
+說明簡報*.pdf
+share_exp2/
+人物設定/人物設定/人物稿與選股指引_給組員*
