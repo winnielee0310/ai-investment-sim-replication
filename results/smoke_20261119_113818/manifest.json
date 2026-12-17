@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-11-19T11:38:20",
+  "model": "claude-sonnet-4-6",
+  "max_tokens": 500,
+  "agents": [
+    "lin_yijun"
+  ],
+  "days": [
+    "2024-07-17",
+    "2024-07-18",
+    "2024-07-19",
+    "2024-07-22",
+    "2024-07-23"
+  ],
+  "rounds": 1,
+  "memory_limit": 10,
+  "fee_rate": 0.001425,
+  "fee_min": 20,
+  "tax_rate": {
+    "2330": 0.003,
+    "2454": 0.003,
+    "0050": 0.001,
+    "00878": 0.001
+  },
+  "data_fingerprint": "ee3d02b9fa3a7bea"
+}

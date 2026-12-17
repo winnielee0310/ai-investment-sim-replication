@@ -1,0 +1,66 @@
+{
+  "created_at": "2026-11-21T16:27:55",
+  "mock": false,
+  "models": [
+    "claude-opus-5-5",
+    "gpt-6.2-sol"
+  ],
+  "model_config": {
+    "claude-opus-5-5": {
+      "provider": "anthropic",
+      "effort": "xhigh",
+      "max_tokens": 32000
+    },
+    "gpt-6.2-sol": {
+      "provider": "openai",
+      "effort": "xhigh",
+      "max_tokens": 32000
+    }
+  },
+  "groups": [
+    "memory",
+    "nomemory"
+  ],
+  "agents": [
+    "lin_yijun",
+    "chen_jianhong",
+    "huang_shumei"
+  ],
+  "rounds": 2,
+  "days": [
+    "2024-07-17",
+    "2024-07-18",
+    "2024-07-19",
+    "2024-07-20",
+    "2024-07-21",
+    "2024-07-22",
+    "2024-07-23",
+    "2024-07-24",
+    "2024-07-25",
+    "2024-07-26",
+    "2024-07-27",
+    "2024-07-28",
+    "2024-07-29",
+    "2024-07-30",
+    "2024-07-31",
+    "2024-08-01",
+    "2024-08-02",
+    "2024-08-03",
+    "2024-08-04",
+    "2024-08-05",
+    "2024-08-06",
+    "2024-08-07",
+    "2024-08-08",
+    "2024-08-09"
+  ],
+  "memory_days": 10,
+  "monologue_chars": [
+    200,
+    300
+  ],
+  "summary_chars": [
+    100,
+    150
+  ],
+  "events_dir": "data/events_daily"
+}

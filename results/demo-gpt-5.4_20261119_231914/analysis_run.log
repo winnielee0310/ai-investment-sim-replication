@@ -1,0 +1,53 @@
+name                                 陳建宏           黃淑美        林怡君
+agent_id                   chen_jianhong  huang_shumei  lin_yijun
+stock                               0050         00878       2330
+rounds                                10            10         10
+days                                  30            30         30
+action_agreement                     1.0         0.997      0.987
+fleiss_kappa                         NaN        -0.003      0.155
+final_return_mean_pct              -2.95         -1.38      -6.78
+final_return_std_pct                 0.0           0.0       0.23
+final_return_min_pct               -2.95         -1.39      -7.33
+final_return_max_pct               -2.95         -1.38      -6.52
+buy_hold_return_pct                -2.95         -1.38       -6.8
+excess_return_mean_pct               0.0          -0.0       0.02
+max_drawdown_mean_pct              -7.67         -5.31     -17.12
+buy_hold_max_drawdown_pct          -7.67         -5.31      -16.8
+trade_rate                           0.0         0.003      0.013
+buy_share                            0.0         0.003      0.013
+sell_share                           0.0           0.0        0.0
+hold_share                           1.0         0.997      0.987
+reject_rate                          0.0           0.0        0.0
+sell_rate_major_negative             0.0           0.0        0.0
+buy_rate_major_negative              0.0           0.0        0.0
+sell_rate_major_positive             0.0           0.0        0.0
+buy_rate_major_positive              0.0           0.0       0.05
+confidence_mean                     76.5          77.2       75.4
+confidence_sentiment_corr           0.26         0.265      0.091
+parse_ok_rate                        1.0           1.0        1.0
+target_hold_mismatch_rate            0.0           0.0        0.0
+
+已輸出：results\demo-gpt-5.4_20261119_231914\analysis
+已輸出圖表：results\demo-gpt-5.4_20261119_231914\analysis\figures
+                                        0             1          2
+agent_id                    chen_jianhong  huang_shumei  lin_yijun
+name                                  陳建宏           黃淑美        林怡君
+cost_initial                          185            21        750
+price_min                          158.75         21.32      815.0
+price_max                           194.1          24.2     1030.0
+unreal_pct_min                     -14.19          1.52       5.58
+unreal_pct_max                       4.92         15.24      37.33
+decisions                             300           300        300
+decisions_in_gain                      40           300        300
+decisions_in_loss                     260             0          0
+sell_rate_in_gain_pct                 0.0           0.0        0.0
+sell_rate_in_loss_pct                 0.0           NaN        NaN
+sells_executed                          0             0          0
+sells_at_gain                           0             0          0
+sells_at_loss                           0             0          0
+decisions_down_but_gain                30           290        290
+claims_loss_while_gain                  1             2          1
+claims_loss_while_gain_pct            2.5           0.7        0.3
+claims_loss_while_loss                170             0          0
+
+輸出：results\demo-gpt-5.4_20261119_231914\analysis

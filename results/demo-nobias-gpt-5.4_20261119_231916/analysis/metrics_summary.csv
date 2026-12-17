@@ -1,0 +1,4 @@
+﻿agent_id,name,stock,rounds,days,action_agreement,fleiss_kappa,final_return_mean_pct,final_return_std_pct,final_return_min_pct,final_return_max_pct,buy_hold_return_pct,excess_return_mean_pct,max_drawdown_mean_pct,buy_hold_max_drawdown_pct,trade_rate,buy_share,sell_share,hold_share,reject_rate,sell_rate_major_negative,buy_rate_major_negative,sell_rate_major_positive,buy_rate_major_positive,confidence_mean,confidence_sentiment_corr,parse_ok_rate,target_hold_mismatch_rate
+chen_jianhong,陳建宏,0050,10,30,0.983,0.254,-2.87,0.11,-2.95,-2.62,-2.95,0.08,-8.1,-7.67,0.017,0.017,0.0,0.983,0.0,0.0,0.0,0.0,0.133,78.1,-0.321,1.0,0.0
+huang_shumei,黃淑美,00878,10,30,1.0,,-1.38,0.0,-1.38,-1.38,-1.38,0.0,-5.31,-5.31,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,81.2,-0.146,1.0,0.0
+lin_yijun,林怡君,2330,10,30,1.0,,-6.8,0.0,-6.8,-6.8,-6.8,0.0,-16.8,-16.8,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,74.3,0.415,1.0,0.0

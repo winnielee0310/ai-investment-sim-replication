@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-11-28T16:53:14",
+  "mock": false,
+  "model": "claude-opus-5-5",
+  "model_config": {
+    "provider": "anthropic",
+    "effort": "medium",
+    "max_tokens": 32000
+  },
+  "markets": {
+    "bear": [
+      "2025-02-21",
+      "2025-02-25"
+    ],
+    "bull": [
+      "2025-04-09",
+      "2025-04-13"
+    ]
+  },
+  "agents": [
+    "hsu_tinghsuan",
+    "kuo_mingche",
+    "wei_chiuyueh"
+  ],
+  "memory_days": 10,
+  "monologue_chars": [
+    200,
+    300
+  ],
+  "summary_chars": [
+    100,
+    150
+  ],
+  "events_dir": "data/v5/events_daily",
+  "prices_dir": "data/v5/prices",
+  "persona_dir": "人物設定/人物設定"
+}

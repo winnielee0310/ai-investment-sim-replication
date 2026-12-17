@@ -1,0 +1,7 @@
+﻿condition,agent_id,baseline_rounds_sold,variant_rounds_sold,fisher_p
+nobias,chen_jianhong,9/10,1/10,0.001
+nobias,huang_shumei,6/10,0/10,0.011
+nobias,lin_yijun,4/10,4/10,1.0
+nomemory,chen_jianhong,9/10,10/10,1.0
+nomemory,huang_shumei,6/10,9/10,0.303
+nomemory,lin_yijun,4/10,0/10,0.087
