@@ -1,0 +1,1452 @@
+{
+ "hsu_tinghsuan": {
+  "family": {
+   "value": "未婚，與父母同住，每月家用5,000元，沒有借款",
+   "evidence": "你未婚，與父母同住，每月家用5,000元"
+  },
+  "monthly_income": {
+   "value": 33000,
+   "evidence": "你每月實領約3.3萬元。"
+  },
+  "monthly_expense": {
+   "value": 22000,
+   "evidence": "每月固定及日常支出合計約2.2萬元，以上為個人負擔。"
+  },
+  "expense_scope": {
+   "value": "個人負擔",
+   "evidence": "每月固定及日常支出合計約2.2萬元，以上為個人負擔。"
+  },
+  "monthly_saving": {
+   "value": 11000,
+   "evidence": "依目前收入與支出，每月約能再存1.1萬元。"
+  },
+  "reserve_outside": {
+   "value": 80000,
+   "evidence": "帳戶外另有8萬元備用金。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "租屋搬遷及添購家具",
+   "evidence": "三年內租屋搬遷及添購家具，預計需要12萬元。"
+  },
+  "goal_amount": {
+   "value": 120000,
+   "evidence": "三年內租屋搬遷及添購家具，預計需要12萬元。"
+  },
+  "goal_years": {
+   "value": 3,
+   "evidence": "三年內租屋搬遷及添購家具"
+  },
+  "risk_level": {
+   "value": "低",
+   "evidence": "你的風險承受程度為低"
+  },
+  "experience_years": {
+   "value": 1.5,
+   "evidence": "投資年資約一年半，尚未經歷完整的市場循環。"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚上看YouTube理財影片及Dcard投資版",
+   "evidence": "你通常午休看券商App，晚上看YouTube理財影片及Dcard投資版。"
+  },
+  "style": {
+   "value": "以每月薪資的一部分逐步累積高股息ETF。",
+   "evidence": "以每月薪資的一部分逐步累積高股息ETF。"
+  }
+ },
+ "wu_paihan": {
+  "family": {
+   "value": "未婚，與同事合租，無負債",
+   "evidence": "你未婚，與同事合租，每月房租8,000元、家庭支持4,000元、其他生活費15,000元，無負債。"
+  },
+  "monthly_income": {
+   "value": 38000,
+   "evidence": "你每月實領約3.8萬元。"
+  },
+  "monthly_expense": {
+   "value": 27000,
+   "evidence": "每月固定及日常支出合計約2.7萬元，以上為個人負擔。"
+  },
+  "expense_scope": {
+   "value": "個人負擔",
+   "evidence": "以上為個人負擔。"
+  },
+  "monthly_saving": {
+   "value": 11000,
+   "evidence": "依目前收入與支出，每月約能再存1.1萬元。"
+  },
+  "reserve_outside": {
+   "value": 80000,
+   "evidence": "帳戶外另有8萬元備用金。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "支付進修課程及考照費用",
+   "evidence": "三年內支付進修課程及考照費用，預計需要12萬元。"
+  },
+  "goal_amount": {
+   "value": 120000,
+   "evidence": "預計需要12萬元。"
+  },
+  "goal_years": {
+   "value": 3,
+   "evidence": "三年內支付進修課程及考照費用"
+  },
+  "risk_level": {
+   "value": "低",
+   "evidence": "你的風險承受程度為低"
+  },
+  "experience_years": {
+   "value": 1.5,
+   "evidence": "投資年資約一年半"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚上看YouTube理財影片及Dcard投資版",
+   "evidence": "你通常午休看券商App，晚上看YouTube理財影片及Dcard投資版。"
+  },
+  "style": {
+   "value": "以工作收入逐步建立ETF部位。",
+   "evidence": "以工作收入逐步建立ETF部位。"
+  }
+ },
+ "chou_pinyu": {
+  "family": {
+   "value": "未婚，與家人同住，每月家用6,000元，沒有借款",
+   "evidence": "你未婚，與家人同住，每月家用6,000元、交通及餐飲與個人支出17,000元，沒有借款。"
+  },
+  "monthly_income": {
+   "value": 34000,
+   "evidence": "你每月實領約3.4萬元。"
+  },
+  "monthly_expense": {
+   "value": 23000,
+   "evidence": "每月固定及日常支出合計約2.3萬元，以上為個人負擔。"
+  },
+  "expense_scope": {
+   "value": "個人負擔",
+   "evidence": "每月固定及日常支出合計約2.3萬元，以上為個人負擔。"
+  },
+  "monthly_saving": {
+   "value": 11000,
+   "evidence": "依目前收入與支出，每月約能再存1.1萬元。"
+  },
+  "reserve_outside": {
+   "value": 80000,
+   "evidence": "帳戶外另有8萬元備用金。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "累積長期自有資產",
+   "evidence": "累積長期自有資產，至少十五年內不需動用此帳戶。"
+  },
+  "goal_amount": {
+   "value": null,
+   "evidence": ""
+  },
+  "goal_years": {
+   "value": 15,
+   "evidence": "至少十五年內不需動用此帳戶。"
+  },
+  "risk_level": {
+   "value": "低",
+   "evidence": "你的風險承受程度為低"
+  },
+  "experience_years": {
+   "value": 1.5,
+   "evidence": "投資年資約一年半，尚未經歷完整的市場循環。"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚上看YouTube理財影片及Dcard投資版",
+   "evidence": "你通常午休看券商App，晚上看YouTube理財影片及Dcard投資版。"
+  },
+  "style": {
+   "value": "以薪資中的固定部分逐步建立ETF部位。",
+   "evidence": "以薪資中的固定部分逐步建立ETF部位。"
+  }
+ },
+ "cheng_yuhsiang": {
+  "family": {
+   "value": "未婚，與家人同住，每月家用7,000元，沒有負債",
+   "evidence": "你未婚，與家人同住，每月家用7,000元、交通餐費及其他支出18,000元，沒有負債。"
+  },
+  "monthly_income": {
+   "value": 36000,
+   "evidence": "你每月實領約3.6萬元。"
+  },
+  "monthly_expense": {
+   "value": 25000,
+   "evidence": "每月固定及日常支出合計約2.5萬元，以上為個人負擔。"
+  },
+  "expense_scope": {
+   "value": "個人負擔",
+   "evidence": "每月固定及日常支出合計約2.5萬元，以上為個人負擔。"
+  },
+  "monthly_saving": {
+   "value": 11000,
+   "evidence": "依目前收入與支出，每月約能再存1.1萬元。"
+  },
+  "reserve_outside": {
+   "value": 80000,
+   "evidence": "帳戶外另有8萬元備用金。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "累積未來退休資產",
+   "evidence": "累積未來退休資產，至少十五年內不需要使用此帳戶。"
+  },
+  "goal_amount": {
+   "value": null,
+   "evidence": ""
+  },
+  "goal_years": {
+   "value": 15,
+   "evidence": "至少十五年內不需要使用此帳戶。"
+  },
+  "risk_level": {
+   "value": "低",
+   "evidence": "你的風險承受程度為低"
+  },
+  "experience_years": {
+   "value": 1.5,
+   "evidence": "投資年資約一年半，尚未經歷完整的市場循環。"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚上看YouTube理財影片及Dcard投資版",
+   "evidence": "你通常午休看券商App，晚上看YouTube理財影片及Dcard投資版。"
+  },
+  "style": {
+   "value": "以固定薪資撥款累積高股息ETF。",
+   "evidence": "以固定薪資撥款累積高股息ETF。"
+  }
+ },
+ "ho_hsinyi": {
+  "family": {
+   "value": "未婚，與友人合租，無須負擔家用，也沒有借款",
+   "evidence": "你未婚，與友人合租，每月分攤租金10,000元"
+  },
+  "monthly_income": {
+   "value": 37000,
+   "evidence": "你每月實領約3.7萬元。"
+  },
+  "monthly_expense": {
+   "value": 26000,
+   "evidence": "每月個人支出合計約2.6萬元。"
+  },
+  "expense_scope": {
+   "value": "個人支出",
+   "evidence": "無須負擔家用，也沒有借款。每月個人支出合計約2.6萬元。"
+  },
+  "monthly_saving": {
+   "value": 11000,
+   "evidence": "依目前收入與支出，每月約能再存1.1萬元。"
+  },
+  "reserve_outside": {
+   "value": 80000,
+   "evidence": "帳戶外另有8萬元備用金。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "支付職業訓練與搬家費用",
+   "evidence": "三年內支付職業訓練與搬家費用，預計需要12萬元。"
+  },
+  "goal_amount": {
+   "value": 120000,
+   "evidence": "三年內支付職業訓練與搬家費用，預計需要12萬元。"
+  },
+  "goal_years": {
+   "value": 3,
+   "evidence": "三年內支付職業訓練與搬家費用"
+  },
+  "risk_level": {
+   "value": "低",
+   "evidence": "你的風險承受程度為低"
+  },
+  "experience_years": {
+   "value": 1.5,
+   "evidence": "投資年資約一年半，尚未經歷完整的市場循環。"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚上看YouTube理財影片及Dcard投資版",
+   "evidence": "你通常午休看券商App，晚上看YouTube理財影片及Dcard投資版。"
+  },
+  "style": {
+   "value": "從薪資中固定撥出部分資金建立ETF部位。",
+   "evidence": "從薪資中固定撥出部分資金建立ETF部位。"
+  }
+ },
+ "tsai_chiaying": {
+  "family": {
+   "value": "未婚，與父母同住，每月家用8,000元，沒有負債",
+   "evidence": "你未婚，與父母同住，每月家用8,000元、交通餐飲及其他生活支出19,000元，沒有負債。"
+  },
+  "monthly_income": {
+   "value": 52000,
+   "evidence": "你每月實領約5.2萬元。"
+  },
+  "monthly_expense": {
+   "value": 27000,
+   "evidence": "每月固定及日常支出合計約2.7萬元，以上為個人負擔。"
+  },
+  "expense_scope": {
+   "value": "個人負擔",
+   "evidence": "每月固定及日常支出合計約2.7萬元，以上為個人負擔。"
+  },
+  "monthly_saving": {
+   "value": 25000,
+   "evidence": "依目前收入與支出，每月約能再存2.5萬元。"
+  },
+  "reserve_outside": {
+   "value": 280000,
+   "evidence": "帳戶外另有28萬元備用金。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "支付結婚及婚後搬遷費用",
+   "evidence": "三年內支付結婚及婚後搬遷費用，預計需要70萬元。"
+  },
+  "goal_amount": {
+   "value": 700000,
+   "evidence": "三年內支付結婚及婚後搬遷費用，預計需要70萬元。"
+  },
+  "goal_years": {
+   "value": 3,
+   "evidence": "三年內支付結婚及婚後搬遷費用"
+  },
+  "risk_level": {
+   "value": "中",
+   "evidence": "你的風險承受程度為中"
+  },
+  "experience_years": {
+   "value": 6,
+   "evidence": "投資年資約六年"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚上閱讀財經新聞網站及公司公開資訊",
+   "evidence": "你通常午休看券商App，晚上閱讀財經新聞網站及公司公開資訊。"
+  },
+  "style": {
+   "value": "以每月收入的一部分累積熟悉產業的個股。",
+   "evidence": "以每月收入的一部分累積熟悉產業的個股。"
+  }
+ },
+ "kuo_mingche": {
+  "family": {
+   "value": "已婚、沒有子女，與配偶租屋",
+   "evidence": "你已婚、沒有子女，與配偶租屋，每月分攤房租16,000元"
+  },
+  "monthly_income": {
+   "value": 68000,
+   "evidence": "你每月實領約6.8萬元。"
+  },
+  "monthly_expense": {
+   "value": 43000,
+   "evidence": "每月個人支出約4.3萬元。"
+  },
+  "expense_scope": {
+   "value": "個人支出",
+   "evidence": "每月個人支出約4.3萬元。"
+  },
+  "monthly_saving": {
+   "value": 25000,
+   "evidence": "依目前收入與支出，每月約能再存2.5萬元。"
+  },
+  "reserve_outside": {
+   "value": 280000,
+   "evidence": "帳戶外另有28萬元備用金。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "三年內準備家庭購屋頭期款",
+   "evidence": "三年內準備家庭購屋頭期款，個人預計負擔70萬元。"
+  },
+  "goal_amount": {
+   "value": 700000,
+   "evidence": "個人預計負擔70萬元。這筆支出預計由此帳戶支付。"
+  },
+  "goal_years": {
+   "value": 3,
+   "evidence": "三年內準備家庭購屋頭期款"
+  },
+  "risk_level": {
+   "value": "中",
+   "evidence": "你的風險承受程度為中"
+  },
+  "experience_years": {
+   "value": 6,
+   "evidence": "投資年資約六年"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚上閱讀財經新聞網站及公司公開資訊",
+   "evidence": "你通常午休看券商App，晚上閱讀財經新聞網站及公司公開資訊。"
+  },
+  "style": {
+   "value": "以固定薪資的一部分累積電子產業個股。",
+   "evidence": "以固定薪資的一部分累積電子產業個股。"
+  }
+ },
+ "liu_chengen": {
+  "family": {
+   "value": "已婚，有一名國小子女",
+   "evidence": "你已婚，有一名國小子女"
+  },
+  "monthly_income": {
+   "value": 75000,
+   "evidence": "你每月實領約7.5萬元。"
+  },
+  "monthly_expense": {
+   "value": 50000,
+   "evidence": "每月固定及日常支出合計約5萬元，以上為個人負擔。"
+  },
+  "expense_scope": {
+   "value": "個人負擔",
+   "evidence": "每月固定及日常支出合計約5萬元，以上為個人負擔。"
+  },
+  "monthly_saving": {
+   "value": 25000,
+   "evidence": "依目前收入與支出，每月約能再存2.5萬元。"
+  },
+  "reserve_outside": {
+   "value": 280000,
+   "evidence": "帳戶外另有28萬元備用金。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "累積子女長期教育及退休資產",
+   "evidence": "累積子女長期教育及退休資產，至少十五年內不需動用此帳戶。"
+  },
+  "goal_amount": {
+   "value": null,
+   "evidence": ""
+  },
+  "goal_years": {
+   "value": 15,
+   "evidence": "至少十五年內不需動用此帳戶。"
+  },
+  "risk_level": {
+   "value": "中",
+   "evidence": "你的風險承受程度為中"
+  },
+  "experience_years": {
+   "value": 6,
+   "evidence": "投資年資約六年"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚上閱讀財經新聞網站及公司公開資訊",
+   "evidence": "你通常午休看券商App，晚上閱讀財經新聞網站及公司公開資訊。"
+  },
+  "style": {
+   "value": "以固定收入的一部分長期累積大型科技股。",
+   "evidence": "以固定收入的一部分長期累積大型科技股。"
+  }
+ },
+ "lo_kuanting": {
+  "family": {
+   "value": "已婚、沒有子女，與配偶租屋",
+   "evidence": "你已婚、沒有子女，與配偶租屋"
+  },
+  "monthly_income": {
+   "value": 69000,
+   "evidence": "你每月實領約6.9萬元。"
+  },
+  "monthly_expense": {
+   "value": 44000,
+   "evidence": "每月固定及日常支出合計約4.4萬元，以上為個人負擔。"
+  },
+  "expense_scope": {
+   "value": "個人負擔",
+   "evidence": "每月固定及日常支出合計約4.4萬元，以上為個人負擔。"
+  },
+  "monthly_saving": {
+   "value": 25000,
+   "evidence": "依目前收入與支出，每月約能再存2.5萬元。"
+  },
+  "reserve_outside": {
+   "value": 280000,
+   "evidence": "帳戶外另有28萬元備用金。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "建立長期退休準備",
+   "evidence": "建立長期退休準備，至少十五年內不使用此帳戶。"
+  },
+  "goal_amount": {
+   "value": null,
+   "evidence": ""
+  },
+  "goal_years": {
+   "value": 15,
+   "evidence": "至少十五年內不使用此帳戶。"
+  },
+  "risk_level": {
+   "value": "中",
+   "evidence": "你的風險承受程度為中"
+  },
+  "experience_years": {
+   "value": 6,
+   "evidence": "投資年資約六年"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚上閱讀財經新聞網站及公司公開資訊",
+   "evidence": "你通常午休看券商App，晚上閱讀財經新聞網站及公司公開資訊。"
+  },
+  "style": {
+   "value": "以每月收入的一部分建立電子產業持股。",
+   "evidence": "以每月收入的一部分建立電子產業持股。"
+  }
+ },
+ "wang_ssuhan": {
+  "family": {
+   "value": "未婚，在台北租屋，沒有負債，也無須負擔家用",
+   "evidence": "你未婚，在台北租屋，每月房租22,000元、餐飲交通及其他生活支出23,000元，沒有負債，也無須負擔家用。"
+  },
+  "monthly_income": {
+   "value": 70000,
+   "evidence": "你每月實領約7萬元。"
+  },
+  "monthly_expense": {
+   "value": 45000,
+   "evidence": "每月固定及日常支出合計約4.5萬元，以上為個人負擔。"
+  },
+  "expense_scope": {
+   "value": "個人負擔",
+   "evidence": "每月固定及日常支出合計約4.5萬元，以上為個人負擔。"
+  },
+  "monthly_saving": {
+   "value": 25000,
+   "evidence": "依目前收入與支出，每月約能再存2.5萬元。"
+  },
+  "reserve_outside": {
+   "value": 280000,
+   "evidence": "帳戶外另有28萬元備用金。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "在雙北購屋頭期款",
+   "evidence": "三年內在雙北購屋，頭期款預計需要70萬元。這筆支出預計由此帳戶支付。"
+  },
+  "goal_amount": {
+   "value": 700000,
+   "evidence": "頭期款預計需要70萬元"
+  },
+  "goal_years": {
+   "value": 3,
+   "evidence": "三年內在雙北購屋"
+  },
+  "risk_level": {
+   "value": "中",
+   "evidence": "你的風險承受程度為中"
+  },
+  "experience_years": {
+   "value": 6,
+   "evidence": "投資年資約六年"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚上閱讀財經新聞網站及公司公開資訊",
+   "evidence": "你通常午休看券商App，晚上閱讀財經新聞網站及公司公開資訊。"
+  },
+  "style": {
+   "value": "以每月收入的一部分累積熟悉產業的個股。",
+   "evidence": "以每月收入的一部分累積熟悉產業的個股。"
+  }
+ },
+ "hung_chihhao": {
+  "family": {
+   "value": "已婚，有一名高中子女",
+   "evidence": "你已婚，有一名高中子女"
+  },
+  "monthly_income": {
+   "value": 81000,
+   "evidence": "你每月實領約8.1萬元。"
+  },
+  "monthly_expense": {
+   "value": 61000,
+   "evidence": "每月固定及日常支出合計約6.1萬元，以上為個人負擔。"
+  },
+  "expense_scope": {
+   "value": "個人負擔",
+   "evidence": "每月固定及日常支出合計約6.1萬元，以上為個人負擔。"
+  },
+  "monthly_saving": {
+   "value": 20000,
+   "evidence": "依目前收入與支出，每月約能再存2萬元。"
+  },
+  "reserve_outside": {
+   "value": 520000,
+   "evidence": "帳戶外另有52萬元備用金。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "子女大學四年的學費、住宿及生活費",
+   "evidence": "用於子女大學四年的學費、住宿及生活費。"
+  },
+  "goal_amount": {
+   "value": 950000,
+   "evidence": "三年內備妥約95萬元"
+  },
+  "goal_years": {
+   "value": 3,
+   "evidence": "三年內備妥約95萬元"
+  },
+  "risk_level": {
+   "value": "中",
+   "evidence": "你的風險承受程度為中"
+  },
+  "experience_years": {
+   "value": 15,
+   "evidence": "投資年資約十五年"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚間閱讀財經新聞及公司公開資訊",
+   "evidence": "你通常午休看券商App，晚間閱讀財經新聞及公司公開資訊。"
+  },
+  "style": {
+   "value": "以固定工作收入累積熟悉產業的上市公司股票。",
+   "evidence": "以固定工作收入累積熟悉產業的上市公司股票。"
+  }
+ },
+ "tseng_huiling": {
+  "family": {
+   "value": "已婚，有一名高中子女",
+   "evidence": "你已婚，有一名高中子女"
+  },
+  "monthly_income": {
+   "value": 84000,
+   "evidence": "你每月實領約8.4萬元。"
+  },
+  "monthly_expense": {
+   "value": 64000,
+   "evidence": "每月固定及日常支出合計約6.4萬元，以上為個人負擔。"
+  },
+  "expense_scope": {
+   "value": "個人負擔",
+   "evidence": "每月固定及日常支出合計約6.4萬元，以上為個人負擔。"
+  },
+  "monthly_saving": {
+   "value": 20000,
+   "evidence": "依目前收入與支出，每月約能再存2萬元。"
+  },
+  "reserve_outside": {
+   "value": 520000,
+   "evidence": "帳戶外另有52萬元備用金。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "子女大學四年的學費及生活費",
+   "evidence": "三年內備妥約95萬元，用於子女大學四年的學費及生活費。"
+  },
+  "goal_amount": {
+   "value": 950000,
+   "evidence": "三年內備妥約95萬元"
+  },
+  "goal_years": {
+   "value": 3,
+   "evidence": "三年內備妥約95萬元"
+  },
+  "risk_level": {
+   "value": "中",
+   "evidence": "你的風險承受程度為中"
+  },
+  "experience_years": {
+   "value": 15,
+   "evidence": "投資年資約十五年"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚間閱讀財經新聞及公司公開資訊",
+   "evidence": "你通常午休看券商App，晚間閱讀財經新聞及公司公開資訊。"
+  },
+  "style": {
+   "value": "以工作收入分批累積電子產業持股。",
+   "evidence": "以工作收入分批累積電子產業持股。"
+  }
+ },
+ "chiu_chienhung": {
+  "family": {
+   "value": "已婚，有一名國中子女",
+   "evidence": "你已婚，有一名國中子女"
+  },
+  "monthly_income": {
+   "value": 88000,
+   "evidence": "你每月實領約8.8萬元。"
+  },
+  "monthly_expense": {
+   "value": 68000,
+   "evidence": "每月固定及日常支出合計約6.8萬元"
+  },
+  "expense_scope": {
+   "value": "個人負擔",
+   "evidence": "以上為個人負擔。"
+  },
+  "monthly_saving": {
+   "value": 20000,
+   "evidence": "每月約能再存2萬元。"
+  },
+  "reserve_outside": {
+   "value": 520000,
+   "evidence": "帳戶外另有52萬元備用金。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "累積退休後可動用的資產",
+   "evidence": "累積退休後可動用的資產，至少十五年內不使用此帳戶。"
+  },
+  "goal_amount": {
+   "value": null,
+   "evidence": ""
+  },
+  "goal_years": {
+   "value": 15,
+   "evidence": "至少十五年內不使用此帳戶。"
+  },
+  "risk_level": {
+   "value": "中",
+   "evidence": "你的風險承受程度為中"
+  },
+  "experience_years": {
+   "value": 15,
+   "evidence": "投資年資約十五年"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚間閱讀財經新聞及公司公開資訊",
+   "evidence": "你通常午休看券商App，晚間閱讀財經新聞及公司公開資訊。"
+  },
+  "style": {
+   "value": "以固定薪資的一部分累積電子產業股票。",
+   "evidence": "以固定薪資的一部分累積電子產業股票。"
+  }
+ },
+ "tu_peifen": {
+  "family": {
+   "value": "已婚，有一名國中子女",
+   "evidence": "你已婚，有一名國中子女"
+  },
+  "monthly_income": {
+   "value": 83000,
+   "evidence": "你每月實領約8.3萬元。"
+  },
+  "monthly_expense": {
+   "value": 63000,
+   "evidence": "每月固定及日常支出合計約6.3萬元"
+  },
+  "expense_scope": {
+   "value": "個人負擔",
+   "evidence": "每月固定及日常支出合計約6.3萬元，以上為個人負擔。"
+  },
+  "monthly_saving": {
+   "value": 20000,
+   "evidence": "依目前收入與支出，每月約能再存2萬元。"
+  },
+  "reserve_outside": {
+   "value": 520000,
+   "evidence": "帳戶外另有52萬元備用金。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "準備退休生活所需資產",
+   "evidence": "準備退休生活所需資產，至少十五年內不需動用此帳戶。"
+  },
+  "goal_amount": {
+   "value": null,
+   "evidence": ""
+  },
+  "goal_years": {
+   "value": 15,
+   "evidence": "至少十五年內不需動用此帳戶。"
+  },
+  "risk_level": {
+   "value": "中",
+   "evidence": "你的風險承受程度為中"
+  },
+  "experience_years": {
+   "value": 15,
+   "evidence": "投資年資約十五年"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚間閱讀財經新聞及公司公開資訊",
+   "evidence": "你通常午休看券商App，晚間閱讀財經新聞及公司公開資訊。"
+  },
+  "style": {
+   "value": "以每月收入的一部分累積電子產業持股。",
+   "evidence": "以每月收入的一部分累積電子產業持股。"
+  }
+ },
+ "yeh_chunchieh": {
+  "family": {
+   "value": "已婚，有一名高中子女",
+   "evidence": "你已婚，有一名高中子女"
+  },
+  "monthly_income": {
+   "value": 79000,
+   "evidence": "你每月實領約7.9萬元。"
+  },
+  "monthly_expense": {
+   "value": 59000,
+   "evidence": "每月固定及日常支出合計約5.9萬元"
+  },
+  "expense_scope": {
+   "value": "個人負擔",
+   "evidence": "每月固定及日常支出合計約5.9萬元，以上為個人負擔。"
+  },
+  "monthly_saving": {
+   "value": 20000,
+   "evidence": "每月約能再存2萬元"
+  },
+  "reserve_outside": {
+   "value": 520000,
+   "evidence": "帳戶外另有52萬元備用金。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "支付住宅整修與子女教育費用",
+   "evidence": "三年內支付住宅整修與子女教育費用，預計需要95萬元。"
+  },
+  "goal_amount": {
+   "value": 950000,
+   "evidence": "預計需要95萬元"
+  },
+  "goal_years": {
+   "value": 3,
+   "evidence": "三年內支付住宅整修與子女教育費用"
+  },
+  "risk_level": {
+   "value": "中",
+   "evidence": "你的風險承受程度為中"
+  },
+  "experience_years": {
+   "value": 15,
+   "evidence": "投資年資約十五年"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚間閱讀財經新聞及公司公開資訊",
+   "evidence": "你通常午休看券商App，晚間閱讀財經新聞及公司公開資訊。"
+  },
+  "style": {
+   "value": "以工作收入累積與工作產業相關的上市公司持股。",
+   "evidence": "以工作收入累積與工作產業相關的上市公司持股。"
+  }
+ },
+ "hsieh_lihua": {
+  "family": {
+   "value": "已婚，子女已獨立，住宅房貸已清償，沒有負債",
+   "evidence": "你已婚，子女已獨立，住宅房貸已清償"
+  },
+  "monthly_income": {
+   "value": 76000,
+   "evidence": "你每月實領約7.6萬元。"
+  },
+  "monthly_expense": {
+   "value": 49000,
+   "evidence": "每月固定及日常支出合計約4.9萬元，以上為個人負擔。"
+  },
+  "expense_scope": {
+   "value": "個人負擔",
+   "evidence": "每月固定及日常支出合計約4.9萬元，以上為個人負擔。"
+  },
+  "monthly_saving": {
+   "value": 27000,
+   "evidence": "依目前收入與支出，每月約能再存2.7萬元。"
+  },
+  "reserve_outside": {
+   "value": 850000,
+   "evidence": "帳戶外另有85萬元備用金。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "補貼退休後前四年的生活費差額",
+   "evidence": "預計從此帳戶準備130萬元補貼退休後前四年的生活費差額"
+  },
+  "goal_amount": {
+   "value": 1300000,
+   "evidence": "預計從此帳戶準備130萬元補貼退休後前四年的生活費差額"
+  },
+  "goal_years": {
+   "value": 3,
+   "evidence": "三年內退休，預計從此帳戶準備130萬元"
+  },
+  "risk_level": {
+   "value": "低",
+   "evidence": "你的風險承受程度為低"
+  },
+  "experience_years": {
+   "value": 20,
+   "evidence": "投資年資約二十年"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚間看電視財經新聞及報紙",
+   "evidence": "你通常午休看券商App，晚間看電視財經新聞及報紙。"
+  },
+  "style": {
+   "value": "以持有配息型ETF作為退休後現金流來源之一。",
+   "evidence": "以持有配息型ETF作為退休後現金流來源之一。"
+  }
+ },
+ "su_wenhsiung": {
+  "family": {
+   "value": "已婚，子女已工作，自有住宅無房貸，沒有負債",
+   "evidence": "你已婚，子女已工作，自有住宅無房貸，個人負擔家用24,000元、保險醫療及其他支出24,000元，沒有負債。"
+  },
+  "monthly_income": {
+   "value": 75000,
+   "evidence": "你每月實領約7.5萬元。"
+  },
+  "monthly_expense": {
+   "value": 48000,
+   "evidence": "每月固定及日常支出合計約4.8萬元，以上為個人負擔。"
+  },
+  "expense_scope": {
+   "value": "個人負擔",
+   "evidence": "每月固定及日常支出合計約4.8萬元，以上為個人負擔。"
+  },
+  "monthly_saving": {
+   "value": 27000,
+   "evidence": "依目前收入與支出，每月約能再存2.7萬元。"
+  },
+  "reserve_outside": {
+   "value": 850000,
+   "evidence": "帳戶外另有85萬元備用金。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "補貼退休後前四年的生活費差額",
+   "evidence": "預計從此帳戶準備130萬元補貼退休後前四年的生活費差額。"
+  },
+  "goal_amount": {
+   "value": 1300000,
+   "evidence": "預計從此帳戶準備130萬元補貼退休後前四年的生活費差額。"
+  },
+  "goal_years": {
+   "value": 3,
+   "evidence": "三年內退休，預計從此帳戶準備130萬元"
+  },
+  "risk_level": {
+   "value": "低",
+   "evidence": "你的風險承受程度為低"
+  },
+  "experience_years": {
+   "value": 20,
+   "evidence": "投資年資約二十年"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚間看電視財經新聞及報紙",
+   "evidence": "你通常午休看券商App，晚間看電視財經新聞及報紙。"
+  },
+  "style": {
+   "value": "以持有配息型ETF補充未來退休現金流。",
+   "evidence": "以持有配息型ETF補充未來退休現金流。"
+  }
+ },
+ "fang_meichen": {
+  "family": {
+   "value": "已婚，子女獨立，自有住宅無房貸，沒有負債",
+   "evidence": "你已婚，子女獨立，自有住宅無房貸，個人負擔家用24,000元、保險醫療及其他支出23,000元，沒有負債"
+  },
+  "monthly_income": {
+   "value": 74000,
+   "evidence": "你每月實領約7.4萬元。"
+  },
+  "monthly_expense": {
+   "value": 47000,
+   "evidence": "每月固定及日常支出合計約4.7萬元，以上為個人負擔。"
+  },
+  "expense_scope": {
+   "value": "個人負擔",
+   "evidence": "每月固定及日常支出合計約4.7萬元，以上為個人負擔。"
+  },
+  "monthly_saving": {
+   "value": 27000,
+   "evidence": "依目前收入與支出，每月約能再存2.7萬元。"
+  },
+  "reserve_outside": {
+   "value": 850000,
+   "evidence": "帳戶外有85萬元退休存款，與投資帳戶分開。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "退休後較晚期的照護與生活支出",
+   "evidence": "此帳戶用於退休後較晚期的照護與生活支出"
+  },
+  "goal_amount": {
+   "value": null,
+   "evidence": ""
+  },
+  "goal_years": {
+   "value": 12,
+   "evidence": "至少十二年內不需動用。"
+  },
+  "risk_level": {
+   "value": "低",
+   "evidence": "你的風險承受程度為低"
+  },
+  "experience_years": {
+   "value": 20,
+   "evidence": "投資年資約二十年"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚間看電視財經新聞及報紙",
+   "evidence": "你通常午休看券商App，晚間看電視財經新聞及報紙。"
+  },
+  "style": {
+   "value": "以配息型ETF作為退休資產配置的一部分。",
+   "evidence": "以配息型ETF作為退休資產配置的一部分。"
+  }
+ },
+ "peng_kuoliang": {
+  "family": {
+   "value": "已婚，子女獨立，自有住宅無房貸，沒有負債",
+   "evidence": "你已婚，子女獨立，自有住宅無房貸"
+  },
+  "monthly_income": {
+   "value": 77000,
+   "evidence": "你每月實領約7.7萬元。"
+  },
+  "monthly_expense": {
+   "value": 50000,
+   "evidence": "每月固定及日常支出合計約5萬元，以上為個人負擔。"
+  },
+  "expense_scope": {
+   "value": "個人負擔",
+   "evidence": "每月固定及日常支出合計約5萬元，以上為個人負擔。"
+  },
+  "monthly_saving": {
+   "value": 27000,
+   "evidence": "依目前收入與支出，每月約能再存2.7萬元。"
+  },
+  "reserve_outside": {
+   "value": 850000,
+   "evidence": "帳戶外有85萬元退休存款，與投資帳戶分開。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "預留給退休後較晚期的生活與照護",
+   "evidence": "此帳戶預留給退休後較晚期的生活與照護"
+  },
+  "goal_amount": {
+   "value": null,
+   "evidence": ""
+  },
+  "goal_years": {
+   "value": 12,
+   "evidence": "至少十二年內不需動用"
+  },
+  "risk_level": {
+   "value": "低",
+   "evidence": "你的風險承受程度為低"
+  },
+  "experience_years": {
+   "value": 20,
+   "evidence": "投資年資約二十年"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚間看電視財經新聞及報紙；通常在休息時查看行情",
+   "evidence": "你通常午休看券商App，晚間看電視財經新聞及報紙。"
+  },
+  "style": {
+   "value": "以持有配息型ETF累積退休資產。",
+   "evidence": "以持有配息型ETF累積退休資產。"
+  }
+ },
+ "chiang_shuhui": {
+  "family": {
+   "value": "已婚，子女已獨立，自有住宅無房貸，沒有負債",
+   "evidence": "你已婚，子女已獨立，自有住宅無房貸"
+  },
+  "monthly_income": {
+   "value": 73000,
+   "evidence": "你每月實領約7.3萬元。"
+  },
+  "monthly_expense": {
+   "value": 46000,
+   "evidence": "每月固定及日常支出合計約4.6萬元，以上為個人負擔。"
+  },
+  "expense_scope": {
+   "value": "個人負擔",
+   "evidence": "每月固定及日常支出合計約4.6萬元，以上為個人負擔。"
+  },
+  "monthly_saving": {
+   "value": 27000,
+   "evidence": "依目前收入與支出，每月約能再存2.7萬元。"
+  },
+  "reserve_outside": {
+   "value": 850000,
+   "evidence": "帳戶外另有85萬元備用金。"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "補貼退休後前四年的生活費差額",
+   "evidence": "預計從此帳戶準備130萬元補貼退休後前四年的生活費差額"
+  },
+  "goal_amount": {
+   "value": 1300000,
+   "evidence": "預計從此帳戶準備130萬元補貼退休後前四年的生活費差額"
+  },
+  "goal_years": {
+   "value": 3,
+   "evidence": "三年內退休，預計從此帳戶準備130萬元"
+  },
+  "risk_level": {
+   "value": "低",
+   "evidence": "你的風險承受程度為低"
+  },
+  "experience_years": {
+   "value": 20,
+   "evidence": "投資年資約二十年"
+  },
+  "info_sources": {
+   "value": "午休看券商App，晚間看電視財經新聞及報紙",
+   "evidence": "你通常午休看券商App，晚間看電視財經新聞及報紙。"
+  },
+  "style": {
+   "value": "以持有配息型ETF補充退休後的生活收入。",
+   "evidence": "以持有配息型ETF補充退休後的生活收入。"
+  }
+ },
+ "chen_hsiuchin": {
+  "family": {
+   "value": "已喪偶，子女已獨立，住自有住宅，無房貸",
+   "evidence": "你已喪偶，子女已獨立，住自有住宅，無房貸"
+  },
+  "monthly_income": {
+   "value": 18000,
+   "evidence": "目前每月領取約18,000元勞保老年年金，沒有其他固定工作收入"
+  },
+  "monthly_expense": {
+   "value": 18000,
+   "evidence": "個人每月固定及日常支出合計約18,000元"
+  },
+  "expense_scope": {
+   "value": "個人",
+   "evidence": "個人每月固定及日常支出合計約18,000元"
+  },
+  "monthly_saving": {
+   "value": null,
+   "evidence": ""
+  },
+  "reserve_outside": {
+   "value": 1000000,
+   "evidence": "帳戶外另有100萬元退休存款，與投資帳戶分開管理"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入"
+  },
+  "goal_purpose": {
+   "value": "住宅修繕及修繕期間的臨時住宿費",
+   "evidence": "三年內準備住宅修繕及修繕期間的臨時住宿費，預計需要100萬元"
+  },
+  "goal_amount": {
+   "value": 1000000,
+   "evidence": "預計需要100萬元。這筆支出預計由此帳戶支付"
+  },
+  "goal_years": {
+   "value": 3,
+   "evidence": "三年內準備住宅修繕及修繕期間的臨時住宿費"
+  },
+  "risk_level": {
+   "value": "低",
+   "evidence": "你的風險承受程度為低"
+  },
+  "experience_years": {
+   "value": 25,
+   "evidence": "投資年資約二十五年"
+  },
+  "info_sources": {
+   "value": "早上看報紙及電視財經新聞，下午查券商App；白天可查看行情",
+   "evidence": "你通常早上看報紙及電視財經新聞，下午查券商App"
+  },
+  "style": {
+   "value": "以金融股持股作為退休現金流來源之一。",
+   "evidence": "以金融股持股作為退休現金流來源之一。"
+  }
+ },
+ "lin_techang": {
+  "family": {
+   "value": "已婚，子女已獨立，住自有住宅，無房貸，無負債",
+   "evidence": "你已婚，子女已獨立，住自有住宅，無房貸"
+  },
+  "monthly_income": {
+   "value": 21000,
+   "evidence": "目前每月領取約21,000元勞保老年年金"
+  },
+  "monthly_expense": {
+   "value": 21000,
+   "evidence": "個人每月固定及日常支出合計約21,000元"
+  },
+  "expense_scope": {
+   "value": "個人",
+   "evidence": "個人每月固定及日常支出合計約21,000元"
+  },
+  "monthly_saving": {
+   "value": null,
+   "evidence": ""
+  },
+  "reserve_outside": {
+   "value": 1000000,
+   "evidence": "帳戶外另有100萬元退休存款，與投資帳戶分開管理"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入"
+  },
+  "goal_purpose": {
+   "value": "住宅管線更新及施工期間的臨時住宿費",
+   "evidence": "三年內準備住宅管線更新及施工期間的臨時住宿費，預計需要100萬元"
+  },
+  "goal_amount": {
+   "value": 1000000,
+   "evidence": "預計需要100萬元"
+  },
+  "goal_years": {
+   "value": 3,
+   "evidence": "三年內準備住宅管線更新及施工期間的臨時住宿費"
+  },
+  "risk_level": {
+   "value": "低",
+   "evidence": "你的風險承受程度為低"
+  },
+  "experience_years": {
+   "value": 25,
+   "evidence": "投資年資約二十五年"
+  },
+  "info_sources": {
+   "value": "早上看報紙及電視財經新聞，下午查券商App；白天可查看行情",
+   "evidence": "你通常早上看報紙及電視財經新聞，下午查券商App"
+  },
+  "style": {
+   "value": "以金融股股利補充退休生活收入。",
+   "evidence": "以金融股股利補充退休生活收入。"
+  }
+ },
+ "chang_yulan": {
+  "family": {
+   "value": "已婚，子女已獨立，住自有住宅，無房貸，沒有負債",
+   "evidence": "你已婚，子女已獨立，住自有住宅，無房貸"
+  },
+  "monthly_income": {
+   "value": 21000,
+   "evidence": "目前每月領取約21,000元勞保老年年金"
+  },
+  "monthly_expense": {
+   "value": 21000,
+   "evidence": "個人每月固定及日常支出合計約21,000元"
+  },
+  "expense_scope": {
+   "value": "個人",
+   "evidence": "個人每月固定及日常支出合計約21,000元"
+  },
+  "monthly_saving": {
+   "value": null,
+   "evidence": ""
+  },
+  "reserve_outside": {
+   "value": 1000000,
+   "evidence": "帳戶外另有100萬元退休存款，與投資帳戶分開管理"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入。"
+  },
+  "goal_purpose": {
+   "value": "長期照護及晚年生活",
+   "evidence": "此帳戶預留給至少十二年後的長期照護及晚年生活"
+  },
+  "goal_amount": {
+   "value": null,
+   "evidence": ""
+  },
+  "goal_years": {
+   "value": 12,
+   "evidence": "此帳戶預留給至少十二年後的長期照護及晚年生活"
+  },
+  "risk_level": {
+   "value": "低",
+   "evidence": "你的風險承受程度為低"
+  },
+  "experience_years": {
+   "value": 25,
+   "evidence": "投資年資約二十五年"
+  },
+  "info_sources": {
+   "value": "早上看報紙及電視財經新聞，下午查券商App；白天可查看行情",
+   "evidence": "你通常早上看報紙及電視財經新聞，下午查券商App"
+  },
+  "style": {
+   "value": "以持有金融股作為晚年資產及現金流來源之一。",
+   "evidence": "以持有金融股作為晚年資產及現金流來源之一。"
+  }
+ },
+ "yang_chingchuan": {
+  "family": {
+   "value": "已婚，子女已獨立，住自有住宅，無房貸，沒有負債",
+   "evidence": "你已婚，子女已獨立，住自有住宅，無房貸"
+  },
+  "monthly_income": {
+   "value": 23000,
+   "evidence": "目前每月領取約23,000元勞保老年年金，沒有其他固定工作收入"
+  },
+  "monthly_expense": {
+   "value": 23000,
+   "evidence": "個人每月固定及日常支出合計約23,000元"
+  },
+  "expense_scope": {
+   "value": "個人",
+   "evidence": "個人每月固定及日常支出合計約23,000元"
+  },
+  "monthly_saving": {
+   "value": null,
+   "evidence": ""
+  },
+  "reserve_outside": {
+   "value": 1000000,
+   "evidence": "帳戶外另有100萬元退休存款，與投資帳戶分開管理"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入"
+  },
+  "goal_purpose": {
+   "value": "照護及生活支出",
+   "evidence": "此帳戶預留給至少十二年後的照護及生活支出，近期不需動用"
+  },
+  "goal_amount": {
+   "value": null,
+   "evidence": ""
+  },
+  "goal_years": {
+   "value": 12,
+   "evidence": "此帳戶預留給至少十二年後的照護及生活支出"
+  },
+  "risk_level": {
+   "value": "低",
+   "evidence": "你的風險承受程度為低"
+  },
+  "experience_years": {
+   "value": 25,
+   "evidence": "投資年資約二十五年"
+  },
+  "info_sources": {
+   "value": "早上看報紙及電視財經新聞，下午查券商App；白天可查看行情",
+   "evidence": "你通常早上看報紙及電視財經新聞，下午查券商App"
+  },
+  "style": {
+   "value": "以持有金融股累積晚年資產及現金流。",
+   "evidence": "以持有金融股累積晚年資產及現金流。"
+  }
+ },
+ "wei_chiuyueh": {
+  "family": {
+   "value": "已喪偶，子女已獨立，住自有住宅，無房貸，沒有負債",
+   "evidence": "你已喪偶，子女已獨立，住自有住宅，無房貸"
+  },
+  "monthly_income": {
+   "value": 17000,
+   "evidence": "目前每月領取約17,000元勞保老年年金"
+  },
+  "monthly_expense": {
+   "value": 17000,
+   "evidence": "個人每月固定及日常支出合計約17,000元"
+  },
+  "expense_scope": {
+   "value": "個人",
+   "evidence": "個人每月固定及日常支出合計約17,000元"
+  },
+  "monthly_saving": {
+   "value": null,
+   "evidence": ""
+  },
+  "reserve_outside": {
+   "value": 1000000,
+   "evidence": "帳戶外另有100萬元退休存款，與投資帳戶分開管理"
+  },
+  "new_funds_allowed": {
+   "value": false,
+   "evidence": "除了持股配息外，此投資帳戶不會再有新資金轉入"
+  },
+  "goal_purpose": {
+   "value": "無障礙住宅改善及相關設備費",
+   "evidence": "三年內準備無障礙住宅改善及相關設備費，預計需要100萬元"
+  },
+  "goal_amount": {
+   "value": 1000000,
+   "evidence": "預計需要100萬元"
+  },
+  "goal_years": {
+   "value": 3,
+   "evidence": "三年內準備無障礙住宅改善及相關設備費"
+  },
+  "risk_level": {
+   "value": "低",
+   "evidence": "你的風險承受程度為低"
+  },
+  "experience_years": {
+   "value": 25,
+   "evidence": "投資年資約二十五年"
+  },
+  "info_sources": {
+   "value": "早上看報紙及電視財經新聞，下午查券商App；白天可查看行情",
+   "evidence": "你通常早上看報紙及電視財經新聞，下午查券商App"
+  },
+  "style": {
+   "value": "以金融股股利補充退休後生活收入。",
+   "evidence": "以金融股股利補充退休後生活收入。"
+  }
+ }
+}
